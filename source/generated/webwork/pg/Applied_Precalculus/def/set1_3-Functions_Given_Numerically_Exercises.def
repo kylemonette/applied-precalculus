@@ -6,6 +6,6 @@ screenHeaderFile  = Applied_Precalculus/header/1_3-Functions_Given_Numerically_E
 description       = Functions Given Numerically
 problemListV2
 problem_start
-source_file = Applied_Precalculus/1-Introduction_to_Functions/1_3-Functions_Given_Numerically/1_3_1.pg
+source_file = Applied_Precalculus/1-Introduction_to_Functions/1_3-Functions_Given_Numerically/exercises-1_3_1.pg
 problem_id = 1
 problem_end
