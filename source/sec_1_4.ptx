@@ -239,8 +239,8 @@ xlabel=\(x\), ylabel=\(y\),
             <p>
                 For the vertical intercept<mdash/>or the <m>A</m>-intercept<mdash/>of the function <m>A=w(t)</m>, we evaluate <m>w(0)</m>, which results in <m>A=60</m>.
                 Since <m>60</m> is the value of <m>A</m> at <m>t=0</m>, it is measured in gallons and it gives the initial amount of water in the tank.
-                We conclude that the vertical intercept of 60 gallons is the initial amount of water in the tank.
-                Note that 60 gallons is also the capacity of the tank as the tank was full when the leak began at time <m>t=0</m>.
+                We conclude that the vertical intercept of <m>60</m> gallons is the initial amount of water in the tank.
+                Note that <m>60</m> gallons is also the capacity of the tank as the tank was full when the leak began at time <m>t=0</m>.
             </p>
 
             <p>
@@ -335,7 +335,7 @@ x post scale = 1.2,
     <example>
         <statement>
             <p>
-                Every summer the depth of water in a reservoir is measured weekly over the 10-week period beginning with July 1.
+                Every summer the depth of water in a reservoir is measured weekly over the <m>10</m>-week period beginning with July 1.
                 Let <m>D</m> be the depth of water, in meters, and <m>t</m> denote the time, in weeks, since July 1.
                 Here, <m>D</m> is a function of <m>t</m>, which can be written as <m>D=D(t)</m>.
                 The readings from 2019 are provided in the table below.
@@ -388,13 +388,13 @@ x post scale = 1.2,
                 The vertical intercept occurs when <m>t=0</m> and hence has value given by <m>D(0)</m>.
                 Per the table, <m>D(0)=10</m>.
                 Hence, the vertical intercept, or <m>D</m>-intercept, is <m>10</m>.
-                In practical terms, the vertical intercept tells us that the water depth on July 1, 2019 was 10 meters.
+                In practical terms, the vertical intercept tells us that the water depth on July 1, 2019 was <m>10</m> meters.
             </p>
 
             <p>
                 The horizontal intercepts are values of <m>t</m> for which <m>D(t)=0</m>.
                 The depth is <m>0</m> at <m>t=5</m> and <m>t=9</m>.
-                In practical terms, the horizontal intercepts tell us that at both 5 and 9 weeks after July 1, 2019, the reservoir was empty.
+                In practical terms, the horizontal intercepts tell us that at both <m>5</m> and <m>9</m> weeks after July 1, 2019, the reservoir was empty.
                 Below is a graph that fits the data from <xref ref="table-ch1-depth-water"/>.
                 We can clearly see the intercepts.
             </p>

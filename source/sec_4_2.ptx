@@ -67,9 +67,9 @@
 
         <p>
             Now, take <m>a = -64</m> and <m>n = 3</m>.
-            The number <m>-64</m> has <em>exactly one</em> root of order 3, which is <m>y = -4</m>.
+            The number <m>-64</m> has <em>exactly one</em> root of order <m>3</m>, which is <m>y = -4</m>.
             Indeed, <m>(-4)^3 = -64</m>.
-            Observe that <m>4^3 = 64</m> so 4 is <em>not</em> a cube root of <m>-64</m>.
+            Observe that <m>4^3 = 64</m> so <m>4</m> is <em>not</em> a cube root of <m>-64</m>.
         </p>
 
         <theorem>
@@ -302,7 +302,7 @@
                                 <md>
                                     (x - 1)^2 = 4.
                                 </md>
-                                Hence, <m>(x - 1)</m> is a root of order 2 of 4.
+                                Hence, <m>(x - 1)</m> is a root of order <m>2</m> of <m>4</m>.
                                 There are two such roots:
                                 <md>
                                     (x - 1) = \sqrt{4} \hspace{10pt} \text{and}  \hspace{10pt} (x - 1) = -\sqrt{4}.
@@ -520,7 +520,7 @@
         <example>
             <statement>
                 <p>
-                    Rewrite each of the following expressions as a power of 5; that is, in the form <m>5^p</m> for some <m>p</m>.
+                    Rewrite each of the following expressions as a power of <m>5</m>; that is, in the form <m>5^p</m> for some <m>p</m>.
                 </p>
 
                 <p>

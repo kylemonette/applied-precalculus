@@ -514,7 +514,7 @@ y post scale = 1.2
 <task>
     <statement>
         <p>
-            How much fuel is left after 200 miles?
+            How much fuel is left after <m>200</m> miles?
         </p>
     </statement>
 <solution>
@@ -527,7 +527,7 @@ y post scale = 1.2
 <task>
     <statement>
         <p>
-            What happens after 528 miles?
+            What happens after <m>528</m> miles?
         </p>
     </statement>
 <solution>
@@ -670,12 +670,12 @@ y post scale = 1.2
 <task>
     <statement>
         <p>
-            How much money was in his account after 10 years? After 20 years?
+            How much money was in his account after <m>10</m> years? After <m>20</m> years?
         </p>
     </statement>
 <solution>
     <p>
-        After 10 years, <m>\$2000</m>. After 20 years, <m>\$4000</m>.
+        After <m>10</m> years, <m>\$2000</m>. After <m>20</m> years, <m>\$4000</m>.
     </p>
 </solution>
 </task>

@@ -99,7 +99,7 @@
 
             <solution>
                 <p>
-                    A reflection over the <m>t</m>-axis will change the sign of every output of <m>f(t)</m>, while vertical compression by a factor of <m>10</m> means that every output must be divided by 10. We could think of <m>g(t)</m> as having the formula <m>g(t) = - \frac{1}{10}f(t)</m> and the resulting table of values would be
+                    A reflection over the <m>t</m>-axis will change the sign of every output of <m>f(t)</m>, while vertical compression by a factor of <m>10</m> means that every output must be divided by <m>10</m>. We could think of <m>g(t)</m> as having the formula <m>g(t) = - \frac{1}{10}f(t)</m> and the resulting table of values would be
                 </p>
 
                 <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">
@@ -218,13 +218,13 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    A certain medication metabolizes so that the concentration in the body <m>t</m> hours after taking a 500 mg dose is modeled by the function <m>C_1(t) = 500{(0.71)}^t</m>. A 500 mg dose of a different medication follows the same pattern but metabolizes twice as fast. Use your knowledge of horizontal scaling to represent drug concentration curve <m>C_2</m> of this different medication.
+                    A certain medication metabolizes so that the concentration in the body <m>t</m> hours after taking a <m>500</m> mg dose is modeled by the function <m>C_1(t) = 500{(0.71)}^t</m>. A <m>500</m> mg dose of a different medication follows the same pattern but metabolizes twice as fast. Use your knowledge of horizontal scaling to represent drug concentration curve <m>C_2</m> of this different medication.
                 </p>
             </statement>
 
             <solution>
                 <p>
-                    In order for the second medication to metabolize twice as fast as the first while following the same pattern, the graph of <m>C_2</m> must be the graph of <m>C_1</m> compressed horizontally by dividing each of the inputs of <m>C_1</m> by 2 (or, equivalently, multiplying them by <m>\frac{1}{2}</m>). For instance, the concentration of the first medication 6 hours after a dose should be the same as the concentration of the second medication 3 hours after a dose. This corresponds to
+                    In order for the second medication to metabolize twice as fast as the first while following the same pattern, the graph of <m>C_2</m> must be the graph of <m>C_1</m> compressed horizontally by dividing each of the inputs of <m>C_1</m> by <m>2</m> (or, equivalently, multiplying them by <m>\frac{1}{2}</m>). For instance, the concentration of the first medication <m>6</m> hours after a dose should be the same as the concentration of the second medication <m>3</m> hours after a dose. This corresponds to
                     <md>
                         C_2(t) = C_1(2t) = 500{(0.71)}^{2t}.
                     </md>

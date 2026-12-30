@@ -596,11 +596,11 @@ xlabel=\(p\), ylabel=\(R\),
 
                         <li>
                             <p>
-                                The price(s) for which the chair manufacturer's revenue will be <m>\$0</m> can be found by setting the revenue function equal to 0 and solving for <m>p</m>:
+                                The price(s) for which the chair manufacturer's revenue will be <m>\$0</m> can be found by setting the revenue function equal to <m>0</m> and solving for <m>p</m>:
                                 <md>
                                     p(1200 - 6p) = 0.
                                 </md>
-                                The only way that a product of two factors can be 0 is if one of the factors itself is 0, so the above breaks into the two equations:
+                                The only way that a product of two factors can be <m>0</m> is if one of the factors itself is <m>0</m>, so the above breaks into the two equations:
                                 <md>
                                     p = 0 \quad \text{and} \quad 1200-6p=0
 .
@@ -637,7 +637,7 @@ xlabel=\(p\), ylabel=\(R\),
                                 <md>
                                     \frac{p_1+p_2}{2}=\frac{0+200}{2}=100
                                 </md>
-                                tells us that the <m>p</m>-value of the vertex is 100.
+                                tells us that the <m>p</m>-value of the vertex is <m>100</m>.
                                 The <m>R</m>-value of the vertex can be found by substituting <m>p=100</m> into the formula <m>R(p)=-6p^2+1200p</m>:
                                 <md>
                                     R(100)=-6(100)^2+1200(100)=60000.

@@ -401,7 +401,7 @@ A driver of a Volkswagen Passat fills up his gas tank and starts a highway trip 
 </tabular>
 
 <p>
-The gas mileage of the driver's Volkswagen Passat is 24 miles per gallon.
+The gas mileage of the driver's Volkswagen Passat is <m>24</m> miles per gallon.
 </p>
 
 </solution>
@@ -617,7 +617,7 @@ The amount of power a dragon must output to carry a knight depends on how fast i
     </statement>
 <solution>
     <p>
-        The amount of power required for the dragon to carry the knight is increasing faster and faster as the dragon's speed increases. This is evident from the table since each time the speed increases by 10 miles per hour starting at 60 miles per hour, the power required to carry the knight increases by more and more.
+        The amount of power required for the dragon to carry the knight is increasing faster and faster as the dragon's speed increases. This is evident from the table since each time the speed increases by <m>10</m> miles per hour starting at <m>60</m> miles per hour, the power required to carry the knight increases by more and more.
     </p>
 </solution>
 </task>
@@ -684,7 +684,7 @@ Sketch the graph of the function given numerically in <xref ref="exercise-1_3-dr
     </statement>
 <solution>
     <p>
-        Using the graph above, the amount of power required for the dragon to carry the knight is increasing faster and faster as the dragon's speed increases. This is evident from the graph since each time the speed increases by 10 miles per hour starting at 60 miles per hour, the graph climbs more and more quickly.
+        Using the graph above, the amount of power required for the dragon to carry the knight is increasing faster and faster as the dragon's speed increases. This is evident from the graph since each time the speed increases by <m>10</m> miles per hour starting at <m>60</m> miles per hour, the graph climbs more and more quickly.
     </p>
 </solution>
 </task>

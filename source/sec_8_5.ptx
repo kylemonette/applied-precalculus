@@ -380,7 +380,7 @@ h(t) = 2\sin\left( \frac{\pi}{6} t\right)+1
         <example>
             <statement>
                 <p>
-                    We revisit the first example of this chapter, <xref ref="example-ch8-hare"/>, about a population of hares, <m>H(t)</m>, in a national park. The population follows a 12-month cycle. It is at its minimum of <m>1000</m> hares at <m>t = 0</m> which corresponds to January, and at its maximum of <m>5000</m> hares in July which corresponds to <m>t = 6</m>. Here again is the graph of <m>H(t)</m>:
+                    We revisit the first example of this chapter, <xref ref="example-ch8-hare"/>, about a population of hares, <m>H(t)</m>, in a national park. The population follows a <m>12</m>-month cycle. It is at its minimum of <m>1000</m> hares at <m>t = 0</m> which corresponds to January, and at its maximum of <m>5000</m> hares in July which corresponds to <m>t = 6</m>. Here again is the graph of <m>H(t)</m>:
                 </p>
 
                 <image width="50%" xml:id="fig_8_5_5">

@@ -46,7 +46,7 @@
                     A daily pediatric dose of Amoxicillin, <m>D</m>, in milligrams, depends on the weight of a patient, <m>w</m>, in kilograms.
                     More precisely, <m>D=50w</m>.
                     How fast does the dose increase as the weight increases?
-                    The formula for <m>D</m> clearly shows that for each 1 kilogram increase in weight, the dose increases by 50 milligrams.
+                    The formula for <m>D</m> clearly shows that for each <m>1</m> kilogram increase in weight, the dose increases by <m>50</m> milligrams.
                     In this case, the rate of change of <m>D</m> with respect to weight <m>w</m> is <m>50</m> milligrams/kilogram.
                 </p>
             </li>
@@ -118,8 +118,8 @@ x post scale = 1
     </figure>
 
     <p>
-        According to the graphs, both students stayed in the library for 5 hours.
-        We can see that during the 5-hour session, both students learned about 30 new pages, as <m>a(5)\approx 30</m> and <m>n(5)\approx 30</m>.
+        According to the graphs, both students stayed in the library for <m>5</m> hours.
+        We can see that during the <m>5</m>-hour session, both students learned about <m>30</m> new pages, as <m>a(5)\approx 30</m> and <m>n(5)\approx 30</m>.
     </p>
 
     <p>
@@ -154,7 +154,7 @@ x post scale = 1
     </p>
 
     <p>
-        Does it make sense to ask how quickly<mdash/>or at what rate in pages per hour<mdash/>each student learned during the 5-hour session?
+        Does it make sense to ask how quickly<mdash/>or at what rate in pages per hour<mdash/>each student learned during the <m>5</m>-hour session?
         Not really.
         The question is ambiguous.
         When exactly in the study session should we focus on?
@@ -164,10 +164,10 @@ x post scale = 1
     </p>
 
     <p>
-        What <em>does</em> make sense is to consider how quickly each student learned during the 5-hour session <alert>on average</alert>.
-        Amir learned quickly at first and then more slowly later, but overall he mastered 30 pages of new material in 5 hours.
+        What <em>does</em> make sense is to consider how quickly each student learned during the <m>5</m>-hour session <alert>on average</alert>.
+        Amir learned quickly at first and then more slowly later, but overall he mastered <m>30</m> pages of new material in <m>5</m> hours.
         He learned at an <alert>average</alert> rate of <m>\frac{30}{5}=6</m> pages/hour.
-        Nick, on the other hand, learned slowly at first, then faster, but he also mastered 30 pages in 5 hours.
+        Nick, on the other hand, learned slowly at first, then faster, but he also mastered <m>30</m> pages in <m>5</m> hours.
         So, he too learned at an <alert>average</alert> rate of <m>\frac{30}{5}=6</m> pages/hour.
     </p>
 
@@ -444,7 +444,7 @@ x post scale = 1
     <example>
         <statement>
             <p>
-                A ball is dropped from the rooftop of a building 150 feet tall.
+                A ball is dropped from the rooftop of a building <m>150</m> feet tall.
                 The height of the ball above the ground, <m>h(t)</m>, in feet, <m>t</m> seconds after the ball is dropped is:
                 <md>
                     h(t)=150-16t^{2}.

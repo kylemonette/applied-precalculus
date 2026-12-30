@@ -218,7 +218,7 @@ The height of a human individual can be estimated by the length of the femur, as
 
 <task>
     <statement>
-        <p>What would the approximate height of a human male with femur length 46 cm be?</p>
+        <p>What would the approximate height of a human male with femur length <m>46</m> cm be?</p>
     </statement>
 <solution>
     <p>
@@ -229,11 +229,11 @@ The height of a human individual can be estimated by the length of the femur, as
 
 <task>
     <statement>
-        <p>Fernando is 175.4 cm tall. What would you expect the approximate length of his femur to be?</p>
+        <p>Fernando is <m>175.4</m> cm tall. What would you expect the approximate length of his femur to be?</p>
     </statement>
 <solution>
     <p>
-        approximately 47.36 cm
+        approximately <m>47.36</m> cm
     </p>
 </solution>
 </task>
@@ -280,7 +280,7 @@ The weight of water above a scuba diver as well as the air above the diver exert
 <p>
 A hiker is at a trailhead about to climb a mountain. The temperature at the trailhead is <m>65^{\circ}</m>F. According to the standard atmosphere model
 <fn><url href="https://www.grc.nasa.gov/WWW/K-12/airplane/atmos.html">https://www.grc.nasa.gov/WWW/K-12/airplane/atmos.html</url>, accessed: 6/25/20</fn>
-the temperature drops by <m>0.00356^{\circ}</m>F per each 1 foot increase in altitude. Let <m>T=T(h)</m>  be the temperature, in <m>^{\circ}</m>F, <m>h</m> feet above the hiker.
+the temperature drops by <m>0.00356^{\circ}</m>F per each <m>1</m> foot increase in altitude. Let <m>T=T(h)</m>  be the temperature, in <m>^{\circ}</m>F, <m>h</m> feet above the hiker.
 </p>
 </introduction>
 

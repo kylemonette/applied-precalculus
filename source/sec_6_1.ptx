@@ -155,7 +155,7 @@
         </example>
 
         <p>
-            <alert>Note:</alert> If the argument inside the logarithm is a more complicated expression rather than just a number or a variable, we use parentheses around it. Often we use parentheses even if the argument is just a number or a variable. In other words, <m>\log_{10}x</m> and <m>\log_{10}(x)</m> are two different ways to denote the same thing. However, <m>\log_{10}(x+3)</m> and <m>\log_{10} x+3</m> are <em>not</em> the same, as in one case <m>x+3</m> is inside the logarithm and in the other case only <m>x</m> is inside the logarithm. It would be more clear for us to write <m>\log_{10} (x)+3</m> rather than <m>\log_{10} x+3</m>, as the parentheses emphasize that <m>x</m> is inside the logarithm and the addition of 3 is not.
+            <alert>Note:</alert> If the argument inside the logarithm is a more complicated expression rather than just a number or a variable, we use parentheses around it. Often we use parentheses even if the argument is just a number or a variable. In other words, <m>\log_{10}x</m> and <m>\log_{10}(x)</m> are two different ways to denote the same thing. However, <m>\log_{10}(x+3)</m> and <m>\log_{10} x+3</m> are <em>not</em> the same, as in one case <m>x+3</m> is inside the logarithm and in the other case only <m>x</m> is inside the logarithm. It would be more clear for us to write <m>\log_{10} (x)+3</m> rather than <m>\log_{10} x+3</m>, as the parentheses emphasize that <m>x</m> is inside the logarithm and the addition of <m>3</m> is not.
         </p>
 
         <example>
@@ -210,7 +210,7 @@
 
         <p>
             <ul>
-                <li><p>If <m>w</m> is negative or 0, <m>\log_{b} w</m> is undefined as <m>b^p\gt0</m> for any power <m>p</m>.</p></li>
+                <li><p>If <m>w</m> is negative or <m>0</m>, <m>\log_{b} w</m> is undefined as <m>b^p\gt0</m> for any power <m>p</m>.</p></li>
                 <li><p><m>\log_{b} 1=0</m> as <m>b^0=1</m> for any <m>b</m>.</p></li>
             </ul>
         </p>

@@ -33,34 +33,34 @@
 
     <introduction>
         <p>
-            In 1897, Amos Dolbear published the article <q>The Cricket as a Thermometer.</q> This paper included the formulation of what is now known as Dolbear's Law: a formula that states the relationship between the air temperature and the number of times that a cricket chirps in a given span of time. This law states that the air temperature <m>T</m> in degrees Fahrenheit is a function of the number of times <m>N</m> that a cricket chirps in 15 seconds; that is
+            In 1897, Amos Dolbear published the article <q>The Cricket as a Thermometer.</q> This paper included the formulation of what is now known as Dolbear's Law: a formula that states the relationship between the air temperature and the number of times that a cricket chirps in a given span of time. This law states that the air temperature <m>T</m> in degrees Fahrenheit is a function of the number of times <m>N</m> that a cricket chirps in <m>15</m> seconds; that is
             <md>
                 T = f(N) = N + 40.
             </md>
-            So, if a cricket chirps 20 times in 15 seconds, then the temperature must be given by
+            So, if a cricket chirps <m>20</m> times in <m>15</m> seconds, then the temperature must be given by
             <md>
                 f(20) = 20 + 40 = 60^\circ \text{F}.
             </md>
         </p>
 
         <p>
-            What if it was known that the temperature was <m>70^\circ \text{F}</m>? How would we determine how many times a cricket would be expected to chirp in a 15-second time interval at this temperature? We could set <m>f(N) = 70</m> and solve for <m>N</m>:
+            What if it was known that the temperature was <m>70^\circ \text{F}</m>? How would we determine how many times a cricket would be expected to chirp in a <m>15</m>-second time interval at this temperature? We could set <m>f(N) = 70</m> and solve for <m>N</m>:
             <md>
                 <mrow>N + 40 \amp= 70</mrow>
                 <mrow>N + 40 \textcolor{blue}{-40} \amp= 70 \textcolor{blue}{-40}</mrow>
                 <mrow>N \amp= 30.</mrow>
             </md>
-            Thus at a temperature of <m>70^\circ \text{F}</m>, a cricket would be expected to chirp 30 times in a 15-second time interval.
+            Thus at a temperature of <m>70^\circ \text{F}</m>, a cricket would be expected to chirp <m>30</m> times in a <m>15</m>-second time interval.
         </p>
 
         <p>
-            In fact, if we wanted to know how many times a cricket would be expected to chirp in a 15-second time interval at any specific temperature <m>T</m>, we could set <m>f(N) = T</m> and solve for <m>N</m>:
+            In fact, if we wanted to know how many times a cricket would be expected to chirp in a <m>15</m>-second time interval at any specific temperature <m>T</m>, we could set <m>f(N) = T</m> and solve for <m>N</m>:
             <md>
                 <mrow>N + 40 \amp= T</mrow>
                 <mrow>N + 40 \textcolor{blue}{-40} \amp= T \textcolor{blue}{-40}</mrow>
                 <mrow>N \amp= T - 40.</mrow>
             </md>
-            Now we have the number of times a cricket will chirp in a 15-second time interval written as a function of the air temperature:
+            Now we have the number of times a cricket will chirp in a <m>15</m>-second time interval written as a function of the air temperature:
             <md>
                 N = g(T) = T - 40.
             </md>

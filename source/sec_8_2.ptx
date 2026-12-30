@@ -242,7 +242,7 @@ ticklabel style={fill=white},
             <statement>
                 <p>
                     <ul>
-                        <li><p>An angle of <alert>1 radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
+                        <li><p>An angle of <alert><m>1</m> radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
                         <li><p>An angle of <alert><m>-1</m> radian</alert> is the angle in standard position, in the clockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
                     </ul>
                 </p>
@@ -299,7 +299,7 @@ y post scale = 1.2,
             <md>
                 1^\circ = \frac{\pi}{180} \text{ radians},  \quad 1 \text{ radian} = \frac{180}{\pi}^\circ.
             </md>
-            Note that <m>1^{\circ} \approx 0.0175</m> rad and 1 rad <m>\approx 57.296^{\circ}</m>.
+            Note that <m>1^{\circ} \approx 0.0175</m> rad and <m>1</m> rad <m>\approx 57.296^{\circ}</m>.
         </p>
 
         <example>
@@ -633,7 +633,7 @@ y post scale=1.6,
         <example>
             <statement>
                 <p>
-                    Find the arc length <m>s</m> spanned by an angle of <m>\pi/2</m> radians on the circle of radius 5 centimeters.
+                    Find the arc length <m>s</m> spanned by an angle of <m>\pi/2</m> radians on the circle of radius <m>5</m> centimeters.
                 </p>
             </statement>
 

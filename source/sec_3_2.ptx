@@ -175,7 +175,7 @@
                     <ol>
                         <li>
                             <p>
-                                To find the horizontal intercepts, we set the function equal to 0 and solve for <m>x</m>:
+                                To find the horizontal intercepts, we set the function equal to <m>0</m> and solve for <m>x</m>:
                                 <md>
                                     x^2+5x+6=0.
                                 </md>
@@ -200,7 +200,7 @@
 
                         <li>
                             <p>
-                                Again, we set the quadratic function equal to 0 and solve:
+                                Again, we set the quadratic function equal to <m>0</m> and solve:
                                 <md>
                                     z^2-49=0.
                                 </md>
@@ -564,7 +564,7 @@
         <example>
             <statement>
                 <p>
-                    A model rocket is launched from the ground with an initial velocity of 180 feet per second.
+                    A model rocket is launched from the ground with an initial velocity of <m>180</m> feet per second.
                     Let <m>H(t)</m> be the height of the rocket above the ground <m>t</m> seconds after launch.
                 </p>
 
@@ -597,8 +597,8 @@
                         <li>
                             <p>
                                 The model rocket is launched from the ground.
-                                Hence, the initial height <m>H_0</m> is 0 feet; that is, <m>H_0 = 0</m>.
-                                The initial velocity is 180 ft/sec.
+                                Hence, the initial height <m>H_0</m> is <m>0</m> feet; that is, <m>H_0 = 0</m>.
+                                The initial velocity is <m>180</m> ft/sec.
                                 Hence, <m>V_0 = 180</m>.
                                 The function that gives the height of the rocket after <m>t</m> seconds is:
                                 <md>
@@ -622,8 +622,8 @@
                                     -16 t ( t - 11.25 )=0.
                                 </md>
                                 The horizontal intercepts are thus <m>t=0</m> and <m>t=11.25</m>.
-                                So the height of the rocket is 0 feet above the ground at both time <m>t = 0</m><mdash/>that is, at the moment of launch<mdash/>and also at time <m>t = 11.25</m>, which is when the rocket comes back and hits the ground.
-                                Hence, the rocket hits the ground 11.25 seconds after launch.
+                                So the height of the rocket is <m>0</m> feet above the ground at both time <m>t = 0</m><mdash/>that is, at the moment of launch<mdash/>and also at time <m>t = 11.25</m>, which is when the rocket comes back and hits the ground.
+                                Hence, the rocket hits the ground <m>11.25</m> seconds after launch.
                             </p>
                         </li>
 
@@ -640,7 +640,7 @@
                                     H(5.75) = -16(5.75)^2 + 180(5.75) = 506
                                 </md>
                                 feet.
-                                So at its highest, the rocket reaches 506 feet.
+                                So at its highest, the rocket reaches <m>506</m> feet.
                                 The graph of the function <m>H(t)</m> explains everything:
                             </p>
 

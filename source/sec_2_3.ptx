@@ -41,7 +41,7 @@
         <statement>
             <p>
                 In her laboratory, a biologist is studying the growth of the larvae of a certain insect species during the last instar.
-                Her team takes weight measurements of the larvae every 6 hours for 48 hours beginning with <m>t=0</m>.
+                Her team takes weight measurements of the larvae every <m>6</m> hours for <m>48</m> hours beginning with <m>t=0</m>.
                 Let <m>W(t)</m> denote the average larval weight, in grams, at time <m>t</m>.
                 Here are the measurements they record rounded off to two decimal places <fn>Data source: <url href="http://www.biology.arizona.edu/biomath/tutorials/Linear/LinearModels.html">http://www.biology.arizona.edu/biomath/tutorials/Linear/LinearModels.html</url>, accessed: 6/12/20</fn>.
             </p>
@@ -279,7 +279,7 @@ $W(t)$ (grams) \amp \markcell{b1}{7.00} \amp \markcell{b2}{7.45} \amp \markcell{
                         </p>
 
                         <p>
-                            In <xref ref="example-ch2-larvae"/>, we could easily find the vertical intercept <m>b</m> as we were given the value of the function at 0.
+                            In <xref ref="example-ch2-larvae"/>, we could easily find the vertical intercept <m>b</m> as we were given the value of the function at <m>0</m>.
                             The table for <m>f(t)</m> does not directly give us the value <m>f(0)</m>, so we will use another point given in the table to set up an equation and solve for <m>b</m>.
                             Taking the point <m>(2,6)</m> from the table, we have that <m>f(2)=6</m>
                         </p>
@@ -326,7 +326,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
                             <md>
                                 m=\frac{\Delta h}{\Delta x}=\frac{1.5}{1}=1.5.
                             </md>
-                            We are given the value of <m>h</m> at 0: <m>h(0)=3</m>.
+                            We are given the value of <m>h</m> at <m>0</m>: <m>h(0)=3</m>.
                             Hence, <m>b=3</m>.
                             The formula for <m>h(x)</m> is:
                             <md>
@@ -343,7 +343,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
         <statement>
             <p>
                 A company purchased a computer system for <m>\$20300</m>.
-                The company accountant decided to depreciate the item over 5 years of its <q>useful life</q> for tax purposes.
+                The company accountant decided to depreciate the item over <m>5</m> years of its <q>useful life</q> for tax purposes.
                 The depreciated value of the system, <m>V(t)</m>, in dollars, reported to the IRS <m>t</m> years after the purchase (the so-called <q>carrying value</q> ) is given by:
             </p>
 
@@ -424,7 +424,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
 
     <p>
         The depreciation method used by the accountant in <xref ref="example-ch2-depreciation"/> is called <q>straight-line depreciation</q>.
-        The 5 years of useful life is prescribed by the IRS for each type of asset.
+        The <m>5</m> years of useful life is prescribed by the IRS for each type of asset.
         Information about how the value at the end of the asset's useful life, called the <q>salvage value</q>, is prescribed can be found in accounting books.
     </p>
 

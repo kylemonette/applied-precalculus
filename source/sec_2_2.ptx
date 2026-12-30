@@ -156,7 +156,7 @@
                                 <md>
                                     y-3=\frac{5}{2}x-\frac{5}{2}.
                                 </md>
-                                Adding 3 to both sides (which can be rewritten as <m>\dfrac{6}{2}</m> to obtain a common denominator) results in the slope-intercept form
+                                Adding <m>3</m> to both sides (which can be rewritten as <m>\dfrac{6}{2}</m> to obtain a common denominator) results in the slope-intercept form
                                 <md>
                                     y=\frac{5}{2}x+\frac{1}{2}.
                                 </md>
@@ -286,10 +286,10 @@
                     <ol>
                         <li>
                             <p>
-                                At first, it may seem that we don't have enough information to find a formula for <m>D(t)</m> as we only know the value of the function at a single point: <m>D(2)</m> =150.
+                                At first, it may seem that we don't have enough information to find a formula for <m>D(t)</m> as we only know the value of the function at a single point: <m>D(2) = 150</m>.
                                 However, we also know that Mr.
-                                Bell is driving at the constant speed of 40 mph.
-                                In the applied context of this example, this tells us that his distance from Reno is decreasing at the constant rate of 40 mph.
+                                Bell is driving at the constant speed of <m>40</m> mph.
+                                In the applied context of this example, this tells us that his distance from Reno is decreasing at the constant rate of <m>40</m> mph.
                                 A decreasing function has a negative rate of change, so we could say that <m>D(t)</m> is changing at the constant rate of <m>-40</m> mph.
                                 Furthermore, since the rate of change of <m>D(t)</m> is constant, the function <m>D(t)</m> is linear and its slope is the constant rate of change; that is, <m>m=-40</m>.
                                 With both the slope <m>m=-40</m> and the point <m>(2,150)</m>, we can write the point-slope form for <m>D(t)</m>:
@@ -322,7 +322,7 @@
                         <li>
                             <p>
                                 Mr.
-                                Bell will reach Reno when his distance from Reno is 0 miles; that is, at the value of <m>t</m> such that
+                                Bell will reach Reno when his distance from Reno is <m>0</m> miles; that is, at the value of <m>t</m> such that
                                 <md>
                                     D(t)=230-40t=0.
                                 </md>
@@ -558,7 +558,7 @@ xlabel=\(t\text{ (years)}\), ylabel=Population,
 
                             <p>
                                 The population of the French town overtakes the population of the Dutch town where the graphs of <m>F(t)</m> and <m>N(t)</m> cross.
-                                This appears to occur between years 8 and 9.
+                                This appears to occur between years <m>8</m> and <m>9</m>.
                                 As we have the formulas for both <m>F(t)</m> and <m>N(t)</m>, we can be more precise than this.
                             </p>
 
@@ -643,7 +643,7 @@ xlabel=\(t\text{ (years)}\), ylabel=Population,
                                     <mrow>12 \amp \; = \; t</mrow>
                                 </md>
                                 We find that the horizontal intercept is <m>t=12</m>.
-                                In practical terms, the horizontal intercept tells us that the car will have no value 12 years after it was purchased.
+                                In practical terms, the horizontal intercept tells us that the car will have no value <m>12</m> years after it was purchased.
                             </p>
                         </li>
 
@@ -675,7 +675,7 @@ xlabel=\(t\text{ (years)}\), ylabel=\(V\text{ (dollars)}\),
 
                             <p>
                                 While the line <m>y=15000-1250t</m> extends forever in both directions and has a domain of all real numbers, the domain of the function <m>V(t)</m> should be limited to <m>0\leq t \leq 12</m> for practical reasons.
-                                This is because the formula begins to model the applied scenario when the car was purchased at time <m>t=0</m> and ceases to model the applied scenario after 12 years have passed (it does not make sense for the value of the car to be negative).
+                                This is because the formula begins to model the applied scenario when the car was purchased at time <m>t=0</m> and ceases to model the applied scenario after <m>12</m> years have passed (it does not make sense for the value of the car to be negative).
                             </p>
                         </li>
                     </ol>

@@ -32,29 +32,29 @@
     </objectives>
 
     <p>
-        Suppose you wanted to convert 12000 inches to miles.
+        Suppose you wanted to convert <m>12000</m> inches to miles.
         The function
         <md>
             g(x) = \frac{1}{12}x
         </md>
-        takes an input <m>x</m> in inches and yields an output in feet (because there are 12 inches in one foot).
+        takes an input <m>x</m> in inches and yields an output in feet (because there are <m>12</m> inches in one foot).
         Similarly, the function
         <md>
             f(x) = \frac{1}{5280}x
         </md>
-        takes an input <m>x</m> in feet and yields an output in miles (because there are 5280 feet in a mile).
-        We could thus convert 12000 inches to miles by first converting it to feet by computing
+        takes an input <m>x</m> in feet and yields an output in miles (because there are <m>5280</m> feet in a mile).
+        We could thus convert <m>12000</m> inches to miles by first converting it to feet by computing
         <md>
             g(12000) = \frac{1}{12}(12000) = 1000
         </md>
-        and then taking 1000 feet and converting that to miles by calculating
+        and then taking <m>1000</m> feet and converting that to miles by calculating
         <md>
             f(1000) = \frac{1}{5280}(1000) \approx 0.189.
         </md>
     </p>
 
     <p>
-        Thus, we arrive at the conclusion that 12000 inches is approximately 0.189 miles.
+        Thus, we arrive at the conclusion that <m>12000</m> inches is approximately <m>0.189</m> miles.
     </p>
 
     <p>
@@ -304,8 +304,8 @@
 
         <solution>
             <p>
-                The sequence of operations that <m>h</m> performs on an input to obtain the output is: add 1, take the square root, take the reciprocal of the result.
-                We group them as follows: <q>add 1 and take the square root</q> for the inner function and <q>take the reciprocal</q> for the outer function.
+                The sequence of operations that <m>h</m> performs on an input to obtain the output is: add <m>1</m>, take the square root, take the reciprocal of the result.
+                We group them as follows: <q>add <m>1</m> and take the square root</q> for the inner function and <q>take the reciprocal</q> for the outer function.
                 In other words we take the inner function <m>g(x) = \sqrt{x + 1}</m> and the outer function <m>f(x) = \displaystyle\frac{1}{x}</m>.
                 It works as:
                 <md>
@@ -343,7 +343,7 @@
 
         <solution>
             <p>
-                The sequence of operations for <m>m(x)</m> is: take the cube, subtract 2 and then take the natural exponential of the result.
+                The sequence of operations for <m>m(x)</m> is: take the cube, subtract <m>2</m> and then take the natural exponential of the result.
                 The following functions should work: <m>g(x) = x^3 - 2</m>, <m>f(x) = e^x</m>.
                 Indeed:
                 <md>
