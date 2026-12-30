@@ -34,7 +34,7 @@ exponential growth; initial value: <m>120</m>; growth factor: <m>1.7</m>
 
 <solution>
 <p>
-exponential decay; initial value: <m>1500</m>; growth factor: <m>0.95</m>
+exponential decay; initial value: <m>1{,}500</m>; growth factor: <m>0.95</m>
 </p>
 </solution>
 </exercise>
@@ -77,7 +77,7 @@ exponential growth; initial value: <m>130</m>; growth factor: <m>1.02</m>
 <exercise xml:id="exercise_5_1_5">
 <introduction>
 <p>
-You deposit <m>\$2000</m> into a savings account that pays <m>3.5\%</m> annually. Let <m>B=B(t)</m> be your balance <m>t</m> years later.
+You deposit <m>\$2{,}000</m> into a savings account that pays <m>3.5\%</m> annually. Let <m>B=B(t)</m> be your balance <m>t</m> years later.
 </p>
 </introduction>
 
@@ -102,7 +102,7 @@ You deposit <m>\$2000</m> into a savings account that pays <m>3.5\%</m> annually
     </statement>
 <solution>
     <p>
-        <m>\$2544.56</m>
+        <m>\$2{,}544.56</m>
     </p>
 </solution>
 </task>
@@ -127,7 +127,7 @@ You deposit <m>\$2000</m> into a savings account that pays <m>3.5\%</m> annually
 <exercise xml:id="exercise_5_1_6">
 <introduction>
 <p>
-Let <m>V(t)</m> be the value, in dollars, of an antique desk <m>t</m> years after its purchase. The desk was purchased for <m>\$7000</m> and its value <m>V(t)</m> increases by <m>\$500</m> per year.
+Let <m>V(t)</m> be the value, in dollars, of an antique desk <m>t</m> years after its purchase. The desk was purchased for <m>\$7{,}000</m> and its value <m>V(t)</m> increases by <m>\$500</m> per year.
 </p>
 </introduction>
 
@@ -165,7 +165,7 @@ Let <m>V(t)</m> be the value, in dollars, of an antique desk <m>t</m> years afte
     </statement>
 <solution>
     <p>
-        <m>\$13000</m>
+        <m>\$13{,}000</m>
     </p>
 </solution>
 </task>
@@ -177,7 +177,7 @@ Let <m>V(t)</m> be the value, in dollars, of an antique desk <m>t</m> years afte
 <exercise xml:id="exercise_5_1_7">
 <introduction>
 <p>
-Let <m>V(t)</m> be the value, in dollars, of an antique desk, <m>t</m> years after its purchase. The desk was purchased for <m>\$7000</m> and its value <m>V(t)</m> increases by <m>9.5\%</m> per year.
+Let <m>V(t)</m> be the value, in dollars, of an antique desk, <m>t</m> years after its purchase. The desk was purchased for <m>\$7{,}000</m> and its value <m>V(t)</m> increases by <m>9.5\%</m> per year.
 </p>
 </introduction>
 
@@ -215,7 +215,7 @@ Let <m>V(t)</m> be the value, in dollars, of an antique desk, <m>t</m> years aft
     </statement>
 <solution>
     <p>
-        <m>\$20800.20</m>
+        <m>\$20{,}800.20</m>
     </p>
 </solution>
 </task>
@@ -227,7 +227,7 @@ Let <m>V(t)</m> be the value, in dollars, of an antique desk, <m>t</m> years aft
 <exercise xml:id="exercise_5_1_8">
 <introduction>
 <p>
-Let <m>P(t)</m> be the population of a town <m>t</m> years after the year 1990. The population <m>P(t)</m> was <m>12000</m> people in 1990, that is, at <m>t=0</m>, and it has been increasing by <m>750</m> people each year.
+Let <m>P(t)</m> be the population of a town <m>t</m> years after the year 1990. The population <m>P(t)</m> was <m>12{,}000</m> people in 1990, that is, at <m>t=0</m>, and it has been increasing by <m>750</m> people each year.
 </p>
 </introduction>
 
@@ -264,7 +264,7 @@ Let <m>P(t)</m> be the population of a town <m>t</m> years after the year 1990. 
 <exercise xml:id="exercise_5_1_9">
 <introduction>
 <p>
-Let <m>P(t)</m> be the population of a town <m>t</m> years after the year 1990. The population <m>P(t)</m> was <m>12000</m> people in 1990, that is, at <m>t=0</m>, and it has been increasing by the factor <m>1.107</m> each year.
+Let <m>P(t)</m> be the population of a town <m>t</m> years after the year 1990. The population <m>P(t)</m> was <m>12{,}000</m> people in 1990, that is, at <m>t=0</m>, and it has been increasing by the factor <m>1.107</m> each year.
 </p>
 </introduction>
 

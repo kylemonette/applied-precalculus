@@ -342,7 +342,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
     <example xml:id="example-ch2-depreciation">
         <statement>
             <p>
-                A company purchased a computer system for <m>\$20300</m>.
+                A company purchased a computer system for <m>\$20{,}300</m>.
                 The company accountant decided to depreciate the item over <m>5</m> years of its <q>useful life</q> for tax purposes.
                 The depreciated value of the system, <m>V(t)</m>, in dollars, reported to the IRS <m>t</m> years after the purchase (the so-called <q>carrying value</q>) is given by:
             </p>
@@ -405,7 +405,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
                         </p>
 
                         <p>
-                            From the above, we conclude that the computer system depreciates by <m>\$3060</m> each of the five years.
+                            From the above, we conclude that the computer system depreciates by <m>\$3{,}060</m> each of the five years.
                         </p>
                     </li>
 
@@ -437,7 +437,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
     </p>
 
     <p>
-        The computer system is depreciating by <m>\$3060</m> each year, so the slope of the associated line is <m>-3060</m>.
+        The computer system is depreciating by <m>\$3{,}060</m> each year, so the slope of the associated line is <m>-3{,}060</m>.
         The graph of the depreciated value <m>V(t)</m> for <m>0\leq t\leq 5</m> is the straight line shown below.
     </p>
 

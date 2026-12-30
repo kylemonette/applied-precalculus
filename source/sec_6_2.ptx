@@ -217,7 +217,7 @@
 
             <solution>
                 <p>
-                    Before applying the logarithm to both sides, it is best to divide both sides by <m>1000</m>:
+                    Before applying the logarithm to both sides, it is best to divide both sides by <m>1{,}000</m>:
                     <md>
                         1.05^t = \frac{2000}{1000}.
                     </md>

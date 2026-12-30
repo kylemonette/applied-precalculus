@@ -119,7 +119,7 @@
         <example>
             <statement>
                 <p>
-                    You deposit <m>\$3000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in <xref ref="sec_5_1"/>, the formula for <m>B(t)</m> is
+                    You deposit <m>\$3{,}000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in <xref ref="sec_5_1"/>, the formula for <m>B(t)</m> is
                     <md>
                         B(t) = 3000(1.0443)^t.
                     </md>
@@ -133,7 +133,7 @@
                     <md>
                         B(t) = 3000(1.0443)^{t} = 2 \cdot 3000.
                     </md>
-                    Dividing both sides by <m>3000</m> results in
+                    Dividing both sides by <m>3{,}000</m> results in
                     <md>
                         1.0443^t = 2.
                     </md>
@@ -165,10 +165,10 @@
                 </tabular>
 
                 <p>
-                    This shows that it takes approximately <m>16</m> years for your initial deposit <m>\$3000</m> to double to <m>\$6000</m>.
+                    This shows that it takes approximately <m>16</m> years for your initial deposit <m>\$3{,}000</m> to double to <m>\$6{,}000</m>.
                     That is, the doubling time is approximately <m>16</m> years.
-                    After approximately another <m>16</m> years, the balance <m>\$6000</m> doubles again, and so on.
-                    After <m>48</m> years, your balance will be roughly <m>\$24000</m>.
+                    After approximately another <m>16</m> years, the balance <m>\$6{,}000</m> doubles again, and so on.
+                    After <m>48</m> years, your balance will be roughly <m>\$24{,}000</m>.
                 </p>
             </solution>
         </example>
@@ -180,7 +180,7 @@
         <example>
             <statement>
                 <p>
-                    The value <m>V(t)</m>, in dollars, of an investment <m>t</m> years after an initial amount of <m>\$2000</m> was invested is given by
+                    The value <m>V(t)</m>, in dollars, of an investment <m>t</m> years after an initial amount of <m>\$2{,}000</m> was invested is given by
                     <md>
                         V(t) = 2000 \cdot 2^{t / 10}.
                     </md>
@@ -491,7 +491,7 @@
         <example>
             <statement>
                 <p>
-                    Find a formula <m>V(t) = A \cdot b^t</m> for the value of an investment initially worth <m>1500</m> that grows <m>12\%</m> every <m>6</m> years.
+                    Find a formula <m>V(t) = A \cdot b^t</m> for the value of an investment initially worth <m>1{,}500</m> that grows <m>12\%</m> every <m>6</m> years.
                 </p>
             </statement>
 

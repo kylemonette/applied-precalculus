@@ -155,7 +155,7 @@ For each of the following, write a formula for an exponential function in the fo
 <exercise xml:id="exercise-5_4_9">
 <statement>
 <p>
-The population of a town begins with <m>1500</m> people at <m>t=0</m> and doubles every <m>8</m> years.
+The population of a town begins with <m>1{,}500</m> people at <m>t=0</m> and doubles every <m>8</m> years.
 </p>
 </statement>
 
@@ -334,7 +334,7 @@ x post scale = 1.0
     </statement>
 <solution>
     <p>
-        <m>2000</m> bacteria
+        <m>2{,}000</m> bacteria
     </p>
 </solution>
 </task>

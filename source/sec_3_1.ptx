@@ -643,7 +643,7 @@ xlabel=\(p\), ylabel=\(R\),
                                     R(100)=-6(100)^2+1200(100)=60000.
                                 </md>
                                 Since the vertex is <m>(100,60000)</m>, the maximum revenue occurs when a price of <m>\$100</m> is charged per chair.
-                                The maximum revenue is <m>\$60,000</m>.
+                                The maximum revenue is <m>\$60{,}000</m>.
                             </p>
                         </li>
                     </ol>

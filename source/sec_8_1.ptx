@@ -38,7 +38,7 @@
         <example xml:id="example-ch8-hare">
             <statement>
                 <p>
-                    Each year a hare population, <m>H = H(t)</m>, in a national park changes with the seasons. The population is at its minimum of <m>1000</m> hares in January. In the summer, when the weather gets warm and the grass is green, the population grows in size to <m>5000</m>. By the following January, the population decreases again to <m>1000</m> hares. The same cycle repeats every year. Let <m>t</m> be measured in months and <m>t = 0</m> correspond to January. The graph of the population function <m>H(t)</m> is as follows:
+                    Each year a hare population, <m>H = H(t)</m>, in a national park changes with the seasons. The population is at its minimum of <m>1{,}000</m> hares in January. In the summer, when the weather gets warm and the grass is green, the population grows in size to <m>5{,}000</m>. By the following January, the population decreases again to <m>1{,}000</m> hares. The same cycle repeats every year. Let <m>t</m> be measured in months and <m>t = 0</m> correspond to January. The graph of the population function <m>H(t)</m> is as follows:
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_1">
@@ -125,7 +125,7 @@ trig format plots = rad,
             <md>
                 \frac{5000 + 1000}{2} = 3000.
             </md>
-            The midline is the horizontal line through <m>3000</m>; that is, the line <m>H = 3000</m>. The graph of <m>H(t)</m> above illustrates all three concepts.
+            The midline is the horizontal line through <m>3{,}000</m>; that is, the line <m>H = 3000</m>. The graph of <m>H(t)</m> above illustrates all three concepts.
         </p>
 
         <p>

@@ -235,7 +235,7 @@
                 <p>
                     The initial value <m>b=4500</m> is measured in number of people.
                     It represents the initial number of residents in the town of Linesville, i.e., the number of residents at <m>t=0</m>.
-                    As time <m>t=0</m> corresponds to the year 2010, this means that the population of Linesville was <m>4500</m> people in 2010.
+                    As time <m>t=0</m> corresponds to the year 2010, this means that the population of Linesville was <m>4{,}500</m> people in 2010.
                 </p>
             </solution>
         </example>

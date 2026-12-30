@@ -201,7 +201,7 @@
 
                         <li>
                             <p>
-                                The Empire State Building is <quantity><mag>1250</mag><unit base="foot"/></quantity> tall.
+                                The Empire State Building is <m>1{,}250</m> <quantity><unit base="foot"/></quantity> tall.
                                 How long will it take for the ball to hit the ground?
                             </p>
                         </li>
@@ -220,7 +220,7 @@
 
                         <li>
                             <p>
-                                The ball will hit the ground when it has traveled <m>1250</m> feet.
+                                The ball will hit the ground when it has traveled <m>1{,}250</m> feet.
                                 That is, for a positive <m>t</m> such that:
                                 <md>
                                     d(t) = 16t^2 = 1250.

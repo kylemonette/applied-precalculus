@@ -286,7 +286,7 @@ approximately <m>16.32</m> hours; yes
 <exercise xml:id="exercise_6_3_10">
 <introduction>
 <p>
-The value of an antique chair, <m>V(t)</m>, <m>t</m> years after it was purchased for <m>\$7000</m> increases by <m>15\%</m> per year.
+The value of an antique chair, <m>V(t)</m>, <m>t</m> years after it was purchased for <m>\$7{,}000</m> increases by <m>15\%</m> per year.
 </p>
 </introduction>
 
@@ -306,7 +306,7 @@ Write a formula for <m>V(t)</m> in the form <m>V(t)=A\cdot b^t</m>.
 <task>
 <statement>
 <p>
-When will the value reach <m>\$16000</m>?
+When will the value reach <m>\$16{,}000</m>?
 </p>
 </statement>
 <solution>

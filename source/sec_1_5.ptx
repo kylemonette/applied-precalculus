@@ -53,8 +53,8 @@
 
             <li>
                 <p>
-                    Suppose that the value of your car changes at the rate <m>-1500</m> dollars/year.
-                    The rate of change is negative, meaning that the value of the car <em>decreases</em> by <m>1500</m> dollars each year.
+                    Suppose that the value of your car changes at the rate <m>-1{,}500</m> dollars/year.
+                    The rate of change is negative, meaning that the value of the car <em>decreases</em> by <m>1{,}500</m> dollars each year.
                     In general, a quantity that changes at a negative rate is decreasing while one that changes at a positive rate is increasing.
                 </p>
             </li>
