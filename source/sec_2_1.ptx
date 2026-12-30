@@ -89,22 +89,22 @@
                         </row>
 
                         <row>
-                            <cell>0 hours</cell>
+                            <cell><m>0</m> hours</cell>
                             <cell><m>5(0)+60=\$60</m></cell>
                         </row>
 
                         <row>
-                            <cell>1 hour</cell>
+                            <cell><m>1</m> hour</cell>
                             <cell><m>5(1)+60=\$65</m></cell>
                         </row>
 
                         <row>
-                            <cell>2 hours</cell>
+                            <cell><m>2</m> hours</cell>
                             <cell><m>5(2)+60=\$70</m></cell>
                         </row>
 
                         <row>
-                            <cell>3 hours</cell>
+                            <cell><m>3</m> hours</cell>
                             <cell><m>5(3)+60=\$75</m></cell>
                         </row>
 
@@ -178,7 +178,7 @@
         </p>
 
         <p>
-            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of 5 dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60.</m> In general, for linear functions <mdash/> and only for linear functions <mdash/> the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
+            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of <m>5</m> dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60</m>. In general, for linear functions<mdash/>and only for linear functions<mdash/>the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
         </p>
 
         <theorem xml:id="res-ch2-slope-roc">
@@ -235,7 +235,7 @@
                 <p>
                     The initial value <m>b=4500</m> is measured in number of people.
                     It represents the initial number of residents in the town of Linesville, i.e., the number of residents at <m>t=0</m>.
-                    As time <m>t=0</m> corresponds to the year 2010, this means that the population of Linesville was 4500 people in 2010.
+                    As time <m>t=0</m> corresponds to the year 2010, this means that the population of Linesville was <m>4{,}500</m> people in 2010.
                 </p>
             </solution>
         </example>
@@ -243,7 +243,7 @@
         <example xml:id="example-ch2-water-leak">
             <statement>
                 <p>
-                    A container holding 50 gallons of water has sprung a leak.
+                    A container holding <m>50</m> gallons of water has sprung a leak.
                     Water is leaking out at a rate of <m>5</m> gallons/hour.
                     Let <m>W(t)</m> be the amount of water in the container, in gallons, <m>t</m> hours after the leak began.
                     Find a formula for the function <m>W(t)</m>.
@@ -257,7 +257,7 @@
                 </p>
 
                 <p>
-                    The amount of water in the container is <em>decreasing</em> at a rate 5 gallons/hour.
+                    The amount of water in the container is <em>decreasing</em> at a rate <m>5</m> gallons/hour.
                     This means that the rate of change or slope of <m>W(t)</m> is <m>-5</m> gallons/hour.
                     That is, <m>m=-5</m>.
                 </p>
@@ -392,7 +392,7 @@ x post scale = 1.2
 
             <solution>
                 <p>
-                    The slope <m>m=-5</m> is negative, and thus the graph is decreasing: for each 1 hour increase in <m>t</m>, <m>W(t)</m> decreases by <m>5</m>.
+                    The slope <m>m=-5</m> is negative, and thus the graph is decreasing: for each <m>1</m> hour increase in <m>t</m>, <m>W(t)</m> decreases by <m>5</m>.
                     The vertical intercept is <m>b=50</m> gallons.
                     Using this information, we construct the following graph.
                 </p>
@@ -440,7 +440,7 @@ xlabel=\(t\text{ (hours)}\), ylabel=\(W\text{ (gallons)}\),
             <md>
                 \frac{f(x_2)-f(x_1)}{x_2-x_1} \; = \;\frac{y_2-y_1}{x_2-x_1}.
             </md>
-            Since the average rate of change between any two points on a linear function <em>is</em> its slope (see <xref ref="res-ch2-slope-roc"/> ), the above is the value of <m>m</m>.
+            Since the average rate of change between any two points on a linear function <em>is</em> its slope (see <xref ref="res-ch2-slope-roc"/>), the above is the value of <m>m</m>.
         </p>
 
         <theorem>
@@ -688,20 +688,20 @@ xlabel=\(t\), ylabel=\(y\)
         <title>Constant Functions, Horizontal and Vertical Lines</title>
 
         <p>
-            In <xref ref="example-ch2-slope0"/>, we encountered a linear function with slope 0 but did not go into great detail about what this means.
+            In <xref ref="example-ch2-slope0"/>, we encountered a linear function with slope <m>0</m> but did not go into great detail about what this means.
             To further explore the concept, consider the linear function
             <md>
                 f(x)=3.
             </md>
             The formula for this function can be rewritten as <m>f(x)=0\cdot x+3</m>.
-            The slope of this function is 0 and the <m>y</m>-intercept is 3.
+            The slope of this function is <m>0</m> and the <m>y</m>-intercept is <m>3</m>.
             We can see that for every <m>x</m>, the value of the function is the same; that is, <m>f(x)=3</m> for all <m>x</m>.
-            We say that the function <m>f(x)=3</m> is <alert>constant</alert> because it is constantly equal to 3.
-            Using the rate of change interpretation of the slope of a linear function, it is unsurprising that the function is constant — the rate of change or slope of the function being <m>m=0</m> implies that the function doesn't change.
+            We say that the function <m>f(x)=3</m> is <alert>constant</alert> because it is constantly equal to <m>3</m>.
+            Using the rate of change interpretation of the slope of a linear function, it is unsurprising that the function is constant<mdash/>the rate of change or slope of the function being <m>m=0</m> implies that the function doesn't change.
         </p>
 
         <p>
-            The graph of the function <m>f(x)=3</m> consists of all points on the plane for which <m>y=3</m>, resulting in a horizontal line through the <m>y</m>-value 3 as depicted below.
+            The graph of the function <m>f(x)=3</m> consists of all points on the plane for which <m>y=3</m>, resulting in a horizontal line through the <m>y</m>-value <m>3</m> as depicted below.
         </p>
 
         <image width="50%" xml:id="fig_2_1_6">
@@ -742,7 +742,7 @@ xlabel=\(x\), ylabel=\(y\)
         </p>
 
         <p>
-            Vertical lines <mdash/> lines parallel to the <m>y</m>-axis <mdash/> are <em>not</em> graphs of functions.
+            Vertical lines<mdash/>lines parallel to the <m>y</m>-axis<mdash/>are <em>not</em> graphs of functions.
             A vertical line consists of all points for which the <m>x</m>-coordinate is constant.
             Take for example the line <m>x=-1</m> which is graphed below.
         </p>
@@ -772,7 +772,7 @@ xlabel=\(x\), ylabel=\(y\)
         </aside>
 
         <p>
-            This line is not the graph of any function <m>y=f(x)</m> as for the single input <m>x=-1</m> there is more than one output <mdash/> infinitely many outputs, in fact.
+            This line is not the graph of any function <m>y=f(x)</m> as for the single input <m>x=-1</m> there is more than one output<mdash/>infinitely many outputs, in fact.
             You can reach the same conclusion by using the Vertical Line Test.
             There exists a vertical line (the line <m>x=-1</m> itself) that crosses the graph of <m>x=-1</m> more than once (everywhere, actually).
             Therefore the graph of <m>x=-1</m> is not a function.

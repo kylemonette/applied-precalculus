@@ -42,7 +42,7 @@
     <example>
         <statement>
             <p>
-                Graph the function of <xref ref="example-ch5-ecoli"/> that describes the population <m>P</m> of E. coli bacteria in a laboratory culture <m>t</m> minutes after the experiment began:
+                Graph the function of <xref ref="example-ch5-ecoli"/> that describes the population <m>P</m> of <em>E. coli</em> bacteria in a laboratory culture <m>t</m> minutes after the experiment began:
                 <md>
                     P = f(t) = 2000(1.0353)^t.
                 </md>
@@ -104,7 +104,7 @@ x post scale = 1.2
             </image>
 
             <p>
-                The function increases, and increasingly fast: the population of E. coli bacteria grows faster and faster over time.
+                The function increases, and increasingly fast: the population of <em>E. coli</em> bacteria grows faster and faster over time.
             </p>
 
             <p>
@@ -120,7 +120,7 @@ x post scale = 1.2
                 <md>
                     D(t) = 10(0.74)^t
                 </md>
-                that shows the amount of Diazepam, in mg, left in the body <m>t</m> days after a single <m>10</m> mg dose.
+                that shows the amount of Diazepam, in <quantity><unit prefix="milli" base="gram"/></quantity>, left in the body <m>t</m> days after a single <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> dose.
             </p>
 
             <p>
@@ -139,7 +139,7 @@ x post scale = 1.2
                 </row>
 
                 <row>
-                    <cell><m>D</m> (mg)</cell>
+                    <cell><m>D</m> (<quantity><unit prefix="milli" base="gram"/></quantity>)</cell>
                     <cell><m>10</m></cell>
                     <cell><m>7.4</m></cell>
                     <cell><m>5.5</m></cell>

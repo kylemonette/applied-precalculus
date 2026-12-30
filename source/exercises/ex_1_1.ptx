@@ -54,7 +54,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
     </statement>
 <solution>
     <p>
-        The amount of caffeine in a person's body <m>0</m> hours after drinking a cup of coffee is 96 mg.
+        The amount of caffeine in a person's body <m>0</m> hours after drinking a cup of coffee is <quantity><mag>96</mag><unit prefix="milli" base="gram"/></quantity>.
     </p>
 </solution>
 </task>
@@ -67,7 +67,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
     </statement>
 <solution>
     <p>
-        The amount of caffeine in a person's body <m>5</m> hours after drinking a cup of coffee is 48 mg.
+        The amount of caffeine in a person's body <m>5</m> hours after drinking a cup of coffee is <quantity><mag>48</mag><unit prefix="milli" base="gram"/></quantity>.
     </p>
 </solution>
 </task>
@@ -79,7 +79,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
         </p>
     </statement>
 <solution>
-    <p>The amount of caffeine in a person's body <m>24</m> hours after drinking a cup of coffee is approximately 0 mg.</p>
+    <p>The amount of caffeine in a person's body <m>24</m> hours after drinking a cup of coffee is approximately <quantity><mag>0</mag><unit prefix="milli" base="gram"/></quantity>.</p>
 </solution>
 </task>
 </exercise>
@@ -109,7 +109,7 @@ The total number of units, <m>P</m>, produced after <m>t</m> hours of production
     </statement>
 <solution>
     <p>
-        A total of 10 units of the product are produced in 1 hour.
+        A total of <m>10</m> units of the product are produced in <m>1</m> hour.
     </p>
 </solution>
 </task>
@@ -122,7 +122,7 @@ The total number of units, <m>P</m>, produced after <m>t</m> hours of production
     </statement>
 <solution>
     <p>
-        A total of 0 units of the product are produced in 0 hours.
+        A total of <m>0</m> units of the product are produced in <m>0</m> hours.
     </p>
 </solution>
 </task>
@@ -135,7 +135,7 @@ The total number of units, <m>P</m>, produced after <m>t</m> hours of production
     </statement>
 <solution>
     <p>
-        A total of approximately 29 units of the product are produced in 3 hours.
+        A total of approximately <m>29</m> units of the product are produced in <m>3</m> hours.
     </p>
 </solution>
 </task>
@@ -210,7 +210,7 @@ where the term <m>0.20p</m> corresponds to a <m>20\%</m> tip.
 <exercise xml:id="exercise_1_1_5">
 <introduction>
 <p>
-A bakery makes 6 batches of cookies an hour, with a batch typically consisting of 12 cookies. The total number of batches baked, <m>B</m>, is measured as function of time <m>t</m>, in hours, so that <m>B=f(t)=6t</m>.
+A bakery makes <m>6</m> batches of cookies an hour, with a batch typically consisting of <m>12</m> cookies. The total number of batches baked, <m>B</m>, is measured as function of time <m>t</m>, in hours, so that <m>B=f(t)=6t</m>.
 </p>
 </introduction>
 
@@ -246,7 +246,7 @@ A bakery makes 6 batches of cookies an hour, with a batch typically consisting o
     </statement>
 <solution>
     <p>
-        <m>f(3)=18</m>; The bakery makes 18 batches of cookies (or approximately 216 cookies) in 3 hours.
+        <m>f(3)=18</m>; The bakery makes <m>18</m> batches of cookies (or approximately <m>216</m> cookies) in <m>3</m> hours.
     </p>
 </solution>
 </task>
@@ -272,12 +272,12 @@ A driver is heading to a faraway town. The amount of fuel, <m>G</m>, in gallons,
 <task>
     <statement>
         <p>
-        What does the statement <m>f(70)=6</m> tell you in practical terms? What are units of the numbers 70 and 6?
+        What does the statement <m>f(70)=6</m> tell you in practical terms? What are units of the numbers <m>70</m> and <m>6</m>?
         </p>
     </statement>
 <solution>
     <p>
-        The amount of fuel left in the fuel tank 70 miles into the drive is 6 gallons.
+        The amount of fuel left in the fuel tank <m>70</m> miles into the drive is <m>6</m> gallons.
     </p>
 </solution>
 </task>
@@ -290,7 +290,7 @@ A driver is heading to a faraway town. The amount of fuel, <m>G</m>, in gallons,
     </statement>
 <solution>
     <p>
-        The amount of fuel left in the fuel tank 200 miles into the drive is 1 gallon.
+        The amount of fuel left in the fuel tank <m>200</m> miles into the drive is <m>1</m> gallon.
     </p>
 </solution>
 </task>
@@ -717,7 +717,7 @@ A URI student tutors for MTH 103. The cost of each session in terms of hours, <m
 <task>
     <statement>
         <p>
-        What is the cost of a 3 hour session?
+        What is the cost of a <m>3</m> hour session?
         </p>
     </statement>
 <solution>
@@ -764,7 +764,7 @@ The value of a car, <m>V</m>, in dollars, <m>t</m> years after purchase is given
     </statement>
 <solution>
     <p>
-        <m>\$16500</m>
+        <m>\$16{,}500</m>
     </p>
 </solution>
 </task>
@@ -777,7 +777,7 @@ The value of a car, <m>V</m>, in dollars, <m>t</m> years after purchase is given
     </statement>
 <solution>
     <p>
-        <m>\$9000</m>
+        <m>\$9{,}000</m>
     </p>
 </solution>
 </task>
@@ -806,7 +806,7 @@ The value of a car, <m>V</m>, in dollars, <m>t</m> years after purchase is given
 <introduction>
 <!-- \footnote{https://www.weather.gov/safety/lightning-science-thunder, accessed: 6/26/20}. -->
 <p>
-Since you see lightning immediately and it takes the sound of thunder about 5 seconds to travel a mile, you can calculate the distance between you and the lightning. Count the number of seconds, <m>S</m>, between the flash of lightning and the sound of thunder. Then the distance, <m>D</m>, in miles, between you and the lightning is given by the function:
+Since you see lightning immediately and it takes the sound of thunder about <m>5</m> seconds to travel a mile, you can calculate the distance between you and the lightning. Count the number of seconds, <m>S</m>, between the flash of lightning and the sound of thunder. Then the distance, <m>D</m>, in miles, between you and the lightning is given by the function:
 <md>
 D=\frac{S}{5}
 </md>
@@ -829,7 +829,7 @@ D=\frac{S}{5}
 <task>
     <statement>
         <p>
-        How far is the lightning if you counted 4 seconds between the flash and the thunder?
+        How far is the lightning if you counted <m>4</m> seconds between the flash and the thunder?
         </p>
     </statement>
 <solution>
@@ -876,7 +876,7 @@ Find a formula for a function <m>h(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>h</m> multiplies the input by 7 then adds <m>5</m> to the result.
+        <m>h</m> multiplies the input by <m>7</m> then adds <m>5</m> to the result.
         </p>
     </statement>
 <solution>
@@ -889,7 +889,7 @@ Find a formula for a function <m>h(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>h</m> adds <m>5</m> to the input and then multiplies the result by 7.
+        <m>h</m> adds <m>5</m> to the input and then multiplies the result by <m>7</m>.
         </p>
     </statement>
 <solution>
@@ -915,7 +915,7 @@ Find a formula for a function <m>f(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>f</m> takes the square of the input, multiplies the result by 5, then subtracts 8.
+        <m>f</m> takes the square of the input, multiplies the result by <m>5</m>, then subtracts <m>8</m>.
         </p>
     </statement>
 <solution>
@@ -928,7 +928,7 @@ Find a formula for a function <m>f(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>f</m> multiplies the input by 5, takes the square of the result, then subtracts 8.
+        <m>f</m> multiplies the input by <m>5</m>, takes the square of the result, then subtracts <m>8</m>.
         </p>
     </statement>
 <solution>
@@ -941,7 +941,7 @@ Find a formula for a function <m>f(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>f</m> subtracts 8 from the input, takes the square of the result, then multiplies by 5.
+        <m>f</m> subtracts <m>8</m> from the input, takes the square of the result, then multiplies by <m>5</m>.
         </p>
     </statement>
 <solution>
@@ -971,7 +971,7 @@ Find a formula for a function <m>g(x)</m> for each of the following scenarios:
 <task>
     <statement>
         <p>
-        <m>g</m> takes the input, divides it by 3, then adds this to the square root of the input times 4.
+        <m>g</m> takes the input, divides it by <m>3</m>, then adds this to the square root of the input times <m>4</m>.
         </p>
     </statement>
 <solution>

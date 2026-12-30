@@ -36,7 +36,7 @@ For each of the following data tables, check if the data can possibly correspond
 
 <solution>
 <p>
-possible exponential function; <m>f(t)=5000(0.8)^t</m>; initial value: <m>5000</m>; growth factor: <m>0.8</m>
+possible exponential function; <m>f(t)=5000(0.8)^t</m>; initial value: <m>5{,}000</m>; growth factor: <m>0.8</m>
 </p>
 </solution>
 </exercise>
@@ -130,7 +130,7 @@ not an exponential function
 
 <solution>
 <p>
-possible exponential function; <m>h(t)=1024(1.25)^t</m>; initial value: <m>1024</m>; growth factor: <m>1.25</m>
+possible exponential function; <m>h(t)=1024(1.25)^t</m>; initial value: <m>1{,}024</m>; growth factor: <m>1.25</m>
 </p>
 </solution>
 </exercise>
@@ -326,7 +326,7 @@ Barometric pressure<fn><url href="https://en.wikipedia.org/wiki/Barometric_formu
 
 <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
 <row bottom="minor">
-<cell><m>H</m> (km)</cell>
+<cell><m>H</m> (<quantity><unit prefix="kilo" base="meter"/></quantity>)</cell>
 <cell><m>0</m></cell>
 <cell><m>1</m></cell>
 <cell><m>2</m></cell>
@@ -386,7 +386,7 @@ Barometric pressure<fn><url href="https://en.wikipedia.org/wiki/Barometric_formu
 <task>
     <statement>
         <p>
-        The summit of Mount Everest is at <m>8848</m> meters above sea level. What is the barometric pressure at the top of Mount Everest?
+        The summit of Mount Everest is at <m>8{,}848</m> meters above sea level. What is the barometric pressure at the top of Mount Everest?
         </p>
     </statement>
 <solution>

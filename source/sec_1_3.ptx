@@ -32,12 +32,12 @@
     </objectives>
 
     <p>
-        In the previous section, we saw that if a function is given algebraically <mdash/> by a formula <mdash/> we can easily create a table of values for that function.
+        In the previous section, we saw that if a function is given algebraically<mdash/>by a formula<mdash/>we can easily create a table of values for that function.
         That table of values can then be used to sketch the graph of the function, which in turn provides a visual representation of the function that can allow us to see behavior that may not be readily apparent from the formula alone.
     </p>
 
     <p>
-        When we study a real-life process, which inevitably involves a function of some kind, we rarely begin with a formula for a function that represents <mdash/> or <em>models</em> <mdash/> the process.
+        When we study a real-life process, which inevitably involves a function of some kind, we rarely begin with a formula for a function that represents<mdash/>or <em>models</em><mdash/>the process.
         Typically, we take measurements and collect and tabulate numerical data for the process we are studying.
         We then try to find a formula for a function that <q>fits</q> the numerical information we collected.
         That is, we <em>start</em> with a table of values and <em>then</em> try to find a formula for a function, not the other way around.
@@ -56,11 +56,11 @@
     </p>
 
     <p>
-        Suppose that a population of fruit flies in a laboratory experiment is initially 100 flies and it begins to grow.
+        Suppose that a population of fruit flies in a laboratory experiment is initially <m>100</m> flies and it begins to grow.
         The size of the population, <m>P</m>, measured in <alert>thousands</alert> of flies, is a function of the time <m>t</m> since the experiment began; that is, <m>P=f(t)</m>.
         Given how quickly fruit flies multiply, it is reasonable to measure <m>t</m> in days.
-        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m> ) depends on many factors controlled by the lab <mdash/> the temperature, food provided, etc.
-        Taking into consideration the length of the fruit fly reproductive cycle, the scientists observe the population and take measurements every 14 days.
+        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m>) depends on many factors controlled by the lab<mdash/>the temperature, food provided, etc.
+        Taking into consideration the length of the fruit fly reproductive cycle, the scientists observe the population and take measurements every <m>14</m> days.
         The data they collect is provided in the table below.
     </p>
 
@@ -69,27 +69,27 @@
         <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
             <row bottom="minor">
                 <cell><m>t</m> (in days)</cell>
-                <cell>0</cell>
-                <cell>14</cell>
-                <cell>28</cell>
-                <cell>42</cell>
-                <cell>56</cell>
+                <cell><m>0</m></cell>
+                <cell><m>14</m></cell>
+                <cell><m>28</m></cell>
+                <cell><m>42</m></cell>
+                <cell><m>56</m></cell>
             </row>
 
             <row>
                 <cell><m>P=f(t)</m> (in thousands)</cell>
-                <cell>0.1</cell>
-                <cell>3.94</cell>
-                <cell>155.12</cell>
-                <cell>6106.99</cell>
-                <cell>240432.20</cell>
+                <cell><m>0.1</m></cell>
+                <cell><m>3.94</m></cell>
+                <cell><m>155.12</m></cell>
+                <cell><m>6106.99</m></cell>
+                <cell><m>240432.20</m></cell>
             </row>
         </tabular>
     </table>
 
     <p>
         We see that <m>f(t)</m> is an increasing function and it increases very fast.
-        After 56 days, the initial population of 100 flies grew to 240432.2 thousand flies; that is, 240,432,200 flies!
+        After <m>56</m> days, the initial population of <m>100</m> flies grew to <m>240{,}432.2</m> thousand flies; that is, <m>240{,}432{,}200</m> flies!
     </p>
 
     <p>
@@ -98,12 +98,12 @@
         It turns out that finding a formula for a function that corresponds to experimental data, even if only approximately, may be difficult.
         In fact, it can be impossible.
         A formula corresponding to <xref ref="table-ch1-fruit-flies"/> <em>can</em> be found, as the growth of the fruit fly population is exponential.
-        You will see how this is done when we cover exponential functions in Chapter 5.
+        You will see how this is done when we cover exponential functions in <xref ref="chapter_5"/>.
     </p>
 
     <p>
         One can obtain a visual representation of a function from a numerical representation by sketching its approximate graph.
-        The function <m>f(t)</m> associated with <xref ref="table-ch1-fruit-flies"/> for <m>t</m> between 0 and 42 is plotted below.
+        The function <m>f(t)</m> associated with <xref ref="table-ch1-fruit-flies"/> for <m>t</m> between <m>0</m> and <m>42</m> is plotted below.
         The value at <m>t=56</m> is so large that it squeezes the graph vertically too much and makes it hard to read, which is why we excluded it.
     </p>
 
@@ -137,7 +137,7 @@
         <statement>
             <p>
                 On December 31, 2019 the price of ExxonMobil stock (NYSE: XOM) was changing during the day.
-                The price of the stock each hour from 10 am to 4 pm is recorded in the table below.
+                The price of the stock each hour from 10 a.m. to 4 p.m. is recorded in the table below.
             </p>
 
             <table xml:id="table-ch1-exxon-1">
@@ -145,13 +145,13 @@
                 <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
                     <row bottom="minor">
                         <cell>time</cell>
-                        <cell>10 am</cell>
-                        <cell>11 am</cell>
-                        <cell>12 pm</cell>
-                        <cell>1 pm</cell>
-                        <cell>2 pm</cell>
-                        <cell>3 pm</cell>
-                        <cell>4 pm</cell>
+                        <cell>10 a.m.</cell>
+                        <cell>11 a.m.</cell>
+                        <cell>12 p.m.</cell>
+                        <cell>1 p.m.</cell>
+                        <cell>2 p.m.</cell>
+                        <cell>3 p.m.</cell>
+                        <cell>4 p.m.</cell>
                     </row>
 
                     <row>
@@ -169,9 +169,9 @@
 
             <p>
                 <ol>
-                    <li>Let <m>E=p(t)</m> be the function that gives the price of ExxonMobil stock <m>t</m> hours after 10 am on December 31, 2019. Rewrite <xref ref="table-ch1-exxon-1"/> with the first row giving values of <m>t</m> and the second values of <m>E=p(t)</m>.</li>
-                    <li>Sketch an approximate graph of <m>p(t)</m>.</li>
-                    <li>Does it appear simple to find a formula or mathematical model for the function <m>p(t)</m>?</li>
+                    <li><p>Let <m>E=p(t)</m> be the function that gives the price of ExxonMobil stock <m>t</m> hours after 10 a.m. on December 31, 2019. Rewrite <xref ref="table-ch1-exxon-1"/> with the first row giving values of <m>t</m> and the second values of <m>E=p(t)</m>.</p></li>
+                    <li><p>Sketch an approximate graph of <m>p(t)</m>.</p></li>
+                    <li><p>Does it appear simple to find a formula or mathematical model for the function <m>p(t)</m>?</p></li>
                 </ol>
             </p>
         </statement>
@@ -181,8 +181,8 @@
                 <ol>
                     <li>
                         <p>
-                            We denote by <m>t</m> the time, in hours, since 10 am on December 31, 2019.
-                            This means that 10 am is <m>t=0</m>, 11 am is <m>t=1</m>, 4 pm is <m>t=6</m>, and so on.
+                            We denote by <m>t</m> the time, in hours, since 10 a.m. on December 31, 2019.
+                            This means that 10 a.m. is <m>t=0</m>, 11 a.m. is <m>t=1</m>, 4 p.m. is <m>t=6</m>, and so on.
                             As the function <m>E=p(t)</m> gives the price of ExxonMobil stock at time <m>t</m>, we can express <m>E=p(t)</m> numerically by:
                         </p>
 
@@ -252,7 +252,7 @@
                         </p>
                     </li>
 
-                    <li>The function <m>p(t)</m> is neither increasing nor decreasing as the graph sometimes climbs and sometimes falls as <m>t</m> increases. Finding a formula for the function <m>p(t)</m> that models fluctuations of the price of a stock does not seem simple and we will not attempt to do so.</li>
+                    <li><p>The function <m>p(t)</m> is neither increasing nor decreasing as the graph sometimes climbs and sometimes falls as <m>t</m> increases. Finding a formula for the function <m>p(t)</m> that models fluctuations of the price of a stock does not seem simple and we will not attempt to do so.</p></li>
                 </ol>
             </p>
         </solution>
@@ -270,22 +270,22 @@
                 <tabular left="minor" right="minor" halign="center" bottom="minor" top="minor">
                     <row>
                         <cell><m>t</m> (minutes)</cell>
-                        <cell>0</cell>
-                        <cell>2</cell>
-                        <cell>4</cell>
-                        <cell>6</cell>
-                        <cell>8</cell>
-                        <cell>10</cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>2</m></cell>
+                        <cell><m>4</m></cell>
+                        <cell><m>6</m></cell>
+                        <cell><m>8</m></cell>
+                        <cell><m>10</m></cell>
                     </row>
 
                     <row>
                         <cell><m>H</m> (bpm)</cell>
-                        <cell>80</cell>
-                        <cell>84</cell>
-                        <cell>88</cell>
-                        <cell>92</cell>
-                        <cell>96</cell>
-                        <cell>100</cell>
+                        <cell><m>80</m></cell>
+                        <cell><m>84</m></cell>
+                        <cell><m>88</m></cell>
+                        <cell><m>92</m></cell>
+                        <cell><m>96</m></cell>
+                        <cell><m>100</m></cell>
                     </row>
                 </tabular>
             </table>
@@ -334,7 +334,7 @@
                         <p>
                             Looking at the data in <xref ref="table-ch1-women-gym"/>, we can see that the woman's pulse <m>H</m> increases as time <m>t</m> increases, which we might expect based on our own experience with exercise.
                             How does <m>H</m> increase?
-                            The initial value of <m>H</m> <mdash/> <m>H(0)</m> in function notation <mdash/> is <m>80</m>.
+                            The initial value of <m>H</m><mdash/><m>H(0)</m> in function notation<mdash/>is <m>80</m>.
                             During the first two minutes from <m>t=0</m> to <m>t=2</m>, her pulse increases by <m>4</m> bpm from <m>80</m> to <m>84</m>.
                             During the next two minutes from <m>t=2</m> to <m>t=4</m>, her pulse increases again by <m>4</m> bpm from <m>84</m> to <m>88</m>.
                             Looking at each of the remaining two-minute intervals, we see that her pulse increases by <m>4</m> bpm every two minutes: <m>88</m> to <m>92</m>, <m>92</m> to <m>96</m>, and <m>96</m> to <m>100</m>.
@@ -482,7 +482,7 @@ x post scale = 1.2
                             We notice that the values of <m>f(x)</m> for each <m>x</m> given in the table are negative and have the magnitude equal to <m>x^{2}</m>.
                             Hence, a possible function represented by <xref ref="table-ch1-exm-1"/> is <m>f(x)=-x^{2}</m>.
                             We can easily check that <m>f(x)=-x^{2}</m> works by substituting <m>x=0,1,2,3,4,5</m> into <m>f(x)</m> and calculating the corresponding values.
-                            Those are indeed <m>0,-1,-4,-9,-16,</m> and <m>-25</m>, respectively.
+                            Those are indeed <m>0,-1,-4,-9,-16</m>, and <m>-25</m>, respectively.
                         </p>
                     </li>
 

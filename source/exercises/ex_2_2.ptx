@@ -390,7 +390,7 @@ V(t)=1900+250t.
     </statement>
 <solution>
     <p>
-        <m>\$1900</m>
+        <m>\$1{,}900</m>
     </p>
 </solution>
 </task>
@@ -398,12 +398,12 @@ V(t)=1900+250t.
 <task>
     <statement>
         <p>
-            When will the value of the lamp reach <m>\$4000</m>?
+            When will the value of the lamp reach <m>\$4{,}000</m>?
         </p>
     </statement>
 <solution>
     <p>
-        The lamp will have a value of <m>\$4000</m> dollars <m>8.4</m> years after its purchase.
+        The lamp will have a value of <m>\$4{,}000</m> <m>8.4</m> years after its purchase.
     </p>
 </solution>
 </task>
@@ -414,7 +414,7 @@ V(t)=1900+250t.
 <exercise xml:id="exercise_2_2_20">
 <introduction>
 <p>
-Two mobile phone companies sell an international roaming plan. Company A charges a <m>\$75</m> dollar fixed monthly fee and <m>\$0.20</m> per minute for talk. Company B charges a <m>\$90</m> dollar fixed monthly fee and <m>\$0.10</m> per minute for talk.
+Two mobile phone companies sell an international roaming plan. Company A charges a <m>\$75</m> fixed monthly fee and <m>\$0.20</m> per minute for talk. Company B charges a <m>\$90</m> fixed monthly fee and <m>\$0.10</m> per minute for talk.
 </p>
 </introduction>
 

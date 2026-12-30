@@ -105,7 +105,7 @@ Not a power function.
 <p>
 <q>Braking distance</q> or <q>stopping distance</q> refers to the distance a car will travel from the point when its brakes are fully applied to when it comes to a complete stop
 <fn><url href="http://hyperphysics.phy-astr.gsu.edu/hbase/crstp.html">http://hyperphysics.phy-astr.gsu.edu/hbase/crstp.html</url>, accessed: 7/5/20</fn>.
-The braking distance is proportional to the square of the car's speed and it depends on the coefficient of friction, <m>\mu</m>, between the tires and the road surface. Let <m>D</m> denote distance, in feet, and <m>S</m> speed in mph. The formula for the braking distance is:
+The braking distance is proportional to the square of the car's speed and it depends on the coefficient of friction, <m>\mu</m>, between the tires and the road surface. Let <m>D</m> denote distance, in feet, and <m>S</m> speed in <quantity><unit base="mileperhour"/></quantity>. The formula for the braking distance is:
 <md>
 D=\frac{0.034}{\mu}S^2
 </md>
@@ -132,7 +132,7 @@ Yes; <m>k=\frac{0.034}{\mu}</m>; <m>p=2</m>
 <exercise xml:id="exercise_4_3_8">
 <statement>
 <p>
-The coefficient of friction under normal conditions when the road is dry is <m>\mu=0.7</m>. What is the braking distance of a car that travels on a dry road at <m>35</m> mph? What is the braking distance at <m>70</m> mph?
+The coefficient of friction under normal conditions when the road is dry is <m>\mu=0.7</m>. What is the braking distance of a car that travels on a dry road at <quantity><mag>35</mag><unit base="mileperhour"/></quantity>? What is the braking distance at <quantity><mag>70</mag><unit base="mileperhour"/></quantity>?
 </p>
 </statement>
 
@@ -160,7 +160,7 @@ Factor of <m>4</m>.
 <exercise xml:id="exercise_4_3_10">
 <statement>
 <p>
-The coefficient of friction on a wet road is <m>\mu=0.4</m>. Calculate the braking distance of a car traveling at <m>70</m> mph on a wet road.
+The coefficient of friction on a wet road is <m>\mu=0.4</m>. Calculate the braking distance of a car traveling at <quantity><mag>70</mag><unit base="mileperhour"/></quantity> on a wet road.
 </p>
 </statement>
 
@@ -278,16 +278,16 @@ From left to right:
 <p>
     <ul>
         <li>
-            <m>p</m> is even and <m>k</m> is positive.
+            <p><m>p</m> is even and <m>k</m> is positive.</p>
         </li>
         <li>
-            <m>p</m> is odd and <m>k</m> is positive.
+            <p><m>p</m> is odd and <m>k</m> is positive.</p>
         </li>
         <li>
-            <m>p</m> is odd and <m>k</m> is negative.
+            <p><m>p</m> is odd and <m>k</m> is negative.</p>
         </li>
         <li>
-            <m>p</m> is even and <m>k</m> is negative.
+            <p><m>p</m> is even and <m>k</m> is negative.</p>
         </li>
     </ul>
 </p>
@@ -513,13 +513,13 @@ The area, <m>A</m>, of an equilateral triangle whose sides have length <m>a</m> 
 <md>
 A=\frac{\sqrt{3}}{4}a^2.
 </md>
-Find the side length <m>a</m>, in cm, which gives the area <m>A</m> equal to <m>8 \text{ cm}^2</m>. Round off your answer to three decimal places.
+Find the side length <m>a</m>, in <quantity><unit prefix="centi" base="meter"/></quantity>, which gives the area <m>A</m> equal to <quantity><mag>8</mag><unit prefix="centi" base="meter" exp="2"/></quantity>. Round off your answer to three decimal places.
 </p>
 </statement>
 
 <solution>
 <p>
-<m>4.298</m> cm
+<quantity><mag>4.298</mag><unit prefix="centi" base="meter"/></quantity>
 </p>
 </solution>
 </exercise>

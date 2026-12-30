@@ -189,7 +189,7 @@ legend pos=north west,
         <md>
             e^k = b.
         </md>
-        Since the unknown <m>k</m> is in the exponent, the equation cannot be solved algebraically until Chapter 6 since it requires logarithms.
+        Since the unknown <m>k</m> is in the exponent, the equation cannot be solved algebraically until <xref ref="chapter_6"/> since it requires logarithms.
     </p>
 
     <example>
@@ -223,7 +223,7 @@ legend pos=north west,
     <example>
         <statement>
             <p>
-                A patient treated for thyroid cancer is given an injection of 10 <m>\mu</m>g of Iodine-131. Let <m>I(t)</m> be the amount of Iodine-131 left in the patient's body <m>t</m> days after the injection.
+                A patient treated for thyroid cancer is given an injection of <quantity><mag>10</mag><unit prefix="micro" base="gram"/></quantity> of Iodine-131. Let <m>I(t)</m> be the amount of Iodine-131 left in the patient's body <m>t</m> days after the injection.
                 Assume that the <alert>continuous</alert> daily decay rate of Iodine-131 is <m>8.66\%</m>.
             </p>
 

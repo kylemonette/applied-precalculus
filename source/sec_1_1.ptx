@@ -53,13 +53,13 @@
                     <md>
                         C=p+0.07p+4.95.
                     </md>
-                    Here, <m>0.07p</m> represents <m>7\%</m> of the list price <mdash/> that is, the sales tax on the item.
+                    Here, <m>0.07p</m> represents <m>7\%</m> of the list price<mdash/>that is, the sales tax on the item.
                 </p>
             </solution>
         </example>
 
         <p>
-            <idx><h>variable</h><h>numerical</h></idx> <idx><h>function</h><h>notation</h></idx> In the above formula, <m>C</m> and <m>p</m> are variables <mdash/> their values <em>vary</em> based on the item you select.
+            <idx><h>variable</h><h>numerical</h></idx> <idx><h>function</h><h>notation</h></idx> In the above formula, <m>C</m> and <m>p</m> are variables<mdash/>their values <em>vary</em> based on the item you select.
             They are both <em>numerical</em> variables as their possible values are numbers.
             The cost <m>C</m> depends on <m>p</m> and, moreover, the cost is uniquely determined by the item's list price <m>p</m>.
             We say in this case that <m>C</m> <q>is a function of <m>p</m>.</q> Using <em>function notation</em>, we write
@@ -75,7 +75,7 @@
 
         <p>
             For every <m>p</m>, the value of the function <m>f(p)</m> gives the cost <m>C</m> for a list price <m>p</m>.
-            For example, <m>f(50)</m> <mdash/> the value of the function at <m>p=50</m> <mdash/> gives the cost corresponding to the list price <m>50</m> dollars.
+            For example, <m>f(50)</m><mdash/>the value of the function at <m>p=50</m><mdash/>gives the cost corresponding to the list price <m>50</m> dollars.
             Similarly, <m>f(60)</m> gives the cost corresponding to the list price <m>60</m> dollars.
         </p>
 
@@ -93,7 +93,7 @@
             <solution>
                 <p>
                     We are looking for the cost <m>C</m> when <m>p = 80</m>.
-                    In other words, we are looking for <m>f(80)</m> <mdash/> read aloud as <q><m>f</m> of <m>80</m>.</q> Using the formula for <m>f(p)</m> with <m>p=80</m>, we obtain
+                    In other words, we are looking for <m>f(80)</m><mdash/>read aloud as <q><m>f</m> of <m>80</m>.</q> Using the formula for <m>f(p)</m> with <m>p=80</m>, we obtain
                     <md>
                         f(80)=80+0.07\cdot 80+4.95=90.55.
                     </md>
@@ -106,8 +106,8 @@
         <p>
             <idx><h>variable</h><h>dependent</h></idx> <idx><h>variable</h><h>independent</h></idx> Above, the cost variable, <m>C</m>, is called the <em>dependent variable</em> or the <em>output variable</em>.
             The list price, <m>p</m>, is the <em>independent variable</em> or the <em>input variable</em>.
-            For each list price or input value <mdash/> input for short <mdash/> we have exactly one cost value.
-            So we have exactly one output value <mdash/> output for short <mdash/> for each input.
+            For each list price or input value<mdash/>input for short<mdash/>we have exactly one cost value.
+            So we have exactly one output value<mdash/>output for short<mdash/>for each input.
             The formula for the function <m>f</m> gives the rule of how to obtain the output corresponding to each possible input <m>p</m>.
         </p>
 
@@ -198,7 +198,7 @@
                         <li>
                             <p>
                                 We are looking for inputs <m>x</m> for which the output <m>y=0</m>.
-                                In other words, we are looking for the value (or the values) of <m>x</m> which are solutions to the equation <m>0=0.2x+1</m> or equivalently <m>0.2x+1=0.</m> To find <m>x</m>, we use the standard techniques of solving equations: we subtract <m>1</m> from both sides of the equation and then we divide both sides of the equation by <m>0.2</m>.
+                                In other words, we are looking for the value (or the values) of <m>x</m> which are solutions to the equation <m>0=0.2x+1</m> or equivalently <m>0.2x+1=0</m>. To find <m>x</m>, we use the standard techniques of solving equations: we subtract <m>1</m> from both sides of the equation and then we divide both sides of the equation by <m>0.2</m>.
                                 These steps are shown below.
                                 <md>
                                     <mrow>0.2x+1 \amp \; = \; 0</mrow>
@@ -236,7 +236,7 @@
 
                         <li>
                             <p>
-                                In the statement <m>f(3)=0.71</m>, what is the meaning of 3 and 0.71 in terms of time and nicotine?
+                                In the statement <m>f(3)=0.71</m>, what is the meaning of <m>3</m> and <m>0.71</m> in terms of time and nicotine?
                                 Include units in the answer.
                             </p>
                         </li>
@@ -285,7 +285,7 @@
                     <md>
                         D=g(w).
                     </md>
-                    As a general rule, the daily dose should be 50 milligrams for each kilogram of weight.
+                    As a general rule, the daily dose should be <m>50</m> milligrams for each kilogram of weight.
                     <ol>
                         <li>
                             <p>
@@ -295,7 +295,7 @@
 
                         <li>
                             <p>
-                                Calculate the daily dose for a child who weighs 8 kilograms.
+                                Calculate the daily dose for a child who weighs <m>8</m> kilograms.
                             </p>
                         </li>
 
@@ -314,7 +314,7 @@
                         <li>
                             <p>
                                 The value <m>g(w)</m> represents the dose for the weight of <m>w</m> kilograms.
-                                Since the dose is 50 milligrams for each kilogram, the dose <m>g(w)</m> is given by
+                                Since the dose is <m>50</m> milligrams for each kilogram, the dose <m>g(w)</m> is given by
                                 <md>
                                     50 \, \dfrac{\text{milligrams}}{\text{kilogram}}\times w \, \text{kilograms}.
                                 </md>
@@ -331,7 +331,7 @@
                                 <md>
                                     g(8)=50\cdot 8=400
                                 </md>
-                                and arrive at the conclusion that the dose for a child who weighs 8 kilograms is 400 milligrams.
+                                and arrive at the conclusion that the dose for a child who weighs <m>8</m> kilograms is <m>400</m> milligrams.
                             </p>
                         </li>
 
@@ -367,7 +367,7 @@
 
                         <li>
                             <p>
-                                How far from the hospital is the man after 1.5 hours?
+                                How far from the hospital is the man after <m>1.5</m> hours?
                             </p>
                         </li>
 
@@ -401,7 +401,7 @@
 
                         <li>
                             <p>
-                                The man will arrive at the hospital when his distance <m>d</m> from the hospital is 0 miles.
+                                The man will arrive at the hospital when his distance <m>d</m> from the hospital is <m>0</m> miles.
                                 We are looking for <m>t</m> such that <m>0=150-40t</m> or equivalently <m>150-40t=0</m>.
                                 Solving for <m>t</m>:
                                 <md>
@@ -476,7 +476,7 @@
         </p>
         <aside>
             <p>
-                In Chapter 7 we'll even consider putting <em>functions</em> into functions.
+                In <xref ref="chapter_7"/> we'll even consider putting <em>functions</em> into functions.
             </p>
         </aside>
 
@@ -503,7 +503,7 @@
 
             <solution>
                 <p>
-                    The function <m>g(x)</m> takes any input <m>\Box</m> <mdash/> whatever it might be <mdash/> multiplies the input by 4, and subtracts the result from 3:
+                    The function <m>g(x)</m> takes any input <m>\Box</m><mdash/>whatever it might be<mdash/>multiplies the input by <m>4</m>, and subtracts the result from <m>3</m>:
                     <md>
                         g(\Box)=3-4\cdot\Box.
                     </md>
@@ -515,7 +515,7 @@
                             <p>
                                 In <m>g(2+h)</m>, the input is an <em>algebraic expression</em>: <m>2+h</m>.
                                 In any given context, <m>h</m> may stand for a number or for a numerical variable.
-                                No matter what <m>h</m> represents here, the function <m>g</m> takes the input <m>2+h</m>, multiplies it by 4, and then subtracts the result from 3.
+                                No matter what <m>h</m> represents here, the function <m>g</m> takes the input <m>2+h</m>, multiplies it by <m>4</m>, and then subtracts the result from <m>3</m>.
                                 Thus,
                                 <md>
                                     g(2+h)=3-4(2+h).
@@ -552,18 +552,18 @@
         <example>
             <statement>
                 <p>
-                    Find a formula for <m>f(x)</m> if...
+                    Find a formula for <m>f(x)</m> if<ellipsis/>
                     <ol>
                         <li>
                             <p>
-                                ...
+                                <ellipsis/>
                                 <m>f</m> takes the square root of the input, multiplies the result by <m>3</m>, and subtracts <m>1</m>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                ...
+                                <ellipsis/>
                                 <m>f</m> squares the input, adds <m>2</m>, and takes the reciprocal of the result.
                             </p>
                         </li>

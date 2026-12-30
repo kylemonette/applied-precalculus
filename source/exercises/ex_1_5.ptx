@@ -231,7 +231,7 @@ Recall that this graph that models the amount of caffeine, in milligrams, remain
     </statement>
 <solution>
     <p>
-        <m>-9.6</m> mg/hr
+        <m>-9.6</m> <quantity><unit prefix="milli" base="gram"/><per base="hour"/></quantity>
     </p>
 </solution>
 </task>
@@ -244,7 +244,7 @@ Recall that this graph that models the amount of caffeine, in milligrams, remain
     </statement>
 <solution>
     <p>
-        <m>-2.4</m> mg/hr
+        <m>-2.4</m> <quantity><unit prefix="milli" base="gram"/><per base="hour"/></quantity>
     </p>
 </solution>
 </task>
@@ -450,7 +450,7 @@ Worldwide sales of passenger cars fluctuated between 2010 and 2019, as can be se
     </statement>
 <solution>
     <p>
-        approximately 2.124 million cars sold per year
+        approximately <m>2.124</m> million cars sold per year
     </p>
 </solution>
 </task>

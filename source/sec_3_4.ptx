@@ -330,7 +330,7 @@
         <title>Using Horizontal Intercepts to Find the Vertex</title>
 
         <p>
-            In Section 3.1, we noted that the graph of a quadratic function is symmetric about the vertical line passing through the vertex, so the horizontal position of the vertex must be exactly halfway between the horizontal intercepts, or real zeros, of the quadratic function.
+            In <xref ref="sec_3_1"/>, we noted that the graph of a quadratic function is symmetric about the vertical line passing through the vertex, so the horizontal position of the vertex must be exactly halfway between the horizontal intercepts, or real zeros, of the quadratic function.
             This was stated in <xref ref="res-ch3-quadgraphsresult"/>.
         </p>
 
@@ -387,7 +387,7 @@ k = f(h) = f\left(-\frac{b}{2a}\right).
         <example>
             <statement>
                 <p>
-                    A baseball is thrown straight up with initial speed <m>40</m> ft/sec by a player who is <m>6</m> feet tall.
+                    A baseball is thrown straight up with initial speed <quantity><mag>40</mag><unit base="foot"/><per base="second"/></quantity> by a player who is <m>6</m> feet tall.
                     Let <m>H(t)</m> be the height of the ball above the ground <m>t</m> seconds later.
                 </p>
 
@@ -413,7 +413,7 @@ k = f(h) = f\left(-\frac{b}{2a}\right).
                     <ol>
                         <li>
                             <p>
-                                We use the formula for the vertical motion of a projectile with initial velocity <m>V_0</m> and initial height <m>H_0</m> that was originally presented in Section 3.3:
+                                We use the formula for the vertical motion of a projectile with initial velocity <m>V_0</m> and initial height <m>H_0</m> that was originally presented in <xref ref="sec_3_2"/>:
                                 <md>
                                     H(t) = -16 t^2 + V_0 t + H_0.
                                 </md>

@@ -479,7 +479,7 @@ Find a function <m>g(x)=A\cdot b^x</m> whose graph contains points <m>(1,48)</m>
 <exercise xml:id="exercise_5_2_10">
 <introduction>
 <p>
-A medication is eliminated from the body at the daily percent rate of <m>50\%</m>. A patient takes a single dose of <m>64</m> mg of the medication. Let <m>M(t)</m> be the amount, in mg, remaining in the patient's body <m>t</m> days after the dose.
+A medication is eliminated from the body at the daily percent rate of <m>50\%</m>. A patient takes a single dose of <quantity><mag>64</mag><unit prefix="milli" base="gram"/></quantity> of the medication. Let <m>M(t)</m> be the amount, in <quantity><unit prefix="milli" base="gram"/></quantity>, remaining in the patient's body <m>t</m> days after the dose.
 </p>
 </introduction>
 
@@ -512,7 +512,7 @@ A medication is eliminated from the body at the daily percent rate of <m>50\%</m
         <cell><m>4</m></cell>
         </row>
         <row>
-        <cell><m>M(t)</m> mg</cell>
+        <cell><m>M(t)</m> <quantity><unit prefix="milli" base="gram"/></quantity></cell>
         <cell><m>?</m></cell>
         <cell><m>?</m></cell>
         <cell><m>?</m></cell>
@@ -532,7 +532,7 @@ A medication is eliminated from the body at the daily percent rate of <m>50\%</m
     <cell><m>4</m></cell>
     </row>
     <row>
-    <cell><m>M(t)</m> mg</cell>
+    <cell><m>M(t)</m> <quantity><unit prefix="milli" base="gram"/></quantity></cell>
     <cell><m>64</m></cell>
     <cell><m>32</m></cell>
     <cell><m>16</m></cell>

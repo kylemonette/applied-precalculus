@@ -242,8 +242,8 @@ ticklabel style={fill=white},
             <statement>
                 <p>
                     <ul>
-                        <li>An angle of <alert>1 radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</li>
-                        <li>An angle of <alert><m>-1</m> radian</alert> is the angle in standard position, in the clockwise direction, which spans the arc of length <m>1</m> on the unit circle.</li>
+                        <li><p>An angle of <alert><m>1</m> radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
+                        <li><p>An angle of <alert><m>-1</m> radian</alert> is the angle in standard position, in the clockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
                     </ul>
                 </p>
 
@@ -288,7 +288,7 @@ y post scale = 1.2,
         </image>
 
         <p>
-            The first thing we notice is that the angle of <m>1</m> radian, denoted by <m>1</m> rad, is a relatively large angle while the angle of <m>1^{\circ}</m> is a very small angle. To understand why this is, let's look at the full angle of <m>360^{\circ}</m> in terms of radians. The circumference of a circle of radius <m>r</m> is <m>C = 2\pi r</m>.
+            The first thing we notice is that the angle of <m>1</m> radian, denoted by <quantity><mag>1</mag><unit base="radian"/></quantity>, is a relatively large angle while the angle of <m>1^{\circ}</m> is a very small angle. To understand why this is, let's look at the full angle of <m>360^{\circ}</m> in terms of radians. The circumference of a circle of radius <m>r</m> is <m>C = 2\pi r</m>.
             That means the circumference of the unit circle is simply <m>C = 2\pi</m>.
             Therefore, the angle that spans the whole circle<mdash/>one complete counterclockwise revolution<mdash/>is the angle of <m>2\pi</m> radians, or <m>360^{\circ}</m>.
             Hence, we have the following relationship between degrees and radians:
@@ -299,7 +299,7 @@ y post scale = 1.2,
             <md>
                 1^\circ = \frac{\pi}{180} \text{ radians},  \quad 1 \text{ radian} = \frac{180}{\pi}^\circ.
             </md>
-            Note that <m>1^{\circ} \approx 0.0175</m> rad and 1 rad <m>\approx 57.296^{\circ}</m>.
+            Note that <m>1^{\circ} \approx 0.0175</m> <quantity><unit base="radian"/></quantity> and <quantity><mag>1</mag><unit base="radian"/></quantity> <m>\approx 57.296^{\circ}</m>.
         </p>
 
         <example>
@@ -346,25 +346,25 @@ y post scale = 1.2,
                     <ol>
                         <li>
                             <p>
-                                <m>45^{\circ} = 45 \cdot \frac{\pi}{180} = \frac{\pi}{4} \approx 0.785</m> rad.
+                                <m>45^{\circ} = 45 \cdot \frac{\pi}{180} = \frac{\pi}{4} \approx 0.785</m> <quantity><unit base="radian"/></quantity>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>90^{\circ} = 90 \cdot \frac{\pi}{180} = \frac{\pi}{2} \approx 1.57</m> rad.
+                                <m>90^{\circ} = 90 \cdot \frac{\pi}{180} = \frac{\pi}{2} \approx 1.57</m> <quantity><unit base="radian"/></quantity>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>180^{\circ} = 180 \cdot \frac{\pi}{180} = \pi \approx 3.142</m> rad.
+                                <m>180^{\circ} = 180 \cdot \frac{\pi}{180} = \pi \approx 3.142</m> <quantity><unit base="radian"/></quantity>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>17^{\circ} = 17 \cdot \frac{\pi}{180} \approx 0.297</m> rad.
+                                <m>17^{\circ} = 17 \cdot \frac{\pi}{180} \approx 0.297</m> <quantity><unit base="radian"/></quantity>.
                             </p>
                         </li>
                     </ol>
@@ -382,25 +382,25 @@ y post scale = 1.2,
                     <ol>
                         <li>
                             <p>
-                                <m>-\frac{\pi}{3}</m> rad
+                                <m>-\frac{\pi}{3}</m> <quantity><unit base="radian"/></quantity>
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>\frac{\pi}{6}</m> rad
+                                <m>\frac{\pi}{6}</m> <quantity><unit base="radian"/></quantity>
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>\frac{3\pi}{2}</m> rad
+                                <m>\frac{3\pi}{2}</m> <quantity><unit base="radian"/></quantity>
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>-2.5</m> rad
+                                <m>-2.5</m> <quantity><unit base="radian"/></quantity>
                             </p>
                         </li>
                     </ol>
@@ -416,25 +416,25 @@ y post scale = 1.2,
                     <ol>
                         <li>
                             <p>
-                                <m>-\frac{\pi}{3}</m> rad <m>= -\frac{\pi}{3} \cdot \frac{180}{\pi} = -60^{\circ}</m>.
+                                <m>-\frac{\pi}{3}</m> <quantity><unit base="radian"/></quantity> <m>= -\frac{\pi}{3} \cdot \frac{180}{\pi} = -60^{\circ}</m>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>\frac{\pi}{6}</m> rad <m>= \frac{\pi}{6} \cdot \frac{180}{\pi} = 30^{\circ}</m>.
+                                <m>\frac{\pi}{6}</m> <quantity><unit base="radian"/></quantity> <m>= \frac{\pi}{6} \cdot \frac{180}{\pi} = 30^{\circ}</m>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>\frac{3\pi}{2}</m> rad <m>= \frac{3\pi}{2} \cdot \frac{180}{\pi} = 270^{\circ}</m>.
+                                <m>\frac{3\pi}{2}</m> <quantity><unit base="radian"/></quantity> <m>= \frac{3\pi}{2} \cdot \frac{180}{\pi} = 270^{\circ}</m>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                <m>-2.5</m> rad <m>= -2.5 \cdot \frac{180}{\pi} \approx -143.24^{\circ}</m>.
+                                <m>-2.5</m> <quantity><unit base="radian"/></quantity> <m>= -2.5 \cdot \frac{180}{\pi} \approx -143.24^{\circ}</m>.
                             </p>
                         </li>
                     </ol>
@@ -633,7 +633,7 @@ y post scale=1.6,
         <example>
             <statement>
                 <p>
-                    Find the arc length <m>s</m> spanned by an angle of <m>\pi/2</m> radians on the circle of radius 5 centimeters.
+                    Find the arc length <m>s</m> spanned by an angle of <m>\pi/2</m> radians on the circle of radius <m>5</m> centimeters.
                 </p>
             </statement>
 

@@ -33,14 +33,14 @@
 
     <introduction>
         <p>
-            Linear functions <m>y = f(t) = mt + b</m>, which you studied in Chapter 2, change by a constant <alert>amount</alert> <m>m</m> per unit change in <m>t</m>.
+            Linear functions <m>y = f(t) = mt + b</m>, which you studied in <xref ref="chapter_2"/>, change by a constant <alert>amount</alert> <m>m</m> per unit change in <m>t</m>.
             Exponential functions change by a constant <alert>factor</alert>.
         </p>
 
         <example xml:id="example-ch5-savings">
             <statement>
                 <p>
-                    You deposit <m>\$1500</m> into a savings account that pays <m>5\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years.
+                    You deposit <m>\$1{,}500</m> into a savings account that pays <m>5\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years.
                 </p>
 
                 <p>
@@ -75,7 +75,7 @@
                             </p>
 
                             <p>
-                                After <m>1</m> year, the bank adds <m>5\%</m> interest on your initial deposit <m>B(0)</m> to your balance. Since 5\% of <m>B(0)</m> can be calculated by computing <m>0.05 \cdot B(0)</m>, your balance after <m>1</m> year is
+                                After <m>1</m> year, the bank adds <m>5\%</m> interest on your initial deposit <m>B(0)</m> to your balance. Since <m>5\%</m> of <m>B(0)</m> can be calculated by computing <m>0.05 \cdot B(0)</m>, your balance after <m>1</m> year is
                                 <md>
                                     B(1) = B(0) + 0.05 \cdot B(0) = B(0) \left( 1 + 0.05 \right) = B(0) \cdot 1.05.
                                 </md>
@@ -83,11 +83,11 @@
                                 <md>
                                     B(1) = B(0) \cdot 1.05 = 1500 \cdot 1.05 = 1575.
                                 </md>
-                                This means that during the first year, your savings account earned <m>\$75</m> in interest (<m>5\%</m> of <m>1500</m>).
+                                This means that during the first year, your savings account earned <m>\$75</m> in interest (<m>5\%</m> of <m>\$1{,}500</m>).
                             </p>
 
                             <p>
-                                At the end of the second year, the bank will add <m>5\%</m> of <m>1575</m> to your account<mdash/>the interest from the first year is now earning interest, too!
+                                At the end of the second year, the bank will add <m>5\%</m> of <m>1{,}575</m> to your account<mdash/>the interest from the first year is now earning interest, too!
                                 Equivalently, the bank will multiply <m>B(1)</m> by <m>1.05</m>. Hence:
                                 <md>
                                     B(2) = B(1) \cdot 1.05 = 1575 \cdot 1.05 = 1653.75.
@@ -95,7 +95,7 @@
                             </p>
 
                             <p>
-                                Notice that <m>1653.75 - 1575 = 78.75</m>. So during the second year your account earned <m>\$78.75</m> in interest, which is <m>5\%</m> of <m>1575</m>.
+                                Notice that <m>1653.75 - 1575 = 78.75</m>. So during the second year your account earned <m>\$78.75</m> in interest, which is <m>5\%</m> of <m>1{,}575</m>.
                             </p>
 
                             <p>
@@ -110,7 +110,7 @@
                             </p>
 
                             <p>
-                                Substituting <m>B(0) = 1500</m>, we get <m>B(3) = 1500 \cdot 1.05^3 \approx 1736.44</m>. Your balance after <m>3</m> years is <m>\$1736.44</m>.
+                                Substituting <m>B(0) = 1500</m>, we get <m>B(3) = 1500 \cdot 1.05^3 \approx 1736.44</m>. Your balance after <m>3</m> years is <m>\$1{,}736.44</m>.
                             </p>
                         </li>
 
@@ -127,7 +127,7 @@
                         <li>
                             <p>
                                 Using the latter formula, we calculate <m>B(10) = 1500 \cdot 1.05^{10} \approx 2443.34</m>.
-                                Your balance after <m>10</m> years is <m>\$2443.34</m>.
+                                Your balance after <m>10</m> years is <m>\$2{,}443.34</m>.
                             </p>
                         </li>
                     </ol>
@@ -207,7 +207,7 @@
         <example xml:id="example-ch5-ecoli">
             <statement>
                 <p>
-                    A population of Escherichia coli (E. coli) bacteria in nutrient-rich laboratory conditions grows by 3.53 percent per minute<fn>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/, accessed: 6/26/20</fn>. Let <m>P = f(t)</m> be the number of bacteria <m>t</m> minutes after the experiment began and suppose that at <m>t = 0</m>, there are <m>2000</m> bacteria.
+                    A population of <em>Escherichia coli</em> (<em>E. coli</em>) bacteria in nutrient-rich laboratory conditions grows by <m>3.53</m> percent per minute<fn><url href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/</url>, accessed: 6/26/20</fn>. Let <m>P = f(t)</m> be the number of bacteria <m>t</m> minutes after the experiment began and suppose that at <m>t = 0</m>, there are <m>2{,}000</m> bacteria.
                 </p>
 
                 <p>
@@ -251,7 +251,7 @@
                             </p>
 
                             <p>
-                                You may notice that the E. coli population approximately doubles during the first <m>20</m> minutes, then doubles again during the next <m>20</m> minutes, and again after <m>20</m> more minutes. This is not a coincidence. Processes of exponential growth have what we call a <alert>doubling time</alert>; that is, the time needed for the quantity to double. We will cover this in depth in Section 5.3.
+                                You may notice that the <em>E. coli</em> population approximately doubles during the first <m>20</m> minutes, then doubles again during the next <m>20</m> minutes, and again after <m>20</m> more minutes. This is not a coincidence. Processes of exponential growth have what we call a <alert>doubling time</alert>; that is, the time needed for the quantity to double. We will cover this in depth in <xref ref="sec_5_4"/>.
                             </p>
                         </li>
                     </ol>
@@ -279,7 +279,7 @@
         <example>
             <statement>
                 <p>
-                    The common antianxiety medication Diazepam is eliminated from the body at a daily rate of <m>26\%</m>. Suppose that a patient takes a one-time dose of <m>10</m> mg of Diazepam. Let <m>D = D(t)</m> be the amount of Diazepam left in his bloodstream <m>t</m> days after the dose. Find a formula for <m>D(t)</m>.
+                    The common antianxiety medication Diazepam is eliminated from the body at a daily rate of <m>26\%</m>. Suppose that a patient takes a one-time dose of <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> of Diazepam. Let <m>D = D(t)</m> be the amount of Diazepam left in his bloodstream <m>t</m> days after the dose. Find a formula for <m>D(t)</m>.
                 </p>
             </statement>
 
@@ -313,7 +313,7 @@
                 </p>
 
                 <p>
-                    Notice that after <m>2</m> days, the patient still has <m>D(2) = 10 \cdot 0.74^2 \approx 5.48</m> mg in his system<mdash/>more than a half of the initial dose. Such a slow elimination rate causes a medication buildup if a daily dose is taken.
+                    Notice that after <m>2</m> days, the patient still has <m>D(2) = 10 \cdot 0.74^2 \approx 5.48</m> <quantity><unit prefix="milli" base="gram"/></quantity> in his system<mdash/>more than a half of the initial dose. Such a slow elimination rate causes a medication buildup if a daily dose is taken.
                 </p>
             </solution>
         </example>
@@ -365,7 +365,7 @@
         <example>
             <statement>
                 <p>
-                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <m>\mu</m>g, left after <m>t</m> days if the initial amount is 10<m>\mu</m>g.
+                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <quantity><unit prefix="micro" base="gram"/></quantity>, left after <m>t</m> days if the initial amount is <quantity><mag>10</mag><unit prefix="micro" base="gram"/></quantity>.
                 </p>
 
                 <p>
@@ -390,7 +390,7 @@
                     <ol>
                         <li>
                             <p>
-                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is 10<m>\mu</m>g. Hence:
+                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is <quantity><mag>10</mag><unit prefix="micro" base="gram"/></quantity>. Hence:
                                 <md>
                                     I(t) = 10 \cdot 0.917^t.
                                 </md>
@@ -461,19 +461,19 @@
 
                         <li>
                             <p>
-                                The initial population is <m>10000</m> people and the growth factor is <m>0.89</m>, so the percent growth rate is <m>r = 0.89 - 1 = -0.11 = -11\%</m>. In other words, the decay rate is <m>11\%</m> which implies the population of the town is <em>decreasing</em>.
+                                The initial population is <m>10{,}000</m> people and the growth factor is <m>0.89</m>, so the percent growth rate is <m>r = 0.89 - 1 = -0.11 = -11\%</m>. In other words, the decay rate is <m>11\%</m> which implies the population of the town is <em>decreasing</em>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                The initial population is <m>12000</m> people and the growth factor is <m>0.92</m>, therefore the percent growth rate is <m>r = 0.92 - 1 = -0.08 = -8\%</m>. In other words, the decay rate is <m>8\%</m>. The population of the town is <em>decreasing</em>.
+                                The initial population is <m>12{,}000</m> people and the growth factor is <m>0.92</m>, therefore the percent growth rate is <m>r = 0.92 - 1 = -0.08 = -8\%</m>. In other words, the decay rate is <m>8\%</m>. The population of the town is <em>decreasing</em>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                The initial population is <m>1500</m> people and the growth factor is <m>1.021</m>, meaning the percent growth rate is <m>2.1\%</m>. The growth factor of <m>1.021</m> is greater than <m>1</m> and the growth rate is positive so the population of the town is <em>increasing</em>.
+                                The initial population is <m>1{,}500</m> people and the growth factor is <m>1.021</m>, meaning the percent growth rate is <m>2.1\%</m>. The growth factor of <m>1.021</m> is greater than <m>1</m> and the growth rate is positive so the population of the town is <em>increasing</em>.
                             </p>
                         </li>
                     </ol>
@@ -484,7 +484,7 @@
         <example>
             <statement>
                 <p>
-                    Let <m>V(t)</m> be the value, in dollars, of an antique lamp <m>t</m> years after its purchase. The lamp was purchased for <m>\$5000</m> and its value <m>V(t)</m> increases by <m>\$400</m> each year.
+                    Let <m>V(t)</m> be the value, in dollars, of an antique lamp <m>t</m> years after its purchase. The lamp was purchased for <m>\$5{,}000</m> and its value <m>V(t)</m> increases by <m>\$400</m> each year.
                 </p>
 
                 <p>
@@ -541,7 +541,7 @@
         <example>
             <statement>
                 <p>
-                    Let <m>V(t)</m> be the value, in dollars, of an antique lamp, <m>t</m> years after its purchase. The lamp was purchased for <m>\$5000</m> and its value <m>V(t)</m> increases by <m>12\%</m> each year.
+                    Let <m>V(t)</m> be the value, in dollars, of an antique lamp, <m>t</m> years after its purchase. The lamp was purchased for <m>\$5{,}000</m> and its value <m>V(t)</m> increases by <m>12\%</m> each year.
                 </p>
 
                 <p>

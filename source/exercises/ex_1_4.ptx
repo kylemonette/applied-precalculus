@@ -137,7 +137,7 @@ Identify the horizontal and vertical intercepts for each function given numerica
     </statement>
 <solution>
     <p>
-        <alert>horizontal intercepts:</alert> <m>-1</m>, 2; <alert>vertical intercept:</alert> 2
+        <alert>horizontal intercepts:</alert> <m>-1</m>, <m>2</m>; <alert>vertical intercept:</alert> <m>2</m>
     </p>
 </solution>
 </task>
@@ -167,7 +167,7 @@ Identify the horizontal and vertical intercepts for each function given numerica
     </statement>
 <solution>
     <p>
-        <alert>horizontal intercepts:</alert> none; <alert>vertical intercept:</alert> 5
+        <alert>horizontal intercepts:</alert> none; <alert>vertical intercept:</alert> <m>5</m>
     </p>
 </solution>
 </task>
@@ -197,7 +197,7 @@ Identify the horizontal and vertical intercepts for each function given numerica
     </statement>
 <solution>
     <p>
-        <alert>horizontal intercept:</alert> 8; <alert>vertical intercept:</alert> none
+        <alert>horizontal intercept:</alert> <m>8</m>; <alert>vertical intercept:</alert> none
     </p>
 </solution>
 </task>
@@ -240,7 +240,7 @@ Estimate the horizontal and vertical intercepts for each function given graphica
     </statement>
 <solution>
     <p>
-        <alert>horizontal intercepts:</alert> 0, 4, 8; <alert>vertical intercept:</alert> 0
+        <alert>horizontal intercepts:</alert> <m>0</m>, <m>4</m>, <m>8</m>; <alert>vertical intercept:</alert> <m>0</m>
     </p>
 </solution>
 </task>
@@ -271,7 +271,7 @@ Estimate the horizontal and vertical intercepts for each function given graphica
     </statement>
 <solution>
     <p>
-        <alert>horizontal intercepts:</alert> none; <alert>vertical intercept:</alert> 3
+        <alert>horizontal intercepts:</alert> none; <alert>vertical intercept:</alert> <m>3</m>
     </p>
 </solution>
 </task>
@@ -296,7 +296,7 @@ Find the vertical intercept of the function <m>h(t)</m> and the horizontal inter
 
 <solution>
 <p>
-<alert>vertical intercept:</alert> 300<mdash/>this is the number of feet above the lake that the ball is dropped from; <alert>horizontal intercept:</alert> <m>t \approx 4.33</m><mdash/>this is the number of seconds that it takes after being dropped for the ball to hit the surface of the lake
+<alert>vertical intercept:</alert> <m>300</m><mdash/>this is the number of feet above the lake that the ball is dropped from; <alert>horizontal intercept:</alert> <m>t \approx 4.33</m><mdash/>this is the number of seconds that it takes after being dropped for the ball to hit the surface of the lake
 </p>
 </solution>
 </exercise>
@@ -320,7 +320,7 @@ Find the vertical and horizontal intercepts of the function <m>V(t)</m> and inte
 
 <solution>
 <p>
-<alert>vertical intercept:</alert> 21500<mdash/>this is the price in dollars for which the car was purchased; <alert>horizontal intercept:</alert> <m>t \approx 14.33</m><mdash/>this is the number of years after purchase that it takes for the car's value to depreciate to <m>\$0</m>
+<alert>vertical intercept:</alert> <m>21{,}500</m><mdash/>this is the price in dollars for which the car was purchased; <alert>horizontal intercept:</alert> <m>t \approx 14.33</m><mdash/>this is the number of years after purchase that it takes for the car's value to depreciate to <m>\$0</m>
 </p>
 </solution>
 </exercise>

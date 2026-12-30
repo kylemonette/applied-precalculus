@@ -41,10 +41,10 @@
         <title>Converting Between <m>Q = A \cdot b^t</m> and <m>Q = A \cdot e^{kt}</m></title>
 
         <p>
-            In Chapter 5 we considered exponential functions in two forms: the standard form
+            In <xref ref="chapter_5"/> we considered exponential functions in two forms: the standard form
             <m>Q(t) = A \cdot b^t</m> and the base-<m>e</m> form <m>Q(t) = A \cdot e^{kt}</m>.
             Recall that we called <m>k</m> the <q>continuous growth rate</q>.
-            In Section 5.5, it was shown that you can convert an exponential function given in base-<m>e</m> form to standard form by simply taking <m>b = e^k</m>:
+            In <xref ref="sec_5_5"/>, it was shown that you can convert an exponential function given in base-<m>e</m> form to standard form by simply taking <m>b = e^k</m>:
             <md>
                 Q(t) = A \cdot e^{kt} = A \cdot (e^k)^t = A \cdot b^t.
             </md>
@@ -74,10 +74,10 @@
 
                 <p>
                     <ul>
-                        <li>Using <m>b = e^k</m>, then <m>Q(t) = A \cdot b^t</m>.</li>
-                        <li>Using <m>k = \ln b</m>, then <m>Q(t) = A \cdot e^{kt}</m>.</li>
-                        <li>If <m>b \gt 1</m>, <m>\ln(b) \gt 0</m>, so <m>k \gt 0</m>.</li>
-                        <li>If <m>0 \lt b \lt 1</m>, <m>\ln(b) \lt 0</m>, so <m>k \lt 0</m>.</li>
+                        <li><p>Using <m>b = e^k</m>, then <m>Q(t) = A \cdot b^t</m>.</p></li>
+                        <li><p>Using <m>k = \ln b</m>, then <m>Q(t) = A \cdot e^{kt}</m>.</p></li>
+                        <li><p>If <m>b \gt 1</m>, <m>\ln(b) \gt 0</m>, so <m>k \gt 0</m>.</p></li>
+                        <li><p>If <m>0 \lt b \lt 1</m>, <m>\ln(b) \lt 0</m>, so <m>k \lt 0</m>.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -166,7 +166,7 @@ legend pos = south east,
         <example xml:id="example-ch6-diazepam">
             <statement>
                 <p>
-                    The common antianxiety medication Diazepam decays in a patient's body after a dose is taken. Suppose a patient takes a single dose of <m>10</m> mg of Diazepam. The amount <m>D(t)</m> left after <m>t</m> days is given by:
+                    The common antianxiety medication Diazepam decays in a patient's body after a dose is taken. Suppose a patient takes a single dose of <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> of Diazepam. The amount <m>D(t)</m> left after <m>t</m> days is given by:
                     <md>
                         D(t) = 10 (0.74)^t.
                     </md>
@@ -222,7 +222,7 @@ legend pos = south east,
         <example>
             <statement>
                 <p>
-                    You deposit <m>\$2,000</m> into a savings account that pays <m>4.5\%</m> annually. Let <m>B(t)</m> denote your balance after <m>t</m> years, which is described by
+                    You deposit <m>\$2{,}000</m> into a savings account that pays <m>4.5\%</m> annually. Let <m>B(t)</m> denote your balance after <m>t</m> years, which is described by
                     <md>
                         B(t) = 2000 \cdot 1.045^t.
                     </md>
@@ -238,7 +238,7 @@ legend pos = south east,
 
                         <li>
                             <p>
-                                Suppose you deposit <m>\$5,000</m> instead of <m>\$2,000</m>. How long will it take for your money to double?
+                                Suppose you deposit <m>\$5{,}000</m> instead of <m>\$2{,}000</m>. How long will it take for your money to double?
                             </p>
                         </li>
                     </ol>
@@ -254,7 +254,7 @@ legend pos = south east,
                                 <md>
                                     2 \cdot 2000 = 2000 \cdot 1.045^t.
                                 </md>
-                                Divide both sides of the equation by <m>2000</m>:
+                                Divide both sides of the equation by <m>2{,}000</m>:
                                 <md>
                                     2 = 1.045^t.
                                 </md>
@@ -270,12 +270,12 @@ legend pos = south east,
 
                         <li>
                             <p>
-                                If the initial deposit is <m>\$5,000</m> instead of <m>\$2,000</m>, then <m>B(t) = 5000 \cdot 1.045^t</m>.
+                                If the initial deposit is <m>\$5{,}000</m> instead of <m>\$2{,}000</m>, then <m>B(t) = 5000 \cdot 1.045^t</m>.
                                 To find the doubling time of this function, solve the equation
                                 <md>
                                     2 \cdot 5000 = 5000 \cdot 1.045^t.
                                 </md>
-                                Dividing both sides by <m>5000</m> gives the familiar equation
+                                Dividing both sides by <m>5{,}000</m> gives the familiar equation
                                 <md>
                                     2 = 1.045^t.
                                 </md>
@@ -293,7 +293,7 @@ legend pos = south east,
         <example>
             <statement>
                 <p>
-                    As we saw in <xref ref="example-ch6-diazepam"/>, the amount of Diazepam, <m>D(t)</m>, in mg, left in a patient's system <m>t</m> days after a <m>10</m> mg dose is
+                    As we saw in <xref ref="example-ch6-diazepam"/>, the amount of Diazepam, <m>D(t)</m>, in <quantity><unit prefix="milli" base="gram"/></quantity>, left in a patient's system <m>t</m> days after a <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> dose is
                     <md>
                         D(t) = 10 e^{-0.301t}.
                     </md>
@@ -309,7 +309,7 @@ legend pos = south east,
 
                         <li>
                             <p>
-                                How long will it take for the initial amount of Diazepam to be reduced to <m>3</m> mg?
+                                How long will it take for the initial amount of Diazepam to be reduced to <quantity><mag>3</mag><unit prefix="milli" base="gram"/></quantity>?
                             </p>
                         </li>
                     </ol>
@@ -353,12 +353,12 @@ legend pos = south east,
                                     <mrow>-0.301t \amp= \ln(\frac{3}{10})</mrow>
                                     <mrow>t \amp= \frac{\ln(\frac{3}{10})}{-0.301} \approx 4.</mrow>
                                 </md>
-                                It will take about <m>4</m> days for <m>3</m> mg to be left in a patient's system from the initial dose of <m>10</m> mg.
+                                It will take about <m>4</m> days for <quantity><mag>3</mag><unit prefix="milli" base="gram"/></quantity> to be left in a patient's system from the initial dose of <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity>.
                             </p>
 
                             <p>
-                                Does this answer make sense? Let's compare it to the half-life, which is <m>2.3</m> days. This half-life means that <m>10</m> mg will be reduced to <m>5</m> mg after <m>2.3</m> days and then the remaining <m>5</m> mg will be reduced to <m>2.5</m> mg after the next <m>2.3</m> days.
-                                So, it seems reasonable that <m>3</m> mg is left after <m>4</m> days.
+                                Does this answer make sense? Let's compare it to the half-life, which is <m>2.3</m> days. This half-life means that <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> will be reduced to <quantity><mag>5</mag><unit prefix="milli" base="gram"/></quantity> after <m>2.3</m> days and then the remaining <quantity><mag>5</mag><unit prefix="milli" base="gram"/></quantity> will be reduced to <quantity><mag>2.5</mag><unit prefix="milli" base="gram"/></quantity> after the next <m>2.3</m> days.
+                                So, it seems reasonable that <quantity><mag>3</mag><unit prefix="milli" base="gram"/></quantity> is left after <m>4</m> days.
                             </p>
 
                             <p>
@@ -375,15 +375,15 @@ legend pos = south east,
 
         <aside>
             <p>
-                In the previous example, notice that the answer in part 2 clearly depends on the initial amount <m>10</m> mg, unlike the answer in part 1.
-                If the initial dose is, say, <m>100</m> mg, it will take much longer before only <m>3</m> mg remain; however, the half-life is still the same!
+                In the previous example, notice that the answer in part 2 clearly depends on the initial amount <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity>, unlike the answer in part 1.
+                If the initial dose is, say, <quantity><mag>100</mag><unit prefix="milli" base="gram"/></quantity>, it will take much longer before only <quantity><mag>3</mag><unit prefix="milli" base="gram"/></quantity> remain; however, the half-life is still the same!
             </p>
         </aside>
 
         <example>
             <statement>
                 <p>
-                    During the 1986 Chernobyl disaster, radioactive Strontium-90 was released into the atmosphere<fn>https://semspub.epa.gov/work/HQ/175430.pdf, accessed: 5/24/2020</fn>. Strontium-90 contaminated the nearby region and accumulated in people's bones. (Incidentally, the isotope is often referred to as a <q>bone seeker</q>.) The half-life of Strontium-90 is <m>29</m> years.
+                    During the 1986 Chernobyl disaster, radioactive Strontium-90 was released into the atmosphere<fn><url href="https://semspub.epa.gov/work/HQ/175430.pdf">https://semspub.epa.gov/work/HQ/175430.pdf</url>, accessed: 5/24/2020</fn>. Strontium-90 contaminated the nearby region and accumulated in people's bones. (Incidentally, the isotope is often referred to as a <q>bone seeker</q>.) The half-life of Strontium-90 is <m>29</m> years.
                 </p>
 
                 <p>
@@ -462,8 +462,8 @@ legend pos = south east,
         <title>The Acidity of a Liquid</title>
 
         <p>
-            In chemistry, the acidity of a liquid is measured on the <m>\text{pH}</m> scale<fn>http://chemistry.elmhurst.edu/vchembook/184ph.html, accessed: 5/25/2020</fn>. The acidity depends on the hydrogen ion concentration in the liquid, denoted by
-            <m>[\text{H}^{+}]</m> and measured in <m>\dfrac{\text{mol}}{\text{L}}</m> (moles per liter).
+            In chemistry, the acidity of a liquid is measured on the <m>\text{pH}</m> scale<fn><url href="http://chemistry.elmhurst.edu/vchembook/184ph.html">http://chemistry.elmhurst.edu/vchembook/184ph.html</url>, accessed: 5/25/2020</fn>. The acidity depends on the hydrogen ion concentration in the liquid, denoted by
+            <m>[\text{H}^{+}]</m> and measured in <quantity><unit base="mole"/><per base="liter"/></quantity> (moles per liter).
             The <m>\text{pH}</m> is defined as:
             <md>
                 \text{pH} = -\log[\text{H}^+]
@@ -474,7 +474,7 @@ legend pos = south east,
         <example>
             <statement>
                 <p>
-                    The hydrogen ion concentration of lemon juice is <m>[\text{H}^+] = 0.01</m> <m>\dfrac{\text{mol}}{\text{L}}</m>. Find the <m>\text{pH}</m> of lemon juice.
+                    The hydrogen ion concentration of lemon juice is <m>[\text{H}^+] = 0.01</m> <quantity><unit base="mole"/><per base="liter"/></quantity>. Find the <m>\text{pH}</m> of lemon juice.
                 </p>
             </statement>
 
@@ -503,7 +503,7 @@ legend pos = south east,
                     <md>
                         10^{-1} = [\text{H}^+]
                     </md>
-                    and therefore <m>[\text{H}^+] = 0.1</m> <m>\dfrac{\text{mol}}{\text{L}}</m>.
+                    and therefore <m>[\text{H}^+] = 0.1</m> <quantity><unit base="mole"/><per base="liter"/></quantity>.
                 </p>
             </solution>
         </example>

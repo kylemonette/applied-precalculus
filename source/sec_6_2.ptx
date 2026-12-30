@@ -217,7 +217,7 @@
 
             <solution>
                 <p>
-                    Before applying the logarithm to both sides, it is best to divide both sides by <m>1000</m>:
+                    Before applying the logarithm to both sides, it is best to divide both sides by <m>1{,}000</m>:
                     <md>
                         1.05^t = \frac{2000}{1000}.
                     </md>
@@ -333,7 +333,7 @@
             <md>
                 x = \frac{\log(5) - \log(3)}{\log(8) - \log(6)} = \dfrac{\log\left(\frac{5}{3}\right)}{\log\left(\frac{8}{6}\right)}.
             </md>
-            Indeed, the difference of logarithms corresponds to the logarithm of a quotient by <xref ref="com-log-prop-4">Property</xref> . Hence, we obtained the same answer as before, but getting there required more steps.
+            Indeed, the difference of logarithms corresponds to the logarithm of a quotient by <xref ref="com-log-prop-4">Property</xref>. Hence, we obtained the same answer as before, but getting there required more steps.
         </p>
 
         <example>
@@ -370,7 +370,7 @@
                     <ol>
                         <li>
                             <p>
-                                <xref ref="com-log-prop-4">Property</xref> <mdash/>the logarithm of a quotient is the difference of logarithms<mdash/>to obtain
+                                <xref ref="com-log-prop-4">Property</xref><mdash/>the logarithm of a quotient is the difference of logarithms<mdash/>to obtain
                                 <md>
                                     <mrow>\log\left(\dfrac{5y}{x}\right) \amp= \log(5y) - \log(x)</mrow>
                                     <mrow>\amp= \log(5) + \log(y) - \log(x)</mrow>

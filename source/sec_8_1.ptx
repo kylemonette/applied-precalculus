@@ -38,7 +38,7 @@
         <example xml:id="example-ch8-hare">
             <statement>
                 <p>
-                    Each year a hare population, <m>H = H(t)</m>, in a national park changes with the seasons. The population is at its minimum of <m>1000</m> hares in January. In the summer, when the weather gets warm and the grass is green, the population grows in size to <m>5000</m>. By the following January, the population decreases again to <m>1000</m> hares. The same cycle repeats every year. Let <m>t</m> be measured in months and <m>t = 0</m> correspond to January. The graph of the population function <m>H(t)</m> is as follows:
+                    Each year a hare population, <m>H = H(t)</m>, in a national park changes with the seasons. The population is at its minimum of <m>1{,}000</m> hares in January. In the summer, when the weather gets warm and the grass is green, the population grows in size to <m>5{,}000</m>. By the following January, the population decreases again to <m>1{,}000</m> hares. The same cycle repeats every year. Let <m>t</m> be measured in months and <m>t = 0</m> correspond to January. The graph of the population function <m>H(t)</m> is as follows:
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_1">
@@ -125,7 +125,7 @@ trig format plots = rad,
             <md>
                 \frac{5000 + 1000}{2} = 3000.
             </md>
-            The midline is the horizontal line through <m>3000</m>; that is, the line <m>H = 3000</m>. The graph of <m>H(t)</m> above illustrates all three concepts.
+            The midline is the horizontal line through <m>3{,}000</m>; that is, the line <m>H = 3000</m>. The graph of <m>H(t)</m> above illustrates all three concepts.
         </p>
 
         <p>
@@ -136,10 +136,10 @@ trig format plots = rad,
             <statement>
                 <p>
                     <ul>
-                        <li>If a periodic function attains its maximum once per cycle (that is, has one peak per cycle) then the period is the distance between consecutive peaks.</li>
-                        <li>The equilibrium is the value midway between the maximum and minimum values.</li>
-                        <li>The midline is the horizontal line through the equilibrium.</li>
-                        <li>The amplitude is the vertical distance from the midline to a peak.</li>
+                        <li><p>If a periodic function attains its maximum once per cycle (that is, has one peak per cycle) then the period is the distance between consecutive peaks.</p></li>
+                        <li><p>The equilibrium is the value midway between the maximum and minimum values.</p></li>
+                        <li><p>The midline is the horizontal line through the equilibrium.</p></li>
+                        <li><p>The amplitude is the vertical distance from the midline to a peak.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -200,7 +200,7 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    The temperature of a room, <m>T(t)</m>, in <m>{}^{\circ} \mathrm{F}</m>, is regulated by a thermostat. The thermostat triggers the heat to go on when the temperature drops to <m>65^{\circ} \mathrm{F}</m> and shuts the heat at <m>70^{\circ} \mathrm{F}</m>. Below is the graph of the temperature function <m>T(t)</m>, <m>t</m> is measured in minutes.
+                    The temperature of a room, <m>T(t)</m>, in <quantity><unit base="degreeFahrenheit"/></quantity>, is regulated by a thermostat. The thermostat triggers the heat to go on when the temperature drops to <quantity><mag>65</mag><unit base="degreeFahrenheit"/></quantity> and shuts the heat at <quantity><mag>70</mag><unit base="degreeFahrenheit"/></quantity>. Below is the graph of the temperature function <m>T(t)</m>, <m>t</m> is measured in minutes.
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_3">
@@ -266,8 +266,8 @@ xlabel={$t$}, ylabel={$T$}]
                         <li>
                             <p>
                                 Because the period is <m>20</m>, then <m>T(t + 20) = T(t)</m> for all values of <m>t</m>.
-                                The graph of the function reveals that <m>T(25) = 70^{\circ} \mathrm{F}</m>.
-                                Therefore, <m>T(45) = T(25 + 20) = T(25) = 70^\circ \mathrm{F}</m>.
+                                The graph of the function reveals that <m>T(25) = 70</m> <quantity><unit base="degreeFahrenheit"/></quantity>.
+                                Therefore, <m>T(45) = T(25 + 20) = T(25) = 70</m> <quantity><unit base="degreeFahrenheit"/></quantity>.
                             </p>
                         </li>
 

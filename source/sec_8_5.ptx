@@ -380,7 +380,7 @@ h(t) = 2\sin\left( \frac{\pi}{6} t\right)+1
         <example>
             <statement>
                 <p>
-                    We revisit the first example of this chapter, <xref ref="example-ch8-hare"/>, about a population of hares, <m>H(t)</m>, in a national park. The population follows a 12-month cycle. It is at its minimum of <m>1000</m> hares at <m>t = 0</m> which corresponds to January, and at its maximum of <m>5000</m> hares in July which corresponds to <m>t = 6</m>. Here again is the graph of <m>H(t)</m>:
+                    We revisit the first example of this chapter, <xref ref="example-ch8-hare"/>, about a population of hares, <m>H(t)</m>, in a national park. The population follows a <m>12</m>-month cycle. It is at its minimum of <m>1{,}000</m> hares at <m>t = 0</m> which corresponds to January, and at its maximum of <m>5{,}000</m> hares in July which corresponds to <m>t = 6</m>. Here again is the graph of <m>H(t)</m>:
                 </p>
 
                 <image width="50%" xml:id="fig_8_5_5">
@@ -410,7 +410,7 @@ trig format plots = rad,
 
             <solution>
                 <p>
-                    We know already that the period of the function is <m>12</m>, the amplitude is <m>2000</m>, and the midline is <m>H = 3000</m> since <m>h_\text{max} = 5000</m> and <m>h_\text{min} = 1000</m>.
+                    We know already that the period of the function is <m>12</m>, the amplitude is <m>2{,}000</m>, and the midline is <m>H = 3000</m> since <m>h_\text{max} = 5000</m> and <m>h_\text{min} = 1000</m>.
                 </p>
 
                 <p>
@@ -439,7 +439,7 @@ trig format plots = rad,
             <statement>
                 <p>
                     An average-sized man takes <m>5</m> seconds to breathe in and out when at rest. The volume of the air in his lungs changes as he breathes. The so-called functional residual capacity of
-                    the lungs<fn>https://en.wikipedia.org/wiki/Functional_residual_capacity, accessed: 6/9/2020</fn> is about <m>2.5</m> liters. That is the volume of air that is always present in the lungs. The typical volume of inspiration, the tidal volume, is about <m>0.5</m> liters and so is the volume of expiration. Assume that at <m>t = 0</m> the man finished exhaling and is about to inhale. Let <m>V(t)</m> be the volume of air in his lungs, in liters, at time <m>t</m> in seconds.
+                    the lungs<fn><url href="https://en.wikipedia.org/wiki/Functional_residual_capacity">https://en.wikipedia.org/wiki/Functional_residual_capacity</url>, accessed: 6/9/2020</fn> is about <m>2.5</m> liters. That is the volume of air that is always present in the lungs. The typical volume of inspiration, the tidal volume, is about <m>0.5</m> liters and so is the volume of expiration. Assume that at <m>t = 0</m> the man finished exhaling and is about to inhale. Let <m>V(t)</m> be the volume of air in his lungs, in liters, at time <m>t</m> in seconds.
                 </p>
 
                 <p>

@@ -500,7 +500,7 @@ Line 1 is <m>y=3x+2</m>; Line 2 is <m>y=3x-1</m>; Line 3 is <m>y = 2</m>; Line 4
 <exercise xml:id="exercise_2_1_17">
 <statement>
 <p>
-During the 2019-2020 academic year, a senior lecturer at URI earned a base salary of <m>\$55,683</m> for a standard teaching load. For each credit taught in excess of the standard load, <m>\$1,567</m> were added to his salary. Write a linear equation expressing the total amount <m>A</m> that the senior lecturer earned for teaching <m>n</m> credits in excess of the standard workload during the 2019-2020 academic year.
+During the 2019<ndash/>2020 academic year, a senior lecturer at URI earned a base salary of <m>\$55{,}683</m> for a standard teaching load. For each credit taught in excess of the standard load, <m>\$1{,}567</m> were added to his salary. Write a linear equation expressing the total amount <m>A</m> that the senior lecturer earned for teaching <m>n</m> credits in excess of the standard workload during the 2019<ndash/>2020 academic year.
 </p>
 </statement>
 
@@ -529,7 +529,7 @@ The elevation in feet, <m>E(t)</m>, of a hiker <m>t</m> minutes after beginning 
     </statement>
 <solution>
     <p>
-        The initial elevation of the hiker is 1350 feet.
+        The initial elevation of the hiker is <m>1{,}350</m> feet.
     </p>
 </solution>
 </task>
@@ -543,7 +543,7 @@ The elevation in feet, <m>E(t)</m>, of a hiker <m>t</m> minutes after beginning 
 
 <solution>
     <p>
-        The hiker's elevation is increasing at a rate of 35 feet per minute.
+        The hiker's elevation is increasing at a rate of <m>35</m> feet per minute.
     </p>
 </solution>
 </task>
@@ -570,7 +570,7 @@ The distance in miles from the finish line, <m>D(t)</m>, of a bicyclist <m>t</m>
 
 <solution>
     <p>
-    The bicyclist's initial distance from the finish line is 50 miles.
+    The bicyclist's initial distance from the finish line is <m>50</m> miles.
     </p>
 </solution>
 </task>
@@ -584,7 +584,7 @@ The distance in miles from the finish line, <m>D(t)</m>, of a bicyclist <m>t</m>
 
 <solution>
     <p>
-        The bicyclist's distance from the finish line is decreasing at a rate of 25 miles per hour.
+        The bicyclist's distance from the finish line is decreasing at a rate of <m>25</m> miles per hour.
     </p>
 </solution>
 </task>

@@ -39,22 +39,22 @@
 
     <p>
         <ul>
-            <li>Suppose that a population of a town grows by <m>200</m> people each year. Here, the rate of change of the population with respect to time is constant and equal to <m>200</m> people/year.</li>
+            <li><p>Suppose that a population of a town grows by <m>200</m> people each year. Here, the rate of change of the population with respect to time is constant and equal to <m>200</m> people/year.</p></li>
             <li>
                 <p>
                     Recall <xref ref="example-ch1-amox"/>.
                     A daily pediatric dose of Amoxicillin, <m>D</m>, in milligrams, depends on the weight of a patient, <m>w</m>, in kilograms.
                     More precisely, <m>D=50w</m>.
                     How fast does the dose increase as the weight increases?
-                    The formula for <m>D</m> clearly shows that for each 1 kilogram increase in weight, the dose increases by 50 milligrams.
+                    The formula for <m>D</m> clearly shows that for each <m>1</m> kilogram increase in weight, the dose increases by <m>50</m> milligrams.
                     In this case, the rate of change of <m>D</m> with respect to weight <m>w</m> is <m>50</m> milligrams/kilogram.
                 </p>
             </li>
 
             <li>
                 <p>
-                    Suppose that the value of your car changes at the rate <m>-1500</m> dollars/year.
-                    The rate of change is negative, meaning that the value of the car <em>decreases</em> by <m>1500</m> dollars each year.
+                    Suppose that the value of your car changes at the rate <m>-1{,}500</m> dollars/year.
+                    The rate of change is negative, meaning that the value of the car <em>decreases</em> by <m>1{,}500</m> dollars each year.
                     In general, a quantity that changes at a negative rate is decreasing while one that changes at a positive rate is increasing.
                 </p>
             </li>
@@ -118,8 +118,8 @@ x post scale = 1
     </figure>
 
     <p>
-        According to the graphs, both students stayed in the library for 5 hours.
-        We can see that during the 5-hour session, both students learned about 30 new pages, as <m>a(5)\approx 30</m> and <m>n(5)\approx 30</m>.
+        According to the graphs, both students stayed in the library for <m>5</m> hours.
+        We can see that during the <m>5</m>-hour session, both students learned about <m>30</m> new pages, as <m>a(5)\approx 30</m> and <m>n(5)\approx 30</m>.
     </p>
 
     <p>
@@ -154,7 +154,7 @@ x post scale = 1
     </p>
 
     <p>
-        Does it make sense to ask how quickly <mdash/> or at what rate in pages per hour <mdash/> each student learned during the 5-hour session?
+        Does it make sense to ask how quickly<mdash/>or at what rate in pages per hour<mdash/>each student learned during the <m>5</m>-hour session?
         Not really.
         The question is ambiguous.
         When exactly in the study session should we focus on?
@@ -164,15 +164,15 @@ x post scale = 1
     </p>
 
     <p>
-        What <em>does</em> make sense is to consider how quickly each student learned during the 5-hour session <alert>on average</alert>.
-        Amir learned quickly at first and then more slowly later, but overall he mastered 30 pages of new material in 5 hours.
+        What <em>does</em> make sense is to consider how quickly each student learned during the <m>5</m>-hour session <alert>on average</alert>.
+        Amir learned quickly at first and then more slowly later, but overall he mastered <m>30</m> pages of new material in <m>5</m> hours.
         He learned at an <alert>average</alert> rate of <m>\frac{30}{5}=6</m> pages/hour.
-        Nick, on the other hand, learned slowly at first, then faster, but he also mastered 30 pages in 5 hours.
+        Nick, on the other hand, learned slowly at first, then faster, but he also mastered <m>30</m> pages in <m>5</m> hours.
         So, he too learned at an <alert>average</alert> rate of <m>\frac{30}{5}=6</m> pages/hour.
     </p>
 
     <p>
-        Readers who proceed to Calculus will study instantaneous rate of change <mdash/> how quickly a quantity changes at a specific input.
+        Readers who proceed to Calculus will study instantaneous rate of change<mdash/>how quickly a quantity changes at a specific input.
         For now, the <alert>average</alert> rate of change is the best we can do.
     </p>
 
@@ -302,8 +302,8 @@ x post scale = 1
             <p>
                 Use the graph to find and interpret the average rate of change of <m>N</m> between:
                 <ol>
-                    <li><m>t=0</m> and <m>t=4</m>;</li>
-                    <li><m>t=2</m> and <m>t=4</m>.</li>
+                    <li><p><m>t=0</m> and <m>t=4</m>;</p></li>
+                    <li><p><m>t=2</m> and <m>t=4</m>.</p></li>
                 </ol>
                 Include units with your answers.
             </p>
@@ -444,7 +444,7 @@ x post scale = 1
     <example>
         <statement>
             <p>
-                A ball is dropped from the rooftop of a building 150 feet tall.
+                A ball is dropped from the rooftop of a building <m>150</m> feet tall.
                 The height of the ball above the ground, <m>h(t)</m>, in feet, <m>t</m> seconds after the ball is dropped is:
                 <md>
                     h(t)=150-16t^{2}.
@@ -500,7 +500,7 @@ x post scale = 1
                         <p>
                             Mathematically, we get two solutions: <m>t=\sqrt{9.375}</m> and <m>t=-\sqrt{9.375}</m>.
                             However, only one makes sense in the applied context for our problem.
-                            As <m>t</m> is the number of seconds after the ball is dropped, a negative answer does not make sense <mdash/> the ball can't hit the ground before it was dropped!
+                            As <m>t</m> is the number of seconds after the ball is dropped, a negative answer does not make sense<mdash/>the ball can't hit the ground before it was dropped!
                             Hence, the ball hits the ground <m>t=\sqrt{9.375}\approx 3.062</m> seconds after it is dropped.
                         </p>
                     </li>

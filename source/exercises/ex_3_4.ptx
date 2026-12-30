@@ -177,7 +177,7 @@ horizontal intercepts: <m>\frac{3-2\sqrt{3}}{3}\approx-0.155</m>, <m>\frac{3+2\s
 
 <solution>
 <p>
-no horizontal intercepts; vertical intercept: 5; vertex <m>(2,1)</m>
+no horizontal intercepts; vertical intercept: <m>5</m>; vertex <m>(2,1)</m>
 </p>
 </solution>
 </exercise>
@@ -204,7 +204,7 @@ Calculate the discriminant of each quadratic equation and use it to determine wh
 
 <solution>
 <p>
-0; one real solution
+<m>0</m>; one real solution
 </p>
 </solution>
 </exercise>
@@ -220,7 +220,7 @@ Calculate the discriminant of each quadratic equation and use it to determine wh
 
 <solution>
 <p>
-132; two distinct real solutions
+<m>132</m>; two distinct real solutions
 </p>
 </solution>
 </exercise>
@@ -252,7 +252,7 @@ Calculate the discriminant of each quadratic equation and use it to determine wh
 
 <solution>
 <p>
-56; two distinct real solutions
+<m>56</m>; two distinct real solutions
 </p>
 </solution>
 </exercise>
@@ -266,7 +266,7 @@ Calculate the discriminant of each quadratic equation and use it to determine wh
 <exercise xml:id="exercise_3_4_15">
 <introduction>
 <p>
-A baseball is thrown straight up with the initial speed of 50 ft/sec by a player who is 6 feet tall. Let <m>H(t)</m> be the height of the ball above the ground <m>t</m> seconds later.
+A baseball is thrown straight up with the initial speed of <quantity><mag>50</mag><unit base="foot"/><per base="second"/></quantity> by a player who is <m>6</m> feet tall. Let <m>H(t)</m> be the height of the ball above the ground <m>t</m> seconds later.
 </p>
 </introduction>
 
@@ -291,7 +291,7 @@ A baseball is thrown straight up with the initial speed of 50 ft/sec by a player
     </statement>
 <solution>
     <p>
-        The ball reaches its maximum height approximately 1.56 seconds after it is thrown straight up and that maximum height is approximately 45.06 feet.
+        The ball reaches its maximum height approximately <m>1.56</m> seconds after it is thrown straight up and that maximum height is approximately <m>45.06</m> feet.
     </p>
 </solution>
 </task>

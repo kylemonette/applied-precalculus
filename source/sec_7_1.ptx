@@ -35,7 +35,7 @@
         <title>Vertical Shifts</title>
 
         <p>
-            What happens if we change the function <m>f(x) = x^2</m> by adding or subtracting a number from it? For instance, what would the graphs of <m>g(x) = x^2 + 1</m> and <m>h(x) = x^2 - 3</m> look like? In this case, the graph of <m>g(x) = x^2 + 1</m> is the graph of <m>f(x) = x^2</m> <em>shifted up one unit</em> and the graph of <m>h(x) = x^2 - 3</m> is the graph of <m>f(x) = x^2</m> <em>shifted down 3 units</em>.
+            What happens if we change the function <m>f(x) = x^2</m> by adding or subtracting a number from it? For instance, what would the graphs of <m>g(x) = x^2 + 1</m> and <m>h(x) = x^2 - 3</m> look like? In this case, the graph of <m>g(x) = x^2 + 1</m> is the graph of <m>f(x) = x^2</m> <em>shifted up one unit</em> and the graph of <m>h(x) = x^2 - 3</m> is the graph of <m>f(x) = x^2</m> <em>shifted down <m>3</m> units</em>.
         </p>
 
         <p>
@@ -62,8 +62,8 @@
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = f(x) + k</m> is the graph of <m>f(x)</m> shifted <alert>UP</alert> <m>k</m> units.</li>
-                        <li>the graph of <m>g(x) = f(x) - k</m> is the graph of <m>f(x)</m> shifted <alert>DOWN</alert> <m>k</m> units.</li>
+                        <li><p>the graph of <m>g(x) = f(x) + k</m> is the graph of <m>f(x)</m> shifted <alert>UP</alert> <m>k</m> units.</p></li>
+                        <li><p>the graph of <m>g(x) = f(x) - k</m> is the graph of <m>f(x)</m> shifted <alert>DOWN</alert> <m>k</m> units.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -98,7 +98,7 @@ trig format plots = rad,
 
             <solution>
                 <p>
-                    The graph of <m>G(t) = f(t) - 4</m> is the graph of <m>f(t)</m> shifted down 4 units while the graph of <m>H(t) = f(t) + 1.5</m> is the graph of <m>f(t)</m> shifted up 1.5 units. Hence, we have the following.
+                    The graph of <m>G(t) = f(t) - 4</m> is the graph of <m>f(t)</m> shifted down <m>4</m> units while the graph of <m>H(t) = f(t) + 1.5</m> is the graph of <m>f(t)</m> shifted up <m>1.5</m> units. Hence, we have the following.
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_2">
@@ -156,7 +156,7 @@ trig format plots = rad,
 
             <solution>
                 <p>
-                    The outputs in the original table give the original total monthly cost as a function of the number of units produced, <m>p</m>. If the rent were to go up by <m>\$200</m> per month, then the resulting total monthly cost function would be <m>S = C + 200</m>. This is a vertical shift of the original cost function <m>C</m>, and values for it can be obtained by adding 200 to each of the outputs in the original table, as can be seen below.
+                    The outputs in the original table give the original total monthly cost as a function of the number of units produced, <m>p</m>. If the rent were to go up by <m>\$200</m> per month, then the resulting total monthly cost function would be <m>S = C + 200</m>. This is a vertical shift of the original cost function <m>C</m>, and values for it can be obtained by adding <m>200</m> to each of the outputs in the original table, as can be seen below.
                 </p>
 
                 <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">
@@ -192,7 +192,7 @@ trig format plots = rad,
         </p>
 
         <p>
-            To illustrate, we will consider the functions <m>g(x) = \sqrt{x + 2}</m> and <m>h(x) = \sqrt{x - 3}</m>. The graph of <m>g(x) = \sqrt{x + 2}</m> is the graph of <m>f(x) = \sqrt{x}</m> shifted <em>left</em> two units while <m>h(x) = \sqrt{x - 3}</m> is the graph of <m>f(x) = \sqrt{x}</m> shifted <em>right</em> 3 units.
+            To illustrate, we will consider the functions <m>g(x) = \sqrt{x + 2}</m> and <m>h(x) = \sqrt{x - 3}</m>. The graph of <m>g(x) = \sqrt{x + 2}</m> is the graph of <m>f(x) = \sqrt{x}</m> shifted <em>left</em> two units while <m>h(x) = \sqrt{x - 3}</m> is the graph of <m>f(x) = \sqrt{x}</m> shifted <em>right</em> <m>3</m> units.
         </p>
 
         <p>
@@ -200,7 +200,7 @@ trig format plots = rad,
             <md>
                 x = y^2.
             </md>
-            If we were then to solve the formula <m>g(x) = \sqrt{x + 2} = y</m> for <m>x</m>, we would square both sides of <m>\sqrt{x+2} = y</m> and then subtract 2:
+            If we were then to solve the formula <m>g(x) = \sqrt{x + 2} = y</m> for <m>x</m>, we would square both sides of <m>\sqrt{x+2} = y</m> and then subtract <m>2</m>:
             <md>
                 <mrow>x + 2 \amp= y^2</mrow>
                 <mrow>x + 2 \textcolor{blue}{-2} \amp= y^2 \textcolor{blue}{-2}</mrow>
@@ -233,8 +233,8 @@ trig format plots = rad,
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = f(x + h)</m> is the graph of <m>f(x)</m> shifted <alert>LEFT</alert> <m>h</m> units.</li>
-                        <li>the graph of <m>g(x) = f(x - h)</m> is the graph of <m>f(x)</m> shifted <alert>RIGHT</alert> <m>h</m> units.</li>
+                        <li><p>the graph of <m>g(x) = f(x + h)</m> is the graph of <m>f(x)</m> shifted <alert>LEFT</alert> <m>h</m> units.</p></li>
+                        <li><p>the graph of <m>g(x) = f(x - h)</m> is the graph of <m>f(x)</m> shifted <alert>RIGHT</alert> <m>h</m> units.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -243,7 +243,7 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    In an effort to save on heating costs, the thermostat in a professor's home has been programmed to keep his house at 65 degrees while he is home from 4pm to 8am the following day and to drop the temperature to 55 degrees while he is at work from 8am to 4pm each day. This is illustrated in the graph below, where <m>t</m> corresponds to hours past since midnight and <m>S</m> corresponds to the thermostat setting.
+                    In an effort to save on heating costs, the thermostat in a professor's home has been programmed to keep his house at <m>65</m> degrees while he is home from 4 p.m. to 8 a.m. the following day and to drop the temperature to <m>55</m> degrees while he is at work from 8 a.m. to 4 p.m. each day. This is illustrated in the graph below, where <m>t</m> corresponds to hours past since midnight and <m>S</m> corresponds to the thermostat setting.
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_3">
@@ -275,7 +275,7 @@ x post scale = 1.5,
 
             <solution>
                 <p>
-                    Shifting his entire work schedule forward by 4 hours is equivalent to moving it forward in time by 4 hours. This corresponds to a horizontal shift to the <em>right</em> 4 units. This means that we must graph the corresponding horizontal shift <m>S(t - 4)</m>.
+                    Shifting his entire work schedule forward by <m>4</m> hours is equivalent to moving it forward in time by <m>4</m> hours. This corresponds to a horizontal shift to the <em>right</em> <m>4</m> units. This means that we must graph the corresponding horizontal shift <m>S(t - 4)</m>.
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_4">
@@ -301,7 +301,7 @@ x post scale = 1.5,
                 </image>
 
                 <p>
-                    Note that the original graph shows a thermostat setting of 55 degrees between times <m>t = 8</m> and <m>t = 16</m>, corresponding to a work day stretching from 8am to 4pm. The shifted graph shows a thermostat setting of 55 degrees between times <m>t = 12</m> and <m>t = 20</m>, corresponding to a work day stretching from 12pm to 8pm (pushed back 4 hours, as it was intended).
+                    Note that the original graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 8</m> and <m>t = 16</m>, corresponding to a work day stretching from 8 a.m. to 4 p.m. The shifted graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 12</m> and <m>t = 20</m>, corresponding to a work day stretching from 12 p.m. to 8 p.m. (pushed back <m>4</m> hours, as it was intended).
                 </p>
             </solution>
         </example>

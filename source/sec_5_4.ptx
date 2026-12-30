@@ -41,7 +41,7 @@
         <title>The Doubling Time</title>
 
         <p>
-            In <xref ref="example-ch5-ecoli"/> we looked at a population of E. coli bacteria that grows exponentially according to the formula
+            In <xref ref="example-ch5-ecoli"/> we looked at a population of <em>E. coli</em> bacteria that grows exponentially according to the formula
             <md>
                 f(t) = 2000(1.0353)^t,
             </md>
@@ -119,7 +119,7 @@
         <example>
             <statement>
                 <p>
-                    You deposit <m>\$3000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in Section 5.1, the formula for <m>B(t)</m> is
+                    You deposit <m>\$3{,}000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in <xref ref="sec_5_1"/>, the formula for <m>B(t)</m> is
                     <md>
                         B(t) = 3000(1.0443)^t.
                     </md>
@@ -133,11 +133,11 @@
                     <md>
                         B(t) = 3000(1.0443)^{t} = 2 \cdot 3000.
                     </md>
-                    Dividing both sides by <m>3000</m> results in
+                    Dividing both sides by <m>3{,}000</m> results in
                     <md>
                         1.0443^t = 2.
                     </md>
-                    This equation cannot be solved algebraically as the unknown, <m>t</m>, is in the exponent. Solving such equations requires logarithms<mdash/>the topic of Chapter 6.
+                    This equation cannot be solved algebraically as the unknown, <m>t</m>, is in the exponent. Solving such equations requires logarithms<mdash/>the topic of <xref ref="chapter_6"/>.
                 </p>
 
                 <p>
@@ -165,10 +165,10 @@
                 </tabular>
 
                 <p>
-                    This shows that it takes approximately <m>16</m> years for your initial deposit <m>\$3000</m> to double to <m>\$6000</m>.
+                    This shows that it takes approximately <m>16</m> years for your initial deposit <m>\$3{,}000</m> to double to <m>\$6{,}000</m>.
                     That is, the doubling time is approximately <m>16</m> years.
-                    After approximately another <m>16</m> years, the balance <m>\$6000</m> doubles again, and so on.
-                    After <m>48</m> years, your balance will be roughly <m>\$24000</m>.
+                    After approximately another <m>16</m> years, the balance <m>\$6{,}000</m> doubles again, and so on.
+                    After <m>48</m> years, your balance will be roughly <m>\$24{,}000</m>.
                 </p>
             </solution>
         </example>
@@ -180,7 +180,7 @@
         <example>
             <statement>
                 <p>
-                    The value <m>V(t)</m>, in dollars, of an investment <m>t</m> years after an initial amount of <m>\$2000</m> was invested is given by
+                    The value <m>V(t)</m>, in dollars, of an investment <m>t</m> years after an initial amount of <m>\$2{,}000</m> was invested is given by
                     <md>
                         V(t) = 2000 \cdot 2^{t / 10}.
                     </md>
@@ -294,7 +294,7 @@
         <example>
             <statement>
                 <p>
-                    Let <m>Q(t) = 100\left(\frac{1}{2}\right)^{t / 5}</m> be the amount of a medication in a patient's bloodstream, in mg, <m>t</m> hours after a single dose of <m>100</m> mg.
+                    Let <m>Q(t) = 100\left(\frac{1}{2}\right)^{t / 5}</m> be the amount of a medication in a patient's bloodstream, in <quantity><unit prefix="milli" base="gram"/></quantity>, <m>t</m> hours after a single dose of <quantity><mag>100</mag><unit prefix="milli" base="gram"/></quantity>.
                 </p>
 
                 <p>
@@ -366,7 +366,7 @@
         <example>
             <statement>
                 <p>
-                    A patient takes a <m>40</m> mg tablet of a common anti-heartburn medication Famotidine. The amount of the medication in the bloodstream, <m>F(t)</m>, in mg, <m>t</m> hours after the dose, decays exponentially with half-life <m>3.8</m> hours.
+                    A patient takes a <quantity><mag>40</mag><unit prefix="milli" base="gram"/></quantity> tablet of a common anti-heartburn medication Famotidine. The amount of the medication in the bloodstream, <m>F(t)</m>, in <quantity><unit prefix="milli" base="gram"/></quantity>, <m>t</m> hours after the dose, decays exponentially with half-life <m>3.8</m> hours.
                 </p>
 
                 <p>
@@ -491,7 +491,7 @@
         <example>
             <statement>
                 <p>
-                    Find a formula <m>V(t) = A \cdot b^t</m> for the value of an investment initially worth <m>1500</m> that grows <m>12\%</m> every <m>6</m> years.
+                    Find a formula <m>V(t) = A \cdot b^t</m> for the value of an investment initially worth <m>1{,}500</m> that grows <m>12\%</m> every <m>6</m> years.
                 </p>
             </statement>
 
