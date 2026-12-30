@@ -13,7 +13,7 @@
         <ol>
             <li>
                 <p>
-                    Determine the number and value of real <m>n</m> th roots of a given number, and express them using radical notation.
+                    Determine the number and value of real <m>n</m>th roots of a given number, and express them using radical notation.
                 </p>
             </li>
 
@@ -52,7 +52,7 @@
             <statement>
                 <p>
                     Let <m>a</m> be a given number and let <m>n</m> be a positive integer.
-                    We say that <m>y</m> is a root of order <m>n</m> of <m>a</m>, or an <m>n</m> th root of <m>a</m>, if <m>y^n = a</m>.
+                    We say that <m>y</m> is a root of order <m>n</m> of <m>a</m>, or an <m>n</m>th root of <m>a</m>, if <m>y^n = a</m>.
                 </p>
             </statement>
         </definition>
@@ -88,18 +88,18 @@
                                 <ul>
                                     <li>
                                         <p>
-                                            If <m>a \lt 0</m>, then <m>a</m> has no <m>n</m> th order roots.
+                                            If <m>a \lt 0</m>, then <m>a</m> has no <m>n</m>th order roots.
                                         </p>
                                     </li>
 
                                     <li>
                                         <p>
-                                            If <m>a \gt 0</m>, then <m>a</m> has two <m>n</m> th roots, one positive and one of the same magnitude but negative.
-                                            We denote the <alert>positive</alert> <m>n</m> th root as:
+                                            If <m>a \gt 0</m>, then <m>a</m> has two <m>n</m>th roots, one positive and one of the same magnitude but negative.
+                                            We denote the <alert>positive</alert> <m>n</m>th root as:
                                             <md>
                                                 \sqrt[n]{a}
                                             </md>
-                                            (We use the <q>radical</q> symbol <m>\sqrt{\,\,}</m> to denote a root.) The two <m>n</m> th roots can then be written as
+                                            (We use the <q>radical</q> symbol <m>\sqrt{\,\,}</m> to denote a root.) The two <m>n</m>th roots can then be written as
                                             <md>
                                                 \sqrt[n]{a} \hspace{15pt} \text{and} \hspace{12pt}  -\sqrt[n]{a}.
                                             </md>
@@ -116,7 +116,7 @@
 
                         <li>
                             <p>Suppose <m>n</m> is odd.
-                            Then <m>a</m> has exactly one <m>n</m> th root which we denote as
+                            Then <m>a</m> has exactly one <m>n</m>th root which we denote as
                             <md>
                                 \sqrt[n]{a}.
                             </md>
