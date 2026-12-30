@@ -294,7 +294,7 @@ For each of the following, rewrite the given exponential function in the form <m
 <exercise xml:id="exercise_5_5_14">
 <introduction>
 <p>
-A common antidepressant Paxil has a continuous hourly growth rate of <m>-3.3\%</m>. A patient takes an initial dose of <m>30</m> mg. Let <m>P(t)</m> be the amount of Paxil left in a patient's body from the initial dose <m>t</m> hours later.
+A common antidepressant Paxil has a continuous hourly growth rate of <m>-3.3\%</m>. A patient takes an initial dose of <quantity><mag>30</mag><unit prefix="milli" base="gram"/></quantity>. Let <m>P(t)</m> be the amount of Paxil left in a patient's body from the initial dose <m>t</m> hours later.
 </p>
 </introduction>
 
@@ -319,7 +319,7 @@ A common antidepressant Paxil has a continuous hourly growth rate of <m>-3.3\%</
     </statement>
 <solution>
     <p>
-        approximately <m>16.56</m> mg
+        approximately <quantity><mag>16.56</mag><unit prefix="milli" base="gram"/></quantity>
     </p>
 </solution>
 </task>
@@ -330,13 +330,13 @@ A common antidepressant Paxil has a continuous hourly growth rate of <m>-3.3\%</
 <exercise xml:id="exercise_5_5_15">
 <statement>
 <p>
-A radioactive isotope of Iodine, Iodine-123, is often used in medical imaging as a contrast. An initial amount of <m>12</m> <m>\mu</m>g of Iodine-123 is administered to a patient. Let <m>I(t)</m> be the amount of Iodine-123, in <m>\mu</m>g, remaining in the patient's body after <m>t</m> hours. Given that the continuous hourly decay rate of Iodine-123 is <m>5.33\%</m>, write a formula for <m>I(t)</m>. How much Iodine-123 is left after <m>24</m> hours?
+A radioactive isotope of Iodine, Iodine-123, is often used in medical imaging as a contrast. An initial amount of <quantity><mag>12</mag><unit prefix="micro" base="gram"/></quantity> of Iodine-123 is administered to a patient. Let <m>I(t)</m> be the amount of Iodine-123, in <quantity><unit prefix="micro" base="gram"/></quantity>, remaining in the patient's body after <m>t</m> hours. Given that the continuous hourly decay rate of Iodine-123 is <m>5.33\%</m>, write a formula for <m>I(t)</m>. How much Iodine-123 is left after <m>24</m> hours?
 </p>
 </statement>
 
 <solution>
 <p>
-<m>I(t)=12e^{-0.0533t}</m>; approximately <m>3.33</m> <m>\mu</m>g
+<m>I(t)=12e^{-0.0533t}</m>; approximately <quantity><mag>3.33</mag><unit prefix="micro" base="gram"/></quantity>
 </p>
 </solution>
 </exercise>

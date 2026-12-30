@@ -44,13 +44,13 @@
         </p>
 
         <p>
-            What if it was known that the temperature was <m>70^\circ \text{F}</m>? How would we determine how many times a cricket would be expected to chirp in a <m>15</m>-second time interval at this temperature? We could set <m>f(N) = 70</m> and solve for <m>N</m>:
+            What if it was known that the temperature was <quantity><mag>70</mag><unit base="degreeFahrenheit"/></quantity>? How would we determine how many times a cricket would be expected to chirp in a <m>15</m>-second time interval at this temperature? We could set <m>f(N) = 70</m> and solve for <m>N</m>:
             <md>
                 <mrow>N + 40 \amp= 70</mrow>
                 <mrow>N + 40 \textcolor{blue}{-40} \amp= 70 \textcolor{blue}{-40}</mrow>
                 <mrow>N \amp= 30.</mrow>
             </md>
-            Thus at a temperature of <m>70^\circ \text{F}</m>, a cricket would be expected to chirp <m>30</m> times in a <m>15</m>-second time interval.
+            Thus at a temperature of <quantity><mag>70</mag><unit base="degreeFahrenheit"/></quantity>, a cricket would be expected to chirp <m>30</m> times in a <m>15</m>-second time interval.
         </p>
 
         <p>

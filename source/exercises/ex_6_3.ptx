@@ -188,7 +188,7 @@ approximately <m>14.64</m> hours
 <exercise xml:id="exercise_6_3_8">
 <introduction>
 <p>
-Let <m>N=N(t)</m> be the amount of nicotine, in milligrams, in the bloodstream of a person after a cigarette is smoked. Time <m>t</m> is measured in hours. As with most drugs, the process of elimination of nicotine from the body is a process of exponential decay. The half-life of nicotine is <m>2</m> hours and the amount of nicotine absorbed from a cigarette is <m>2</m> mg.
+Let <m>N=N(t)</m> be the amount of nicotine, in milligrams, in the bloodstream of a person after a cigarette is smoked. Time <m>t</m> is measured in hours. As with most drugs, the process of elimination of nicotine from the body is a process of exponential decay. The half-life of nicotine is <m>2</m> hours and the amount of nicotine absorbed from a cigarette is <quantity><mag>2</mag><unit prefix="milli" base="gram"/></quantity>.
 </p>
 </introduction>
 
@@ -208,7 +208,7 @@ Find a formula in the form <m>N(t)=A\cdot e^{kt}</m> for the function <m>N(t)</m
 <task>
 <statement>
 <p>
-How long will it take for the initial amount of nicotine to be reduced to <m>0.7</m> mg?
+How long will it take for the initial amount of nicotine to be reduced to <quantity><mag>0.7</mag><unit prefix="milli" base="gram"/></quantity>?
 </p>
 </statement>
 <solution>
@@ -224,7 +224,7 @@ approximately <m>3.03</m> hours
 <exercise xml:id="exercise_6_3_9">
 <introduction>
 <p>
-Let <m>C(t)</m> be the amount of caffeine that remains in the person's body <m>t</m> hours after finishing a cup of coffee. The amount of caffeine absorbed from a cup of coffee is <m>96</m> mg. The continuous growth rate of caffeine in the body is <m>-13.86\%</m>.
+Let <m>C(t)</m> be the amount of caffeine that remains in the person's body <m>t</m> hours after finishing a cup of coffee. The amount of caffeine absorbed from a cup of coffee is <quantity><mag>96</mag><unit prefix="milli" base="gram"/></quantity>. The continuous growth rate of caffeine in the body is <m>-13.86\%</m>.
 </p>
 </introduction>
 
@@ -270,7 +270,7 @@ approximately <m>8.69</m> hours; no
 <task>
 <statement>
 <p>
-How long will it take for <m>C(t)</m> to be reduced to <m>10</m> mg? Does the answer depend on the initial amount?
+How long will it take for <m>C(t)</m> to be reduced to <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity>? Does the answer depend on the initial amount?
 </p>
 </statement>
 <solution>
@@ -328,7 +328,7 @@ The <m>\text{pH}</m> of orange juice is <m>3</m>. Find the hydrogen ion concentr
 
 <solution>
 <p>
-<m>0.001</m> <m>\dfrac{\text{mol}}{\text{L}}</m>
+<quantity><mag>0.001</mag><unit base="mole"/><per base="liter"/></quantity>
 </p>
 </solution>
 </exercise>

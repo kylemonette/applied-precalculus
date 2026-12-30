@@ -54,7 +54,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
     </statement>
 <solution>
     <p>
-        The amount of caffeine in a person's body <m>0</m> hours after drinking a cup of coffee is <m>96</m> mg.
+        The amount of caffeine in a person's body <m>0</m> hours after drinking a cup of coffee is <quantity><mag>96</mag><unit prefix="milli" base="gram"/></quantity>.
     </p>
 </solution>
 </task>
@@ -67,7 +67,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
     </statement>
 <solution>
     <p>
-        The amount of caffeine in a person's body <m>5</m> hours after drinking a cup of coffee is <m>48</m> mg.
+        The amount of caffeine in a person's body <m>5</m> hours after drinking a cup of coffee is <quantity><mag>48</mag><unit prefix="milli" base="gram"/></quantity>.
     </p>
 </solution>
 </task>
@@ -79,7 +79,7 @@ The amount of caffeine, <m>C</m>, measured in milligrams, in a person's body <m>
         </p>
     </statement>
 <solution>
-    <p>The amount of caffeine in a person's body <m>24</m> hours after drinking a cup of coffee is approximately <m>0</m> mg.</p>
+    <p>The amount of caffeine in a person's body <m>24</m> hours after drinking a cup of coffee is approximately <quantity><mag>0</mag><unit prefix="milli" base="gram"/></quantity>.</p>
 </solution>
 </task>
 </exercise>

@@ -294,7 +294,7 @@
         <example>
             <statement>
                 <p>
-                    Let <m>Q(t) = 100\left(\frac{1}{2}\right)^{t / 5}</m> be the amount of a medication in a patient's bloodstream, in mg, <m>t</m> hours after a single dose of <m>100</m> mg.
+                    Let <m>Q(t) = 100\left(\frac{1}{2}\right)^{t / 5}</m> be the amount of a medication in a patient's bloodstream, in <quantity><unit prefix="milli" base="gram"/></quantity>, <m>t</m> hours after a single dose of <quantity><mag>100</mag><unit prefix="milli" base="gram"/></quantity>.
                 </p>
 
                 <p>
@@ -366,7 +366,7 @@
         <example>
             <statement>
                 <p>
-                    A patient takes a <m>40</m> mg tablet of a common anti-heartburn medication Famotidine. The amount of the medication in the bloodstream, <m>F(t)</m>, in mg, <m>t</m> hours after the dose, decays exponentially with half-life <m>3.8</m> hours.
+                    A patient takes a <quantity><mag>40</mag><unit prefix="milli" base="gram"/></quantity> tablet of a common anti-heartburn medication Famotidine. The amount of the medication in the bloodstream, <m>F(t)</m>, in <quantity><unit prefix="milli" base="gram"/></quantity>, <m>t</m> hours after the dose, decays exponentially with half-life <m>3.8</m> hours.
                 </p>
 
                 <p>

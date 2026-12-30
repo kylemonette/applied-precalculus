@@ -218,7 +218,7 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    A certain medication metabolizes so that the concentration in the body <m>t</m> hours after taking a <m>500</m> mg dose is modeled by the function <m>C_1(t) = 500{(0.71)}^t</m>. A <m>500</m> mg dose of a different medication follows the same pattern but metabolizes twice as fast. Use your knowledge of horizontal scaling to represent drug concentration curve <m>C_2</m> of this different medication.
+                    A certain medication metabolizes so that the concentration in the body <m>t</m> hours after taking a <quantity><mag>500</mag><unit prefix="milli" base="gram"/></quantity> dose is modeled by the function <m>C_1(t) = 500{(0.71)}^t</m>. A <quantity><mag>500</mag><unit prefix="milli" base="gram"/></quantity> dose of a different medication follows the same pattern but metabolizes twice as fast. Use your knowledge of horizontal scaling to represent drug concentration curve <m>C_2</m> of this different medication.
                 </p>
             </statement>
 

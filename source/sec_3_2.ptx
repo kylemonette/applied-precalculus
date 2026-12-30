@@ -598,7 +598,7 @@
                             <p>
                                 The model rocket is launched from the ground.
                                 Hence, the initial height <m>H_0</m> is <m>0</m> feet; that is, <m>H_0 = 0</m>.
-                                The initial velocity is <m>180</m> ft/sec.
+                                The initial velocity is <quantity><mag>180</mag><unit base="foot"/><per base="second"/></quantity>.
                                 Hence, <m>V_0 = 180</m>.
                                 The function that gives the height of the rocket after <m>t</m> seconds is:
                                 <md>

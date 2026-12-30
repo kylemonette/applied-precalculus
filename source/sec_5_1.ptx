@@ -279,7 +279,7 @@
         <example>
             <statement>
                 <p>
-                    The common antianxiety medication Diazepam is eliminated from the body at a daily rate of <m>26\%</m>. Suppose that a patient takes a one-time dose of <m>10</m> mg of Diazepam. Let <m>D = D(t)</m> be the amount of Diazepam left in his bloodstream <m>t</m> days after the dose. Find a formula for <m>D(t)</m>.
+                    The common antianxiety medication Diazepam is eliminated from the body at a daily rate of <m>26\%</m>. Suppose that a patient takes a one-time dose of <quantity><mag>10</mag><unit prefix="milli" base="gram"/></quantity> of Diazepam. Let <m>D = D(t)</m> be the amount of Diazepam left in his bloodstream <m>t</m> days after the dose. Find a formula for <m>D(t)</m>.
                 </p>
             </statement>
 
@@ -313,7 +313,7 @@
                 </p>
 
                 <p>
-                    Notice that after <m>2</m> days, the patient still has <m>D(2) = 10 \cdot 0.74^2 \approx 5.48</m> mg in his system<mdash/>more than a half of the initial dose. Such a slow elimination rate causes a medication buildup if a daily dose is taken.
+                    Notice that after <m>2</m> days, the patient still has <m>D(2) = 10 \cdot 0.74^2 \approx 5.48</m> <quantity><unit prefix="milli" base="gram"/></quantity> in his system<mdash/>more than a half of the initial dose. Such a slow elimination rate causes a medication buildup if a daily dose is taken.
                 </p>
             </solution>
         </example>
@@ -365,7 +365,7 @@
         <example>
             <statement>
                 <p>
-                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <m>\mu</m>g, left after <m>t</m> days if the initial amount is <m>10</m> <m>\mu</m>g.
+                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <quantity><unit prefix="micro" base="gram"/></quantity>, left after <m>t</m> days if the initial amount is <quantity><mag>10</mag><unit prefix="micro" base="gram"/></quantity>.
                 </p>
 
                 <p>
@@ -390,7 +390,7 @@
                     <ol>
                         <li>
                             <p>
-                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is <m>10</m> <m>\mu</m>g. Hence:
+                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is <quantity><mag>10</mag><unit prefix="micro" base="gram"/></quantity>. Hence:
                                 <md>
                                     I(t) = 10 \cdot 0.917^t.
                                 </md>

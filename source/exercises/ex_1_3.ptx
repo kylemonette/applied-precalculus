@@ -578,7 +578,7 @@ The amount of power a dragon must output to carry a knight depends on how fast i
 
 <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
 <row bottom="minor">
-<cell>speed <m>x</m> (mph)</cell>
+<cell>speed <m>x</m> (<quantity><unit base="mileperhour"/></quantity>)</cell>
 <cell><m>60</m></cell>
 <cell><m>70</m></cell>
 <cell><m>80</m></cell>

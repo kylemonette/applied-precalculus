@@ -185,7 +185,7 @@ The population of a town begins with <m>750</m> people at <m>t=0</m> and triples
 <exercise xml:id="exercise_5_4_11">
 <statement>
 <p>
-The initial amount of <m>50</m> mg of a radioactive element is halved every <m>11</m> days.
+The initial amount of <quantity><mag>50</mag><unit prefix="milli" base="gram"/></quantity> of a radioactive element is halved every <m>11</m> days.
 </p>
 </statement>
 
@@ -200,7 +200,7 @@ The initial amount of <m>50</m> mg of a radioactive element is halved every <m>1
 <exercise xml:id="exercise-5_4_12">
 <statement>
 <p>
-The initial amount of <m>60</m> mg of a radioactive element is cut by one-third every <m>5</m> months.
+The initial amount of <quantity><mag>60</mag><unit prefix="milli" base="gram"/></quantity> of a radioactive element is cut by one-third every <m>5</m> months.
 </p>
 </statement>
 
@@ -403,7 +403,7 @@ x post scale = 1.2
     </statement>
 <solution>
     <p>
-        <m>96</m> mg
+        <quantity><mag>96</mag><unit prefix="milli" base="gram"/></quantity>
     </p>
 </solution>
 </task>

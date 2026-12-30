@@ -77,7 +77,7 @@ exponential growth; initial value: <m>130</m>; growth factor: <m>1.02</m>
 <exercise xml:id="exercise_5_1_5">
 <introduction>
 <p>
-You deposit <m>\$2000</m> dollars into a savings account that pays <m>3.5\%</m> annually. Let <m>B=B(t)</m> be your balance <m>t</m> years later.
+You deposit <m>\$2000</m> into a savings account that pays <m>3.5\%</m> annually. Let <m>B=B(t)</m> be your balance <m>t</m> years later.
 </p>
 </introduction>
 
@@ -341,14 +341,14 @@ A(t)=500(1.09)^t, \quad B(t)=500(1.15)^t, \quad C(t)=500(0.75)^t.
 <exercise xml:id="exercise_5_1_11">
 <introduction>
 <p>
-Following a dose of <m>40</m> mg, a medication leaves a patient's body at an hourly percent rate of <m>3.7\%</m>.
+Following a dose of <quantity><mag>40</mag><unit prefix="milli" base="gram"/></quantity>, a medication leaves a patient's body at an hourly percent rate of <m>3.7\%</m>.
 </p>
 </introduction>
 
 <task>
     <statement>
         <p>
-        Write a formula for the amount <m>M(t)</m> of the medication, in mg, left in the body <m>t</m> hours after the dose. What is the growth factor of <m>M(t)</m>?
+        Write a formula for the amount <m>M(t)</m> of the medication, in <quantity><unit prefix="milli" base="gram"/></quantity>, left in the body <m>t</m> hours after the dose. What is the growth factor of <m>M(t)</m>?
         </p>
     </statement>
 <solution>
@@ -366,7 +366,7 @@ Following a dose of <m>40</m> mg, a medication leaves a patient's body at an hou
     </statement>
 <solution>
     <p>
-        approximately <m>27.44</m> mg
+        approximately <quantity><mag>27.44</mag><unit prefix="milli" base="gram"/></quantity>
     </p>
 </solution>
 </task>
@@ -378,7 +378,7 @@ Following a dose of <m>40</m> mg, a medication leaves a patient's body at an hou
 <exercise xml:id="exercise_5_1_12">
 <introduction>
 <p>
-Cesium-137, a radioactive isotope of Cesium, decays very slowly. Let <m>25</m> mg of Cesium-137 be present initially and let <m>C(t)</m> be the amount, in mg, remaining after <m>t</m> years. Then:
+Cesium-137, a radioactive isotope of Cesium, decays very slowly. Let <quantity><mag>25</mag><unit prefix="milli" base="gram"/></quantity> of Cesium-137 be present initially and let <m>C(t)</m> be the amount, in <quantity><unit prefix="milli" base="gram"/></quantity>, remaining after <m>t</m> years. Then:
 <md>
 C(t)=25(0.9772)^t
 </md>
@@ -419,7 +419,7 @@ C(t)=25(0.9772)^t
     </statement>
 <solution>
     <p>
-        approximately <m>12.52</m> mg
+        approximately <quantity><mag>12.52</mag><unit prefix="milli" base="gram"/></quantity>
     </p>
 </solution>
 </task>

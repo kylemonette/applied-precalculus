@@ -189,14 +189,14 @@ The height of a human individual can be estimated by the length of the femur, as
 
 <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
     <row bottom="minor">
-        <cell><m>L</m> (length of femur in cm)</cell>
+        <cell><m>L</m> (length of femur in <quantity><unit prefix="centi" base="meter"/></quantity>)</cell>
         <cell><m>42</m></cell>
         <cell><m>45</m></cell>
         <cell><m>48</m></cell>
         <cell><m>51</m></cell>
     </row>
     <row>
-        <cell><m>H</m> (height of human male in cm)</cell>
+        <cell><m>H</m> (height of human male in <quantity><unit prefix="centi" base="meter"/></quantity>)</cell>
         <cell><m>162.97</m></cell>
         <cell><m>169.93</m></cell>
         <cell><m>176.89</m></cell>
@@ -218,22 +218,22 @@ The height of a human individual can be estimated by the length of the femur, as
 
 <task>
     <statement>
-        <p>What would the approximate height of a human male with femur length <m>46</m> cm be?</p>
+        <p>What would the approximate height of a human male with femur length <quantity><mag>46</mag><unit prefix="centi" base="meter"/></quantity> be?</p>
     </statement>
 <solution>
     <p>
-        <m>172.25</m> cm
+        <quantity><mag>172.25</mag><unit prefix="centi" base="meter"/></quantity>
     </p>
 </solution>
 </task>
 
 <task>
     <statement>
-        <p>Fernando is <m>175.4</m> cm tall. What would you expect the approximate length of his femur to be?</p>
+        <p>Fernando is <quantity><mag>175.4</mag><unit prefix="centi" base="meter"/></quantity> tall. What would you expect the approximate length of his femur to be?</p>
     </statement>
 <solution>
     <p>
-        approximately <m>47.36</m> cm
+        approximately <quantity><mag>47.36</mag><unit prefix="centi" base="meter"/></quantity>
     </p>
 </solution>
 </task>
@@ -278,9 +278,12 @@ The weight of water above a scuba diver as well as the air above the diver exert
 <exercise xml:id="exercise_2_3_5">
 <introduction>
 <p>
-A hiker is at a trailhead about to climb a mountain. The temperature at the trailhead is <m>65^{\circ}</m>F. According to the standard atmosphere model
+A hiker is at a trailhead about to climb a mountain.
+The temperature at the trailhead is <quantity><mag>65</mag><unit base="degreeFahrenheit"/></quantity>.
+According to the standard atmosphere model
 <fn><url href="https://www.grc.nasa.gov/WWW/K-12/airplane/atmos.html">https://www.grc.nasa.gov/WWW/K-12/airplane/atmos.html</url>, accessed: 6/25/20</fn>
-the temperature drops by <m>0.00356^{\circ}</m>F per each <m>1</m> foot increase in altitude. Let <m>T=T(h)</m>  be the temperature, in <m>^{\circ}</m>F, <m>h</m> feet above the hiker.
+the temperature drops by
+<quantity><mag>0.00356</mag><unit base="degreeFahrenheit"/></quantity> per each <m>1</m> foot increase in altitude. Let <m>T=T(h)</m> be the temperature, in <quantity><mag></mag><unit base="degreeFahrenheit"/></quantity>, <m>h</m> feet above the hiker.
 </p>
 </introduction>
 
@@ -301,7 +304,7 @@ the temperature drops by <m>0.00356^{\circ}</m>F per each <m>1</m> foot increase
     </statement>
 <solution>
     <p>
-        <m>42.89</m> <m>^\circ</m> F
+        <quantity><mag>42.89</mag><unit base="degreeFahrenheit"/></quantity>
     </p>
 </solution>
 </task>

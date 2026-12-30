@@ -387,7 +387,7 @@ k = f(h) = f\left(-\frac{b}{2a}\right).
         <example>
             <statement>
                 <p>
-                    A baseball is thrown straight up with initial speed <m>40</m> ft/sec by a player who is <m>6</m> feet tall.
+                    A baseball is thrown straight up with initial speed <quantity><mag>40</mag><unit base="foot"/><per base="second"/></quantity> by a player who is <m>6</m> feet tall.
                     Let <m>H(t)</m> be the height of the ball above the ground <m>t</m> seconds later.
                 </p>
 

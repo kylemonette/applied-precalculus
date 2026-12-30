@@ -142,19 +142,19 @@
                 </p>
 
                 <p>
-                    A person who weighs <m>170</m> lb may fall in any of the above weight categories<mdash/>it depends on their height.
-                    Let <m>I(h)</m> denote body mass index of a person who weighs <m>170</m> lb and whose height is <m>h</m>.
+                    A person who weighs <quantity><mag>170</mag><unit base="pound"/></quantity> may fall in any of the above weight categories<mdash/>it depends on their height.
+                    Let <m>I(h)</m> denote body mass index of a person who weighs <quantity><mag>170</mag><unit base="pound"/></quantity> and whose height is <m>h</m>.
                     Then, according to the formula,
                     <md>
                         I(h) = \frac{170 \cdot 703}{h^2}
                     </md>
-                    Note that with the weight fixed at <m>170</m> lb, body mass index is a power function of height: <m>\displaystyle I = 119510 \cdot h^{-2}</m>.
+                    Note that with the weight fixed at <quantity><mag>170</mag><unit base="pound"/></quantity>, body mass index is a power function of height: <m>\displaystyle I = 119510 \cdot h^{-2}</m>.
                     (In terms of proportionality, BMI is inversely proportional to the square of height.) The obese category is defined as BMI of <m>30.0</m> or above.
                     The normal weight category corresponds to BMI between <m>18.5</m> and <m>24.9</m>.
                 </p>
 
                 <p>
-                    Find the height <m>h</m> at and below which a person weighing <m>170</m> lb is obese.
+                    Find the height <m>h</m> at and below which a person weighing <quantity><mag>170</mag><unit base="pound"/></quantity> is obese.
                 </p>
             </statement>
 
@@ -176,13 +176,13 @@
                     <md>
                         h = \sqrt{\frac{170 \cdot 703}{30}} \approx 63
                     </md>
-                    At the height <m>h = 63</m> inches and below a person weighing <m>170</m> lb is obese.
+                    At the height <m>h = 63</m> inches and below a person weighing <quantity><mag>170</mag><unit base="pound"/></quantity> is obese.
                 </p>
 
                 <p>
                     Note that when <m>h</m> increases <m>I(h)</m> decreases as the denominator of the expression <m>\displaystyle \frac{170 \cdot 703}{h^2}</m> becomes larger.
                     On the other hand, when <m>h</m> gets smaller, <m>I(h)</m> gets larger.
-                    Hence, every person shorter than <m>63</m> inches who weighs <m>170</m> lb is also obese.
+                    Hence, every person shorter than <m>63</m> inches who weighs <quantity><mag>170</mag><unit base="pound"/></quantity> is also obese.
                 </p>
             </solution>
         </example>
@@ -643,22 +643,22 @@ samples=250]
                     <md>
                         \text{BSA} = 0.007184 \cdot w^{0.425} \cdot h^{0.725}
                     </md>
-                    where <m>w</m> is weight in kilograms (kg) and <m>h</m> is height in centimeters (cm).
-                    The formula gives BSA in square meters, <m>\text{m}^2</m>.
+                    where <m>w</m> is weight in kilograms (<quantity><unit prefix="kilo" base="gram"/></quantity>) and <m>h</m> is height in centimeters (<quantity><unit prefix="centi" base="meter"/></quantity>).
+                    The formula gives BSA in square meters, <quantity><unit base="meter" exp="2"/></quantity>.
                 </p>
 
                 <p>
                     <ol>
                         <li>
                             <p>
-                                Calculate BSA of a female who stands <m>158</m> cm tall and weighs <m>60</m> kg.
+                                Calculate BSA of a female who stands <quantity><mag>158</mag><unit prefix="centi" base="meter"/></quantity> tall and weighs <quantity><mag>60</mag><unit prefix="kilo" base="gram"/></quantity>.
                                 Give units with your answer.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                Let weight be fixed at <m>70</m> kg.
+                                Let weight be fixed at <quantity><mag>70</mag><unit prefix="kilo" base="gram"/></quantity>.
                                 Then BSA depends on height <m>h</m> only<mdash/>with weight fixed at <m>70</m>, BSA is a function of <m>h</m> only.
                                 Denote this function by <m>S(h)</m>.
                                 Find a formula for <m>S(h)</m>.
@@ -669,7 +669,7 @@ samples=250]
 
                         <li>
                             <p>
-                                Use your formula for <m>S(h)</m> to calculate BSA for a female that weighs <m>70</m> kg and is <m>158</m> cm tall.
+                                Use your formula for <m>S(h)</m> to calculate BSA for a female that weighs <quantity><mag>70</mag><unit prefix="kilo" base="gram"/></quantity> and is <quantity><mag>158</mag><unit prefix="centi" base="meter"/></quantity> tall.
                                 Give units with your answer.
                             </p>
                         </li>
@@ -687,7 +687,7 @@ samples=250]
                                 <md>
                                     \text{BSA} = 0.007184 \cdot 60^{0.425} \cdot 158^{0.725} \approx 1.61.
                                 </md>
-                                The total body surface area of a person who weighs <m>60</m> kg and is <m>158</m> cm tall is <m>1.61 \text{ m}^2</m>.
+                                The total body surface area of a person who weighs <quantity><mag>60</mag><unit prefix="kilo" base="gram"/></quantity> and is <quantity><mag>158</mag><unit prefix="centi" base="meter"/></quantity> tall is <quantity><mag>1.61</mag><unit base="meter" exp="2"/></quantity>.
                             </p>
                         </li>
 
@@ -704,8 +704,8 @@ samples=250]
 
                         <li>
                             <p>
-                                BSA of a female who weighs <m>70</m> kg and is <m>158</m> cm tall is <m>S(158) = 0.043705 \cdot 158^{0.725} \approx 1.72</m>.
-                                The total body surface area of a person who weighs <m>70</m> kg and is <m>158</m> cm tall is <m>1.72 \text{ m}^2</m>.
+                                BSA of a female who weighs <quantity><mag>70</mag><unit prefix="kilo" base="gram"/></quantity> and is <quantity><mag>158</mag><unit prefix="centi" base="meter"/></quantity> tall is <m>S(158) = 0.043705 \cdot 158^{0.725} \approx 1.72</m>.
+                                The total body surface area of a person who weighs <quantity><mag>70</mag><unit prefix="kilo" base="gram"/></quantity> and is <quantity><mag>158</mag><unit prefix="centi" base="meter"/></quantity> tall is <quantity><mag>1.72</mag><unit base="meter" exp="2"/></quantity>.
                             </p>
                         </li>
                     </ol>

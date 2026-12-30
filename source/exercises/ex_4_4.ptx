@@ -541,7 +541,7 @@ T=2\pi\sqrt{\frac{L}{g}}.
 <task>
     <statement>
         <p>
-        On the surface of the Earth, the acceleration due to gravity, <m>g</m>, is equal to <m>9.81\text{ m}/\text{sec}^2</m> where m stands for meters. Calculate the period of a pendulum of length <m>0.5 \text{ m}</m> that happily oscillates in Kingston, RI.
+        On the surface of the Earth, the acceleration due to gravity, <m>g</m>, is equal to <quantity><mag>9.81</mag><unit base="meter"/><per base="second" exp="2"/></quantity> where <quantity><unit base="meter"/></quantity> stands for meters. Calculate the period of a pendulum of length <quantity><mag>0.5</mag><unit base="meter"/></quantity> that happily oscillates in Kingston, RI.
         </p>
     </statement>
 <solution>
@@ -554,12 +554,12 @@ T=2\pi\sqrt{\frac{L}{g}}.
 <task>
     <statement>
         <p>
-        An astronaut is standing on the surface of a faraway asteroid wondering about the acceleration due to gravity on the asteroid. The astronaut has a watch and a pendulum whose length is <m>0.3 \text{ m}</m>. The astronaut measures the period of the pendulum which turns out to be <m>5</m> seconds. What is the acceleration due to gravity on the asteroid?
+        An astronaut is standing on the surface of a faraway asteroid wondering about the acceleration due to gravity on the asteroid. The astronaut has a watch and a pendulum whose length is <quantity><mag>0.3</mag><unit base="meter"/></quantity>. The astronaut measures the period of the pendulum which turns out to be <m>5</m> seconds. What is the acceleration due to gravity on the asteroid?
         </p>
     </statement>
 <solution>
     <p>
-        approximately <m>0.47 \text{ m}/\text{sec}^2</m>.
+        approximately <quantity><mag>0.47</mag><unit base="meter"/><per base="second" exp="2"/></quantity>.
     </p>
 </solution>
 </task>

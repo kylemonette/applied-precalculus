@@ -326,7 +326,7 @@ Barometric pressure<fn><url href="https://en.wikipedia.org/wiki/Barometric_formu
 
 <tabular left="minor" right="minor" top="minor" bottom="minor" halign="center">
 <row bottom="minor">
-<cell><m>H</m> (km)</cell>
+<cell><m>H</m> (<quantity><unit prefix="kilo" base="meter"/></quantity>)</cell>
 <cell><m>0</m></cell>
 <cell><m>1</m></cell>
 <cell><m>2</m></cell>

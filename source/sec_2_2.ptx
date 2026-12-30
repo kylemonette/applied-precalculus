@@ -252,7 +252,7 @@
             <statement>
                 <p>
                     Mr.
-                    Bell is driving through Nevada to Reno at a constant speed of <m>40</m> mph.
+                    Bell is driving through Nevada to Reno at a constant speed of <quantity><mag>40</mag><unit base="mileperhour"/></quantity>.
                     Let <m>D(t)</m> be his distance from Reno, in miles, <m>t</m> hours after he began driving and suppose that Mr.
                     Bell checks his GPS at <m>t=2</m> to find that his distance from Reno is <m>150</m> miles.
                 </p>
@@ -288,9 +288,9 @@
                             <p>
                                 At first, it may seem that we don't have enough information to find a formula for <m>D(t)</m> as we only know the value of the function at a single point: <m>D(2) = 150</m>.
                                 However, we also know that Mr.
-                                Bell is driving at the constant speed of <m>40</m> mph.
-                                In the applied context of this example, this tells us that his distance from Reno is decreasing at the constant rate of <m>40</m> mph.
-                                A decreasing function has a negative rate of change, so we could say that <m>D(t)</m> is changing at the constant rate of <m>-40</m> mph.
+                                Bell is driving at the constant speed of <quantity><mag>40</mag><unit base="mileperhour"/></quantity>.
+                                In the applied context of this example, this tells us that his distance from Reno is decreasing at the constant rate of <quantity><mag>40</mag><unit base="mileperhour"/></quantity>.
+                                A decreasing function has a negative rate of change, so we could say that <m>D(t)</m> is changing at the constant rate of <m>-40</m> <quantity><unit base="mileperhour"/></quantity>.
                                 Furthermore, since the rate of change of <m>D(t)</m> is constant, the function <m>D(t)</m> is linear and its slope is the constant rate of change; that is, <m>m=-40</m>.
                                 With both the slope <m>m=-40</m> and the point <m>(2,150)</m>, we can write the point-slope form for <m>D(t)</m>:
                                 <md>
