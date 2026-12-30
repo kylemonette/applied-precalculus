@@ -155,7 +155,7 @@ xlabel={$t$}, ylabel={$y$},
 
 
 
-<exercise xml:id="exercise_5_2_4">
+<exercise xml:id="exercise_5_2_4" label="exercise_5_2_4">
 <statement>
 <p>
 Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Explain your answer!
@@ -257,7 +257,7 @@ Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Ex
 
 
 
-<exercise xml:id="exercise_5_2_5">
+<exercise xml:id="exercise_5_2_5" label="exercise_5_2_5">
 <statement>
 <p>
 Which of the graphs below could be a graph of the function <m>y=0.8(0.75)^t</m>? Explain your answer!
