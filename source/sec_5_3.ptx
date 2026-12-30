@@ -291,7 +291,7 @@
         <example>
             <statement>
                 <p>
-                    The population of Mozambique<fn>https://www.worldometers.info/world-population/mozambique-population/, accessed: 3/10/2020</fn> between 2009 and 2014 is given below:
+                    The population of Mozambique<fn><url href="https://www.worldometers.info/world-population/mozambique-population/">https://www.worldometers.info/world-population/mozambique-population/</url>, accessed: 3/10/2020</fn> between 2009 and 2014 is given below:
                 </p>
 
                 <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">
@@ -317,7 +317,7 @@
                 </tabular>
 
                 <p>
-                    Find a function that models Mozambique's population growth in the time period 2009-2014.
+                    Find a function that models Mozambique's population growth in the time period 2009<ndash/>2014.
                 </p>
             </statement>
 
@@ -361,7 +361,7 @@
                 </p>
 
                 <p>
-                    As the growth factor is <m>1.028</m>, the annual percent growth rate is <m>r=2.8\%</m>. The model is valid in the time period 2009-2014. If you examine the data given at worldometers.info website, the formula is valid for a longer time interval. The annual percent growth rate remains at approximately <m>2.8\%</m> between 2005 and 2020.
+                    As the growth factor is <m>1.028</m>, the annual percent growth rate is <m>r=2.8\%</m>. The model is valid in the time period 2009<ndash/>2014. If you examine the data given at worldometers.info website, the formula is valid for a longer time interval. The annual percent growth rate remains at approximately <m>2.8\%</m> between 2005 and 2020.
                 </p>
             </solution>
         </example>

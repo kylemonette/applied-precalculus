@@ -439,7 +439,7 @@ trig format plots = rad,
             <statement>
                 <p>
                     An average-sized man takes <m>5</m> seconds to breathe in and out when at rest. The volume of the air in his lungs changes as he breathes. The so-called functional residual capacity of
-                    the lungs<fn>https://en.wikipedia.org/wiki/Functional_residual_capacity, accessed: 6/9/2020</fn> is about <m>2.5</m> liters. That is the volume of air that is always present in the lungs. The typical volume of inspiration, the tidal volume, is about <m>0.5</m> liters and so is the volume of expiration. Assume that at <m>t = 0</m> the man finished exhaling and is about to inhale. Let <m>V(t)</m> be the volume of air in his lungs, in liters, at time <m>t</m> in seconds.
+                    the lungs<fn><url href="https://en.wikipedia.org/wiki/Functional_residual_capacity">https://en.wikipedia.org/wiki/Functional_residual_capacity</url>, accessed: 6/9/2020</fn> is about <m>2.5</m> liters. That is the volume of air that is always present in the lungs. The typical volume of inspiration, the tidal volume, is about <m>0.5</m> liters and so is the volume of expiration. Assume that at <m>t = 0</m> the man finished exhaling and is about to inhale. Let <m>V(t)</m> be the volume of air in his lungs, in liters, at time <m>t</m> in seconds.
                 </p>
 
                 <p>

@@ -33,7 +33,7 @@
 
     <introduction>
         <p>
-            When studying processes of exponential growth and decay in Chapter 5 we encountered equations of the type:
+            When studying processes of exponential growth and decay in <xref ref="chapter_5"/> we encountered equations of the type:
             <md>
                 3000(1.0433)^t=6000
             </md>

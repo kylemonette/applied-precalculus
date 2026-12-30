@@ -200,7 +200,7 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    The temperature of a room, <m>T(t)</m>, in <m>{}^{\circ} \mathrm{F}</m>, is regulated by a thermostat. The thermostat triggers the heat to go on when the temperature drops to <m>65^{\circ} \mathrm{F}</m> and shuts the heat at <m>70^{\circ} \mathrm{F}</m>. Below is the graph of the temperature function <m>T(t)</m>, <m>t</m> is measured in minutes.
+                    The temperature of a room, <m>T(t)</m>, in <quantity><unit base="degreeFahrenheit"/></quantity>, is regulated by a thermostat. The thermostat triggers the heat to go on when the temperature drops to <quantity><mag>65</mag><unit base="degreeFahrenheit"/></quantity> and shuts the heat at <quantity><mag>70</mag><unit base="degreeFahrenheit"/></quantity>. Below is the graph of the temperature function <m>T(t)</m>, <m>t</m> is measured in minutes.
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_3">
@@ -266,8 +266,8 @@ xlabel={$t$}, ylabel={$T$}]
                         <li>
                             <p>
                                 Because the period is <m>20</m>, then <m>T(t + 20) = T(t)</m> for all values of <m>t</m>.
-                                The graph of the function reveals that <m>T(25) = 70^{\circ} \mathrm{F}</m>.
-                                Therefore, <m>T(45) = T(25 + 20) = T(25) = 70^\circ \mathrm{F}</m>.
+                                The graph of the function reveals that <m>T(25) = 70</m> <quantity><unit base="degreeFahrenheit"/></quantity>.
+                                Therefore, <m>T(45) = T(25 + 20) = T(25) = 70</m> <quantity><unit base="degreeFahrenheit"/></quantity>.
                             </p>
                         </li>
 

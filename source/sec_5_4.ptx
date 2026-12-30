@@ -41,7 +41,7 @@
         <title>The Doubling Time</title>
 
         <p>
-            In <xref ref="example-ch5-ecoli"/> we looked at a population of E. coli bacteria that grows exponentially according to the formula
+            In <xref ref="example-ch5-ecoli"/> we looked at a population of <em>E. coli</em> bacteria that grows exponentially according to the formula
             <md>
                 f(t) = 2000(1.0353)^t,
             </md>
@@ -119,7 +119,7 @@
         <example>
             <statement>
                 <p>
-                    You deposit <m>\$3000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in Section 5.1, the formula for <m>B(t)</m> is
+                    You deposit <m>\$3000</m> into a savings account that pays <m>4.43\%</m> interest annually. Let <m>B = B(t)</m> be your balance after <m>t</m> years. As we saw in <xref ref="sec_5_1"/>, the formula for <m>B(t)</m> is
                     <md>
                         B(t) = 3000(1.0443)^t.
                     </md>
@@ -137,7 +137,7 @@
                     <md>
                         1.0443^t = 2.
                     </md>
-                    This equation cannot be solved algebraically as the unknown, <m>t</m>, is in the exponent. Solving such equations requires logarithms<mdash/>the topic of Chapter 6.
+                    This equation cannot be solved algebraically as the unknown, <m>t</m>, is in the exponent. Solving such equations requires logarithms<mdash/>the topic of <xref ref="chapter_6"/>.
                 </p>
 
                 <p>

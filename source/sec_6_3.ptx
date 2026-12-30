@@ -41,10 +41,10 @@
         <title>Converting Between <m>Q = A \cdot b^t</m> and <m>Q = A \cdot e^{kt}</m></title>
 
         <p>
-            In Chapter 5 we considered exponential functions in two forms: the standard form
+            In <xref ref="chapter_5"/> we considered exponential functions in two forms: the standard form
             <m>Q(t) = A \cdot b^t</m> and the base-<m>e</m> form <m>Q(t) = A \cdot e^{kt}</m>.
             Recall that we called <m>k</m> the <q>continuous growth rate</q>.
-            In Section 5.5, it was shown that you can convert an exponential function given in base-<m>e</m> form to standard form by simply taking <m>b = e^k</m>:
+            In <xref ref="sec_5_5"/>, it was shown that you can convert an exponential function given in base-<m>e</m> form to standard form by simply taking <m>b = e^k</m>:
             <md>
                 Q(t) = A \cdot e^{kt} = A \cdot (e^k)^t = A \cdot b^t.
             </md>
@@ -383,7 +383,7 @@ legend pos = south east,
         <example>
             <statement>
                 <p>
-                    During the 1986 Chernobyl disaster, radioactive Strontium-90 was released into the atmosphere<fn>https://semspub.epa.gov/work/HQ/175430.pdf, accessed: 5/24/2020</fn>. Strontium-90 contaminated the nearby region and accumulated in people's bones. (Incidentally, the isotope is often referred to as a <q>bone seeker</q>.) The half-life of Strontium-90 is <m>29</m> years.
+                    During the 1986 Chernobyl disaster, radioactive Strontium-90 was released into the atmosphere<fn><url href="https://semspub.epa.gov/work/HQ/175430.pdf">https://semspub.epa.gov/work/HQ/175430.pdf</url>, accessed: 5/24/2020</fn>. Strontium-90 contaminated the nearby region and accumulated in people's bones. (Incidentally, the isotope is often referred to as a <q>bone seeker</q>.) The half-life of Strontium-90 is <m>29</m> years.
                 </p>
 
                 <p>
@@ -462,7 +462,7 @@ legend pos = south east,
         <title>The Acidity of a Liquid</title>
 
         <p>
-            In chemistry, the acidity of a liquid is measured on the <m>\text{pH}</m> scale<fn>http://chemistry.elmhurst.edu/vchembook/184ph.html, accessed: 5/25/2020</fn>. The acidity depends on the hydrogen ion concentration in the liquid, denoted by
+            In chemistry, the acidity of a liquid is measured on the <m>\text{pH}</m> scale<fn><url href="http://chemistry.elmhurst.edu/vchembook/184ph.html">http://chemistry.elmhurst.edu/vchembook/184ph.html</url>, accessed: 5/25/2020</fn>. The acidity depends on the hydrogen ion concentration in the liquid, denoted by
             <m>[\text{H}^{+}]</m> and measured in <quantity><unit base="mole"/><per base="liter"/></quantity> (moles per liter).
             The <m>\text{pH}</m> is defined as:
             <md>

@@ -97,7 +97,7 @@
                         <li>
                             <p>
                                 The function <m>f(x)</m> is a power function.
-                                Using Rules of Exponents from Section 4.1, we can rewrite:
+                                Using Rules of Exponents from <xref ref="sec_4_1"/>, we can rewrite:
                                 <md>
                                     f(x) = \frac{3x^2}{2x^3} = \frac{3}{2x} = \frac{3}{2} \cdot \frac{1}{x} = \frac{3}{2} \cdot x^{-1}.
                                 </md>

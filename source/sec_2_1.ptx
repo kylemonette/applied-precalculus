@@ -178,7 +178,7 @@
         </p>
 
         <p>
-            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of <m>5</m> dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60.</m> In general, for linear functions<mdash/>and only for linear functions<mdash/>the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
+            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of <m>5</m> dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60</m>. In general, for linear functions<mdash/>and only for linear functions<mdash/>the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
         </p>
 
         <theorem xml:id="res-ch2-slope-roc">
@@ -440,7 +440,7 @@ xlabel=\(t\text{ (hours)}\), ylabel=\(W\text{ (gallons)}\),
             <md>
                 \frac{f(x_2)-f(x_1)}{x_2-x_1} \; = \;\frac{y_2-y_1}{x_2-x_1}.
             </md>
-            Since the average rate of change between any two points on a linear function <em>is</em> its slope (see <xref ref="res-ch2-slope-roc"/> ), the above is the value of <m>m</m>.
+            Since the average rate of change between any two points on a linear function <em>is</em> its slope (see <xref ref="res-ch2-slope-roc"/>), the above is the value of <m>m</m>.
         </p>
 
         <theorem>

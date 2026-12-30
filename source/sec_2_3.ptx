@@ -344,7 +344,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
             <p>
                 A company purchased a computer system for <m>\$20300</m>.
                 The company accountant decided to depreciate the item over <m>5</m> years of its <q>useful life</q> for tax purposes.
-                The depreciated value of the system, <m>V(t)</m>, in dollars, reported to the IRS <m>t</m> years after the purchase (the so-called <q>carrying value</q> ) is given by:
+                The depreciated value of the system, <m>V(t)</m>, in dollars, reported to the IRS <m>t</m> years after the purchase (the so-called <q>carrying value</q>) is given by:
             </p>
 
             <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">

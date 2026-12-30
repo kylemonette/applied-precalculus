@@ -189,7 +189,7 @@ legend pos=north west,
         <md>
             e^k = b.
         </md>
-        Since the unknown <m>k</m> is in the exponent, the equation cannot be solved algebraically until Chapter 6 since it requires logarithms.
+        Since the unknown <m>k</m> is in the exponent, the equation cannot be solved algebraically until <xref ref="chapter_6"/> since it requires logarithms.
     </p>
 
     <example>

@@ -59,7 +59,7 @@
         Suppose that a population of fruit flies in a laboratory experiment is initially <m>100</m> flies and it begins to grow.
         The size of the population, <m>P</m>, measured in <alert>thousands</alert> of flies, is a function of the time <m>t</m> since the experiment began; that is, <m>P=f(t)</m>.
         Given how quickly fruit flies multiply, it is reasonable to measure <m>t</m> in days.
-        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m> ) depends on many factors controlled by the lab<mdash/>the temperature, food provided, etc.
+        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m>) depends on many factors controlled by the lab<mdash/>the temperature, food provided, etc.
         Taking into consideration the length of the fruit fly reproductive cycle, the scientists observe the population and take measurements every <m>14</m> days.
         The data they collect is provided in the table below.
     </p>
@@ -98,7 +98,7 @@
         It turns out that finding a formula for a function that corresponds to experimental data, even if only approximately, may be difficult.
         In fact, it can be impossible.
         A formula corresponding to <xref ref="table-ch1-fruit-flies"/> <em>can</em> be found, as the growth of the fruit fly population is exponential.
-        You will see how this is done when we cover exponential functions in Chapter 5.
+        You will see how this is done when we cover exponential functions in <xref ref="chapter_5"/>.
     </p>
 
     <p>
@@ -482,7 +482,7 @@ x post scale = 1.2
                             We notice that the values of <m>f(x)</m> for each <m>x</m> given in the table are negative and have the magnitude equal to <m>x^{2}</m>.
                             Hence, a possible function represented by <xref ref="table-ch1-exm-1"/> is <m>f(x)=-x^{2}</m>.
                             We can easily check that <m>f(x)=-x^{2}</m> works by substituting <m>x=0,1,2,3,4,5</m> into <m>f(x)</m> and calculating the corresponding values.
-                            Those are indeed <m>0,-1,-4,-9,-16,</m> and <m>-25</m>, respectively.
+                            Those are indeed <m>0,-1,-4,-9,-16</m>, and <m>-25</m>, respectively.
                         </p>
                     </li>
 

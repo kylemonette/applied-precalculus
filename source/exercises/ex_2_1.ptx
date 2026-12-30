@@ -500,7 +500,7 @@ Line 1 is <m>y=3x+2</m>; Line 2 is <m>y=3x-1</m>; Line 3 is <m>y = 2</m>; Line 4
 <exercise xml:id="exercise_2_1_17">
 <statement>
 <p>
-During the 2019-2020 academic year, a senior lecturer at URI earned a base salary of <m>\$55,683</m> for a standard teaching load. For each credit taught in excess of the standard load, <m>\$1,567</m> were added to his salary. Write a linear equation expressing the total amount <m>A</m> that the senior lecturer earned for teaching <m>n</m> credits in excess of the standard workload during the 2019-2020 academic year.
+During the 2019<ndash/>2020 academic year, a senior lecturer at URI earned a base salary of <m>\$55,683</m> for a standard teaching load. For each credit taught in excess of the standard load, <m>\$1,567</m> were added to his salary. Write a linear equation expressing the total amount <m>A</m> that the senior lecturer earned for teaching <m>n</m> credits in excess of the standard workload during the 2019<ndash/>2020 academic year.
 </p>
 </statement>
 

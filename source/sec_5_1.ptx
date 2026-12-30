@@ -33,7 +33,7 @@
 
     <introduction>
         <p>
-            Linear functions <m>y = f(t) = mt + b</m>, which you studied in Chapter 2, change by a constant <alert>amount</alert> <m>m</m> per unit change in <m>t</m>.
+            Linear functions <m>y = f(t) = mt + b</m>, which you studied in <xref ref="chapter_2"/>, change by a constant <alert>amount</alert> <m>m</m> per unit change in <m>t</m>.
             Exponential functions change by a constant <alert>factor</alert>.
         </p>
 
@@ -83,7 +83,7 @@
                                 <md>
                                     B(1) = B(0) \cdot 1.05 = 1500 \cdot 1.05 = 1575.
                                 </md>
-                                This means that during the first year, your savings account earned <m>\$75</m> in interest (<m>5\%</m> of <m>1500</m>).
+                                This means that during the first year, your savings account earned <m>\$75</m> in interest (<m>5\%</m> of <m>\$1500</m>).
                             </p>
 
                             <p>
@@ -207,7 +207,7 @@
         <example xml:id="example-ch5-ecoli">
             <statement>
                 <p>
-                    A population of Escherichia coli (E. coli) bacteria in nutrient-rich laboratory conditions grows by <m>3.53</m> percent per minute<fn>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/, accessed: 6/26/20</fn>. Let <m>P = f(t)</m> be the number of bacteria <m>t</m> minutes after the experiment began and suppose that at <m>t = 0</m>, there are <m>2000</m> bacteria.
+                    A population of <em>Escherichia coli</em> (<em>E. coli</em>) bacteria in nutrient-rich laboratory conditions grows by <m>3.53</m> percent per minute<fn><url href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015860/</url>, accessed: 6/26/20</fn>. Let <m>P = f(t)</m> be the number of bacteria <m>t</m> minutes after the experiment began and suppose that at <m>t = 0</m>, there are <m>2000</m> bacteria.
                 </p>
 
                 <p>
@@ -251,7 +251,7 @@
                             </p>
 
                             <p>
-                                You may notice that the E. coli population approximately doubles during the first <m>20</m> minutes, then doubles again during the next <m>20</m> minutes, and again after <m>20</m> more minutes. This is not a coincidence. Processes of exponential growth have what we call a <alert>doubling time</alert>; that is, the time needed for the quantity to double. We will cover this in depth in Section 5.3.
+                                You may notice that the <em>E. coli</em> population approximately doubles during the first <m>20</m> minutes, then doubles again during the next <m>20</m> minutes, and again after <m>20</m> more minutes. This is not a coincidence. Processes of exponential growth have what we call a <alert>doubling time</alert>; that is, the time needed for the quantity to double. We will cover this in depth in <xref ref="sec_5_4"/>.
                             </p>
                         </li>
                     </ol>

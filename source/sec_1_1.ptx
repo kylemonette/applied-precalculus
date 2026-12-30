@@ -198,7 +198,7 @@
                         <li>
                             <p>
                                 We are looking for inputs <m>x</m> for which the output <m>y=0</m>.
-                                In other words, we are looking for the value (or the values) of <m>x</m> which are solutions to the equation <m>0=0.2x+1</m> or equivalently <m>0.2x+1=0.</m> To find <m>x</m>, we use the standard techniques of solving equations: we subtract <m>1</m> from both sides of the equation and then we divide both sides of the equation by <m>0.2</m>.
+                                In other words, we are looking for the value (or the values) of <m>x</m> which are solutions to the equation <m>0=0.2x+1</m> or equivalently <m>0.2x+1=0</m>. To find <m>x</m>, we use the standard techniques of solving equations: we subtract <m>1</m> from both sides of the equation and then we divide both sides of the equation by <m>0.2</m>.
                                 These steps are shown below.
                                 <md>
                                     <mrow>0.2x+1 \amp \; = \; 0</mrow>
@@ -476,7 +476,7 @@
         </p>
         <aside>
             <p>
-                In Chapter 7 we'll even consider putting <em>functions</em> into functions.
+                In <xref ref="chapter_7"/> we'll even consider putting <em>functions</em> into functions.
             </p>
         </aside>
 
@@ -552,18 +552,18 @@
         <example>
             <statement>
                 <p>
-                    Find a formula for <m>f(x)</m> if...
+                    Find a formula for <m>f(x)</m> if<ellipsis/>
                     <ol>
                         <li>
                             <p>
-                                ...
+                                <ellipsis/>
                                 <m>f</m> takes the square root of the input, multiplies the result by <m>3</m>, and subtracts <m>1</m>.
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                ...
+                                <ellipsis/>
                                 <m>f</m> squares the input, adds <m>2</m>, and takes the reciprocal of the result.
                             </p>
                         </li>

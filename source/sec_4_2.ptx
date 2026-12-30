@@ -210,7 +210,7 @@
                 x^n = a
             </md>
             Hence, roots and radicals appear naturally when solving equations containing powers of the unknown.
-            You may recall seeing many radicals in Chapter 3 in the context of quadratic equations.
+            You may recall seeing many radicals in <xref ref="chapter_3"/> in the context of quadratic equations.
         </p>
 
         <example>
@@ -674,7 +674,7 @@
                     <ol>
                         <li>
                             <p>
-                                <m>\displaystyle \sqrt{\frac{36}{a^5}} = \frac{\sqrt{36}}{\sqrt{a^5}} = \frac{6}{a^{5/2}} = 6a^{-(5/2)}.</m>
+                                <m>\displaystyle \sqrt{\frac{36}{a^5}} = \frac{\sqrt{36}}{\sqrt{a^5}} = \frac{6}{a^{5/2}} = 6a^{-(5/2)}</m>.
                             </p>
                         </li>
 

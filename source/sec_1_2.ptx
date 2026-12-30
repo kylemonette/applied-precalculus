@@ -288,7 +288,7 @@ xlabel=\(x\), ylabel=\(y\)
             <solution>
                 <p>
                     <ol>
-                        <li><p>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m> ). Thus, at <m>0</m> hours<mdash/>so immediately after a person finishes smoking a cigarette<mdash/>the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</p></li>
+                        <li><p>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m>). Thus, at <m>0</m> hours<mdash/>so immediately after a person finishes smoking a cigarette<mdash/>the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</p></li>
                         <li>
                             <p>
                                 As time goes on, the amount of nicotine decreases.
@@ -621,7 +621,7 @@ xlabel=\(x\), ylabel=\(y\)
         </image>
 
         <p>
-            We will revisit graphs of functions in Section 1.4.
+            We will revisit graphs of functions in <xref ref="sec_1_4"/>.
         </p>
     </subsection>
 

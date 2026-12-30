@@ -116,7 +116,7 @@
                         <li>
                             <p>
                                 The function <m>f(x)</m> is a power function.
-                                Using Rules of Exponents from Section 4.1, we can rewrite:
+                                Using Rules of Exponents from <xref ref="sec_4_1"/>, we can rewrite:
                                 <md>
                                     f(x) = 2x^2 \cdot 4x^3 = (2 \cdot 4)(x^2x^3) = 8x^5.
                                 </md>
@@ -172,7 +172,7 @@
                             </p>
                             <aside>
                                 <p>
-                                    Functions like <m>l(x)</m> where the variable <m>x</m> is in the <em>exponent</em> is the topic of discussion in Chapter 5.
+                                    Functions like <m>l(x)</m> where the variable <m>x</m> is in the <em>exponent</em> is the topic of discussion in <xref ref="chapter_5"/>.
                                 </p>
                             </aside>
                         </li>
