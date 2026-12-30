@@ -365,7 +365,7 @@
         <example>
             <statement>
                 <p>
-                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <m>\mu</m>g, left after <m>t</m> days if the initial amount is 10<m>\mu</m>g.
+                    The daily percent decay rate of Iodine-131 is <m>8.3\%</m>. Let <m>I = I(t)</m> be the amount of Iodine-131, in <m>\mu</m>g, left after <m>t</m> days if the initial amount is 10 <m>\mu</m>g.
                 </p>
 
                 <p>
@@ -390,7 +390,7 @@
                     <ol>
                         <li>
                             <p>
-                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is 10<m>\mu</m>g. Hence:
+                                The daily percent decay rate is <m>8.3\%</m>. Hence, <m>r = -0.083</m> and the growth factor is <m>b = 1 + (-0.083) = 0.917</m>. The initial amount is 10 <m>\mu</m>g. Hence:
                                 <md>
                                     I(t) = 10 \cdot 0.917^t.
                                 </md>
