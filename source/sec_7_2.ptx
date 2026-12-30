@@ -165,6 +165,7 @@
                 </p>
 
                 <image width="50%" xml:id="fig_7_2_1">
+                    <shortdescription>Graph of one wave from (0, 0) to (8, 0) with a peak at (2, 4) and a low point at (6, -4).</shortdescription>
                     <latex-image label="7_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -191,6 +192,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_7_2_2">
+                    <shortdescription>Graphs of a wave from x = 0 to 8 and the same wave stretched horizontally to run from x = 0 to 24.</shortdescription>
                     <latex-image label="7_2_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -230,6 +232,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_7_2_3">
+                    <shortdescription>Graphs of C1(t) and C2(t), both decreasing exponentially from 500, with C2(t) falling faster.</shortdescription>
                     <latex-image label="7_2_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

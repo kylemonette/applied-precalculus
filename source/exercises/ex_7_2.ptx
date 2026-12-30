@@ -214,6 +214,7 @@ Use the graph of <m>f(x)</m> shown below to sketch the graph of each of the foll
 </p>
 
 <image width="50%" xml:id="ex_7_2_1">
+<shortdescription>Graph of two line segments, rising from (2, 2) to (4, 3) and then falling to (5, 1.5).</shortdescription>
 <latex-image label="ex_7_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -241,6 +242,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_2">
+<shortdescription>Graph of two line segments, rising from (2, 4) to (4, 6) and then falling to (5, 3).</shortdescription>
 <latex-image label="ex_7_2_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -270,6 +272,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_3">
+<shortdescription>Graph of two line segments, falling from (2, -2) to (4, -3) and then rising to (5, -1.5).</shortdescription>
 <latex-image label="ex_7_2_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -299,6 +302,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_4">
+<shortdescription>Graph of two line segments, rising from (1, 2) to (2, 3) and then falling to (2.5, 1.5).</shortdescription>
 <latex-image label="ex_7_2_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -328,6 +332,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_5">
+<shortdescription>Graph of two line segments, rising from (-5/3, 1.5) to (-4/3, 3) and then falling to (-2/3, 2).</shortdescription>
 <latex-image label="ex_7_2_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -357,6 +362,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_6">
+<shortdescription>Graph of two line segments, rising from (1, -2) to (3, -1.5) and then falling to (4, -2.25).</shortdescription>
 <latex-image label="ex_7_2_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -386,6 +392,7 @@ xlabel={$x$}, ylabel={$y$}
 
 <solution>
 <image width="50%" xml:id="ex_7_2_7">
+<shortdescription>Graph of two line segments, rising from (0, -3.5) to (1, 1) and then falling to (3, -2).</shortdescription>
 <latex-image label="ex_7_2_7_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,

@@ -116,7 +116,7 @@ Four power functions <m>y=kx^p</m> are graphed below, where <m>p</m> is a negati
 
 <image width="50%" xml:id="ex_4_4_1">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, one in the first quadrant and one in the third quadrant.
 </shortdescription>
 <latex-image label="ex_4_4_1_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -137,7 +137,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_2">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, both below the x-axis, in the third and fourth quadrants.
 </shortdescription>
 <latex-image label="ex_4_4_2_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -158,7 +158,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_3">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, one in the second quadrant and one in the fourth quadrant.
 </shortdescription>
 <latex-image label="ex_4_4_3_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -179,7 +179,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_4">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, both above the x-axis, in the first and second quadrants.
 </shortdescription>
 <latex-image label="ex_4_4_4_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -228,7 +228,7 @@ Which of the following is a graph of <m>f(x)=-2x^{-5}</m>?
 
 <image width="50%" xml:id="ex_4_4_5">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, both below the x-axis, in the third and fourth quadrants.
 </shortdescription>
 <latex-image label="ex_4_4_5_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -249,7 +249,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_6">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, both above the x-axis, in the first and second quadrants.
 </shortdescription>
 <latex-image label="ex_4_4_6_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -270,7 +270,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_7">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, one in the second quadrant and one in the fourth quadrant.
 </shortdescription>
 <latex-image label="ex_4_4_7_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -310,7 +310,7 @@ Which of the following is a graph of <m>f(x)=2x^{-4}</m>?
 
 <image width="50%" xml:id="ex_4_4_8">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, both above the x-axis, in the first and second quadrants.
 </shortdescription>
 <latex-image label="ex_4_4_8_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -331,7 +331,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_9">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening upward from the origin.
 </shortdescription>
 <latex-image label="ex_4_4_9_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -351,7 +351,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_4_10">
 <shortdescription>
-A short description.
+Graph of a curve with two branches, one in the first quadrant and one in the third quadrant.
 </shortdescription>
 <latex-image label="ex_4_4_10_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -391,7 +391,7 @@ Below you see graphs of the functions <m>\displaystyle y=x^{\frac{1}{2}}</m>,   
 
 <image width="50%" xml:id="ex_4_4_11">
 <shortdescription>
-A short description.
+Three curves starting at the origin: A rises fastest, B rises more slowly, and C falls below the x-axis.
 </shortdescription>
 <latex-image label="ex_4_4_11_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -512,7 +512,7 @@ Consider a pendulum depicted below
 
 <image source="images/exercise-4.4-pendulum.png" width="40%">
 <shortdescription>
-A short description.
+A pendulum of length L swinging along an arc, displaced to the right of its vertical resting position.
 </shortdescription>
 </image>
 

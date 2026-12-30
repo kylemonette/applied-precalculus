@@ -186,7 +186,7 @@ Below are the graphs of four power functions <m>y=kx^p</m> where <m>p</m> is a p
 
 <image width="50%" xml:id="ex_4_3_1">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening upward from the origin.
 </shortdescription>
 <latex-image label="ex_4_3_1_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -207,7 +207,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_2">
 <shortdescription>
-A short description.
+Graph of an S-shaped curve rising from lower left to upper right through the origin.
 </shortdescription>
 <latex-image label="ex_4_3_2_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -228,7 +228,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_3">
 <shortdescription>
-A short description.
+Graph of an S-shaped curve falling from upper left to lower right through the origin.
 </shortdescription>
 <latex-image label="ex_4_3_3_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -249,7 +249,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_4">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening downward from the origin.
 </shortdescription>
 <latex-image label="ex_4_3_4_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -307,7 +307,7 @@ Which of the following is a graph of <m>f(x)=-4x^5</m>?
 
 <image width="50%" xml:id="ex_4_3_5">
 <shortdescription>
-A short description.
+Graph of an S-shaped curve rising from lower left to upper right through the origin.
 </shortdescription>
 <latex-image label="ex_4_3_5_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -327,7 +327,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_6">
 <shortdescription>
-A short description.
+Graph of an S-shaped curve falling from upper left to lower right through the origin.
 </shortdescription>
 <latex-image label="ex_4_3_6_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -348,7 +348,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_7">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening downward from the origin.
 </shortdescription>
 <latex-image label="ex_4_3_7_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -391,7 +391,7 @@ Which of the following is a graph of <m>f(x)=-3x^4</m>?
 
 <image width="50%" xml:id="ex_4_3_8">
 <shortdescription>
-A short description.
+Graph of an S-shaped curve falling from upper left to lower right through the origin.
 </shortdescription>
 <latex-image label="ex_4_3_8_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -413,7 +413,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_9">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening downward from the origin.
 </shortdescription>
 <latex-image label="ex_4_3_9_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -435,7 +435,7 @@ xlabel={}, ylabel={},
 
 <image width="50%" xml:id="ex_4_3_10">
 <shortdescription>
-A short description.
+Graph of a U-shaped curve opening upward from the origin.
 </shortdescription>
 <latex-image label="ex_4_3_10_fig">
 \begin{tikzpicture}[scale=0.5]
@@ -472,7 +472,7 @@ Below you see graphs of the functions <m>y=-x^4</m>,   <m>y=\frac{1}{4}x^4</m>, 
 
 <image width="50%" xml:id="ex_4_3_11">
 <shortdescription>
-A short description.
+Three U-shaped curves through the origin: A opens upward, B opens downward, and C opens upward but is wider.
 </shortdescription>
 <latex-image label="ex_4_3_11_fig">
 \begin{tikzpicture}[scale=0.8]

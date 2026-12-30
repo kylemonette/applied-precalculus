@@ -158,6 +158,7 @@
 <task>
 <statement>
 <image width="50%" xml:id="fig_8_5_1">
+<shortdescription>Graph of a wave with peaks of 1 at t = 0, 1, and 2 and low points of -1 at t = 0.5 and 1.5.</shortdescription>
 <latex-image label="8_5_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -210,6 +211,7 @@ f(t) = \cos(2\pi t).
 <task>
 <statement>
 <image width="50%" xml:id="fig_8_5_2">
+<shortdescription>Graph of a wave from (0, 0) to (12pi, 0), with a low point of -3 at t = 3pi and a peak of 3 at t = 9pi.</shortdescription>
 <latex-image label="8_5_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -255,6 +257,7 @@ m(t) = -3\sin\left(\frac{1}{6}t\right).
 <task>
 <statement>
 <image width="50%" xml:id="fig_8_5_3">
+<shortdescription>Graph of a wave with low points of 2 at t = 0, 1, and 2 and peaks of 4 at t = 0.5 and 1.5.</shortdescription>
 <latex-image label="8_5_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -308,6 +311,7 @@ g(t) = -\cos(2\pi t) + 3.
 <task>
 <statement>
 <image width="50%" xml:id="fig_8_5_4">
+<shortdescription>Graph of a wave starting at (0, 1), with a peak at (3, 3), a low point at (9, -1), and ending at (12, 1).</shortdescription>
 <latex-image label="8_5_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -380,6 +384,7 @@ h(t) = 2\sin\left( \frac{\pi}{6} t\right)+1
                 </p>
 
                 <image width="50%" xml:id="fig_8_5_5">
+                    <shortdescription>Graph of a wave oscillating between 1000 and 5000, with peaks at t = 6 and 18 and low points at t = 0, 12, and 24.</shortdescription>
                     <latex-image label="8_5_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -463,6 +468,7 @@ trig format plots = rad,
                             </p>
 
                             <image width="50%" xml:id="fig_8_5_6">
+                                <shortdescription>Graph of a wave oscillating between 2.5 and 3 every 5 units of t, with a dashed midline at 2.75.</shortdescription>
                                 <latex-image label="8_5_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

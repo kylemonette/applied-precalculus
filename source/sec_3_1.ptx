@@ -229,7 +229,7 @@ x post scale = 1.3,
                             </p>
 
                             <image width="50%" xml:id="fig_3_1_2">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of an upward-opening parabola with vertex (1, 2) and y-intercept 3, entirely above the x-axis.</shortdescription>
                                 <latex-image label="3_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -256,7 +256,7 @@ xlabel=\(x\), ylabel=\(f(x)\),
                             </p>
 
                             <image width="50%" xml:id="fig_3_1_3">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a downward-opening parabola with vertex (-2, 5), y-intercept -3, and two x-intercepts.</shortdescription>
                                 <latex-image label="3_1_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -283,7 +283,7 @@ xlabel=\(x\), ylabel=\(g(x)\),
                             </p>
 
                             <image width="50%" xml:id="fig_3_1_4">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of an upward-opening parabola with y-intercept 4 that touches the x-axis at its vertex (2, 0).</shortdescription>
                                 <latex-image label="3_1_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -371,7 +371,7 @@ xlabel=\(x\), ylabel=\(h(x)\),
                 </p>
 
                 <image width="50%" xml:id="fig_3_1_5">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of an upward-opening parabola with x-intercepts 1 and 5 and vertex labeled (?, -4).</shortdescription>
                     <latex-image label="3_1_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -415,7 +415,7 @@ xlabel=\(x\), ylabel=\(f(x)\),
                 </p>
 
                 <image width="50%" xml:id="fig_3_1_6">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of an upward-opening parabola with vertex (1, -4) and x-intercepts labeled (-1, 0) and (?, ?).</shortdescription>
                     <latex-image label="3_1_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -446,7 +446,7 @@ xlabel=\(x\), ylabel=\(f(x)\),
                 </p>
 
                 <image width="50%" xml:id="fig_3_1_7">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Parabola with vertex (1, -4) and a dashed vertical line of symmetry 2 units from each x-intercept.</shortdescription>
                     <latex-image label="3_1_7_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -574,7 +574,7 @@ xlabel=\(x\), ylabel=\(f(x)\),
                             </p>
 
                             <image width="50%" xml:id="fig_3_1_8">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a downward-opening parabola from (0, 0) to (200, 0) with maximum point (100, 60000).</shortdescription>
                                 <latex-image label="3_1_8_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

@@ -361,7 +361,7 @@
         </p>
 
         <image width="50%" xml:id="fig_2_2_1">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graph of a decreasing line from 230 miles at 0 hours to 0 miles at 5.75 hours.</shortdescription>
             <latex-image label="2_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -532,7 +532,7 @@ xlabel=\(t\text{ (hours)}\), ylabel=\(D\text{ (miles)}\),
                             </p>
 
                             <image width="60%" xml:id="fig_2_2_2">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of two increasing lines; F(t) starts below N(t) but is steeper and passes it after about 8.5 years.</shortdescription>
                                 <latex-image label="2_2_2_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -653,7 +653,7 @@ xlabel=\(t\text{ (years)}\), ylabel=Population,
                             </p>
 
                             <image width="60%" xml:id="fig_2_2_3">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a decreasing line from 15000 dollars at 0 years to 0 dollars at 12 years.</shortdescription>
                                 <latex-image label="2_2_3_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,

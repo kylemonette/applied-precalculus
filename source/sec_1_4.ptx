@@ -38,7 +38,7 @@
     </p>
 
     <image width="50%" xml:id="fig_1_4_1">
-        <shortdescription>A short description.</shortdescription>
+        <shortdescription>Coordinate axes with a point labeled (x, 0) on the x-axis and a point labeled (0, y) on the y-axis.</shortdescription>
         <latex-image label="1_4_1_fig">
     \begin{tikzpicture}[scale=0.7]
     \begin{axis}[grid=both,
@@ -94,7 +94,7 @@
     </p>
 
     <image width="50%" xml:id="fig_1_4_2">
-        <shortdescription>A short description.</shortdescription>
+        <shortdescription>Graph of a function y = f(x) with its y-intercept marked as (0, b).</shortdescription>
         <latex-image label="1_4_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -135,7 +135,7 @@ xlabel=\(x\), ylabel=\(y\)
     </p>
 
     <image width="50%" xml:id="fig_1_4_3">
-        <shortdescription>A short description.</shortdescription>
+        <shortdescription>Graph of a function y = f(x) with its x-intercept marked as (a, 0).</shortdescription>
         <latex-image label="1_4_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -199,7 +199,7 @@ xlabel=\(x\), ylabel=\(y\)
             </p>
 
             <image width="50%" xml:id="fig_1_4_4">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of the parabola y = x^2 - 4 with the intercepts (-2, 0), (2, 0), and (0, -4) marked.</shortdescription>
                 <latex-image label="1_4_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -262,7 +262,7 @@ xlabel=\(x\), ylabel=\(y\),
             </p>
 
             <image width="50%" xml:id="fig_1_4_5">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of a decreasing line from (0, 60) to (20, 0).</shortdescription>
                 <latex-image label="1_4_5_fig">
 \begin{tikzpicture}[scale=0.7]
 \begin{axis}[grid=both,
@@ -294,7 +294,7 @@ xlabel=\(t\), ylabel=\(A\),
             </p>
 
             <image width="50%" xml:id="fig_1_4_6">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of a curve crossing the x-axis at -2, 1, and 4 and the y-axis at -8.</shortdescription>
                 <latex-image label="1_4_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -400,7 +400,7 @@ x post scale = 1.2,
             </p>
 
             <image width="50%" xml:id="fig_1_4_7">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of a curve through points that falls from (0, 10) to 0 at t = 5, rises to 4, and returns to 0 at t = 9.</shortdescription>
                 <latex-image label="1_4_7_fig">
 \begin{tikzpicture}[scale=0.75]
 \begin{axis}[grid=both,

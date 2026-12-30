@@ -80,6 +80,7 @@ Match each function below to its corresponding graph.
 </p>
 
 <image width="50%" xml:id="ex_5_5_5">
+<shortdescription>Three decreasing exponential curves starting at (0, 1): C falls fastest, then A, and B falls slowest.</shortdescription>
 <latex-image label="ex_5_5_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

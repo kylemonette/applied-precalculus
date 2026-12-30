@@ -443,7 +443,7 @@ k = f(h) = f\left(-\frac{b}{2a}\right).
                             </p>
 
                             <image width="50%" xml:id="fig_3_4_1">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a downward-opening parabola starting at (0, 6) and peaking at about 31 near t = 1.25.</shortdescription>
                                 <latex-image label="3_4_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -636,7 +636,7 @@ xlabel=\(t\), ylabel=\(H\),
                             </p>
 
                             <image width="50%" xml:id="fig_3_4_2">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a downward-opening parabola with vertex (0, -2), entirely below the x-axis.</shortdescription>
                                 <latex-image label="3_4_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -665,7 +665,7 @@ xlabel=\(x\), ylabel=\(y\),
                 </p>
 
                 <image width="50%" xml:id="fig_3_4_3">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of an upward-opening parabola with x-intercepts 1 and 3 and y-intercept 5.</shortdescription>
                     <latex-image label="3_4_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

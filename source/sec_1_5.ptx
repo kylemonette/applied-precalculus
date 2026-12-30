@@ -76,7 +76,7 @@
         <caption/>
         <sidebyside widths="48% 48%" margins="0% 0%" valigns="bottom top">
             <image width="50%" xml:id="fig_1_5_1">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of a(t), an increasing curve from (0, 0) to about (5, 31) that rises quickly and then flattens.</shortdescription>
                 <latex-image label="1_5_1_fig">
 \begin{tikzpicture}[scale=0.75]
 \begin{axis}[grid=both,
@@ -96,7 +96,7 @@ x post scale = 1
             </image>
 
             <image width="50%" xml:id="fig_1_5_2">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of n(t), an increasing curve from (0, 0) to about (5, 31) that gets steeper over time.</shortdescription>
                 <latex-image label="1_5_2_fig">
 \begin{tikzpicture}[scale=0.75]
 \begin{axis}[grid=both,
@@ -281,7 +281,7 @@ x post scale = 1
             </p>
 
             <image width="50%" xml:id="fig_1_5_4">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of a decreasing curve that levels off, through (0, 2), (2, 1), and (4, 0.5).</shortdescription>
                 <latex-image label="1_5_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

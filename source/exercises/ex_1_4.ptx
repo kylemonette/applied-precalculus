@@ -218,7 +218,7 @@ Estimate the horizontal and vertical intercepts for each function given graphica
     <statement>
         <image width="50%" xml:id="ex_1_4_1">
         <shortdescription>
-        A short description.
+        Graph of a wave from (0, 0) to (8, 0) with a peak at (2, 4), a low point at (6, -4), and a zero at t = 4.
         </shortdescription>
         <latex-image label="ex_1_4_1_fig">
         \begin{tikzpicture}[scale=0.8]
@@ -249,7 +249,7 @@ Estimate the horizontal and vertical intercepts for each function given graphica
     <statement>
         <image width="50%" xml:id="ex_1_4_2">
         <shortdescription>
-        A short description.
+        Graph of an upward-opening parabola with lowest point (1, 2), crossing the y-axis at 3.
         </shortdescription>
         <latex-image label="ex_1_4_2_fig">
         \begin{tikzpicture}[scale=0.8]

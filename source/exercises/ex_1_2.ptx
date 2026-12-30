@@ -33,7 +33,7 @@ Create a table of values and sketch the graph of the function <m>y=x^3</m> for <
 
 <image width="50%" xml:id="ex_1_2_1">
 <shortdescription>
-A short description.
+Graph of an S-shaped increasing curve through (-2, -8), (-1, -1), (0, 0), (1, 1), and (2, 8).
 </shortdescription>
 <latex-image label="ex_1_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -86,7 +86,7 @@ Create a table of values and sketch the graph of the function <m>f(t)=t^2+t</m> 
 
 <image width="50%" xml:id="ex_1_2_2">
 <shortdescription>
-A short description.
+Graph of an upward-opening parabola through (-2, 2), (-1, 0), (0, 0), and (1, 2).
 </shortdescription>
 <latex-image label="ex_1_2_2_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -143,7 +143,7 @@ Create a table of values and sketch the graph of the function <m>g(x)=\sqrt{x}</
 
 <image width="50%" xml:id="ex_1_2_3">
 <shortdescription>
-A short description.
+Graph of an increasing curve that flattens out, through (0, 0), (1, 1), (4, 2), and (9, 3).
 </shortdescription>
 <latex-image label="ex_1_2_3_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -206,7 +206,7 @@ where the term <m>0.20p</m> corresponds to the <m>20\%</m> tip. Create a table o
 
 <image width="50%" xml:id="ex_1_2_4">
 <shortdescription>
-A short description.
+Graph of an increasing line segment from (10, 12) to (20, 24).
 </shortdescription>
 <latex-image label="ex_1_2_4_fig">
 \begin{tikzpicture}[scale=0.7]
@@ -242,7 +242,7 @@ Use the graph of the function <m>y=f(x)</m> below to estimate each of the follow
 
 <image width="50%" xml:id="ex_1_2_5">
 <shortdescription>
-A short description.
+Graph of a curve with x-intercepts -2, 1, and 4, a peak near x = -0.7, and a valley near x = 2.7.
 </shortdescription>
 <latex-image label="ex_1_2_5_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -359,7 +359,7 @@ Use the graph of the function <m>y = f(t)</m> shown below to estimate each of th
 
 <image width="50%" xml:id="ex_1_2_5a">
 <shortdescription>
-A short description.
+Graph of a wave oscillating between 9 and 15, with peaks at t = 6 and 18 and low points at t = 0, 12, and 24.
 </shortdescription>
 <latex-image label="ex_1_2_5a_fig">
 \begin{tikzpicture}[scale=1]
@@ -476,7 +476,7 @@ A driver of a 2019 Toyota Corolla fills his gas tank and embarks on a highway tr
 
 <image width="50%" xml:id="ex_1_2_6">
 <shortdescription>
-A short description.
+Graph of a decreasing line from 13.2 gallons at 0 miles to 0 gallons at 528 miles.
 </shortdescription>
 <latex-image label="ex_1_2_6_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -562,7 +562,7 @@ The amount of caffeine remaining in the body, <m>C</m>, in milligrams, <m>t</m> 
 
 <image width="50%" xml:id="ex_1_2_7">
 <shortdescription>
-A short description.
+Graph of a decreasing curve that levels off, through (0, 96), (5, 48), and (10, 24).
 </shortdescription>
 <latex-image label="ex_1_2_7_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -632,7 +632,7 @@ A man deposited money into a savings account. His balance <m>B(t)</m>, in dollar
 
 <image width="50%" xml:id="ex_1_2_8">
 <shortdescription>
-A short description.
+Graph of an increasing curve that steepens, through (0, 1000), (10, 2000), and (20, 4000).
 </shortdescription>
 <latex-image label="ex_1_2_8_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -705,7 +705,7 @@ Is the curve below the graph of a function <m>y=f(x)</m>? Explain your answer.
 
 <image width="50%" xml:id="ex_1_2_9">
 <shortdescription>
-A short description.
+A sideways figure-eight curve from x = -1 to x = 1 that crosses itself at the origin.
 </shortdescription>
 <latex-image label="ex_1_2_9_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -745,7 +745,7 @@ The graph of a function <m>y=f(x)</m> is given below. Use it to find the followi
 
 <image width="50%" xml:id="ex_1_2_10">
 <shortdescription>
-A short description.
+Graph of an upward-opening parabola with lowest point (0, -4) and x-intercepts -2 and 2.
 </shortdescription>
 <latex-image label="ex_1_2_10_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -816,7 +816,7 @@ For the function <m>y=f(t)</m> whose graph is depicted below, identify the inter
 
 <image width="50%" xml:id="ex_1_2_11">
 <shortdescription>
-A short description.
+Graph of a wave starting at (0, 1), with a peak at (3, 3), a low point at (9, -1), and ending at (12, 1).
 </shortdescription>
 <latex-image label="ex_1_2_11_fig">
 \begin{tikzpicture}[scale=0.8]

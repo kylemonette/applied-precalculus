@@ -127,6 +127,7 @@ Below you see a graph of an exponential function <m>y=A\cdot b^t</m>. What is it
 </p>
 
 <image width="50%" xml:id="ex_5_2_1">
+<shortdescription>Graph of a decreasing exponential curve starting at (0, 100) and approaching the t-axis.</shortdescription>
 <latex-image label="ex_5_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -166,6 +167,7 @@ Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Ex
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_2">
+            <shortdescription>Graph of a decreasing exponential curve starting at (0, 1.5).</shortdescription>
             <latex-image label="ex_5_2_2_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -188,6 +190,7 @@ Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Ex
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_3">
+            <shortdescription>Graph of a decreasing exponential curve starting at (0, 3).</shortdescription>
             <latex-image label="ex_5_2_3_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -210,6 +213,7 @@ Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Ex
     <choice correct="yes">
         <statement>
             <image width="40%" xml:id="ex_5_2_4">
+            <shortdescription>Graph of an increasing exponential curve starting at (0, 3).</shortdescription>
             <latex-image label="ex_5_2_4_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -232,6 +236,7 @@ Which of the graphs below could be a graph of the function <m>y=3(1.5)^t</m>? Ex
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_5">
+            <shortdescription>Graph of an increasing exponential curve starting at (0, 1.5).</shortdescription>
             <latex-image label="ex_5_2_5_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -268,6 +273,7 @@ Which of the graphs below could be a graph of the function <m>y=0.8(0.75)^t</m>?
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_6">
+            <shortdescription>Graph of an increasing exponential curve starting at (0, 0.8).</shortdescription>
             <latex-image label="ex_5_2_6_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -290,6 +296,7 @@ Which of the graphs below could be a graph of the function <m>y=0.8(0.75)^t</m>?
     <choice correct="yes">
         <statement>
             <image width="40%" xml:id="ex_5_2_7">
+            <shortdescription>Graph of a decreasing exponential curve starting at (0, 0.8).</shortdescription>
             <latex-image label="ex_5_2_7_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -312,6 +319,7 @@ Which of the graphs below could be a graph of the function <m>y=0.8(0.75)^t</m>?
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_8">
+            <shortdescription>Graph of a decreasing exponential curve starting at (0, 0.6).</shortdescription>
             <latex-image label="ex_5_2_8_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -334,6 +342,7 @@ Which of the graphs below could be a graph of the function <m>y=0.8(0.75)^t</m>?
     <choice>
         <statement>
             <image width="40%" xml:id="ex_5_2_9">
+            <shortdescription>Graph of an increasing exponential curve starting at (0, 0.6).</shortdescription>
             <latex-image label="ex_5_2_9_fig">
             \begin{tikzpicture}[scale=0.7]
             \begin{axis}[grid=none,
@@ -366,6 +375,7 @@ Find a formula in the form <m>y=A\cdot b^t</m> for the exponential function whos
 </p>
 
 <image width="50%" xml:id="ex_5_2_10">
+<shortdescription>Graph of an increasing exponential curve starting at (0, 10) with the point (2, 14.4) marked.</shortdescription>
 <latex-image label="ex_5_2_10_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -402,6 +412,7 @@ Find a formula in the form <m>y=A\cdot b^t</m> for the exponential function whos
 </p>
 
 <image width="50%" xml:id="ex_5_2_11">
+<shortdescription>Graph of a decreasing exponential curve starting at (0, 200) with the point (1, 160) marked.</shortdescription>
 <latex-image label="ex_5_2_11_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -539,6 +550,7 @@ A medication is eliminated from the body at the daily percent rate of <m>50\%</m
         </p>
 
         <image width="50%" xml:id="ex_5_2_12">
+        <shortdescription>Blank coordinate grid with t from 0 to 5 days and M from 0 to 64 mg.</shortdescription>
         <latex-image label="ex_5_2_12_fig">
         \begin{tikzpicture}[scale=0.8]
         \begin{axis}[grid=major,
@@ -557,6 +569,7 @@ A medication is eliminated from the body at the daily percent rate of <m>50\%</m
     </statement>
 <solution>
         <image width="50%" xml:id="ex_5_2_13">
+        <shortdescription>Graph of a decreasing exponential curve with points (0, 64), (1, 32), (2, 16), (3, 8), and (4, 4) marked.</shortdescription>
         <latex-image label="ex_5_2_13_fig">
         \begin{tikzpicture}[scale=0.8]
         \begin{axis}[grid=major,
@@ -622,6 +635,7 @@ The number of diagnosed cases of a new virus doubles every week. Let <m>C(t)</m>
         </p>
 
         <image width="50%" xml:id="ex_5_2_14">
+        <shortdescription>Graph of an increasing exponential curve from 100 cases at week 0 to 3200 cases at week 5.</shortdescription>
         <latex-image label="ex_5_2_14_fig">
         \begin{tikzpicture}[scale=0.8]
         \begin{axis}[grid=major,
@@ -642,6 +656,7 @@ The number of diagnosed cases of a new virus doubles every week. Let <m>C(t)</m>
     </statement>
 <solution>
         <image width="50%" xml:id="ex_5_2_15">
+        <shortdescription>Graph of an increasing exponential curve with points marked each week, from (0, 100) to (5, 3200).</shortdescription>
         <latex-image label="ex_5_2_15_fig">
         \begin{tikzpicture}[scale=0.8]
         \begin{axis}[grid=major,

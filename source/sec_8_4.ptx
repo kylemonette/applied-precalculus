@@ -81,6 +81,7 @@
 <figure xml:id="fig_8_4_1">
 <caption/>
         <image width="50%" xml:id="fig_8_4_one">
+            <shortdescription>Graph of f(t) = sin(t) from -2pi to 2pi, a wave through the origin oscillating between -1 and 1.</shortdescription>
             <latex-image label="8_4_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -104,6 +105,7 @@ x post scale = 1.2,
 <figure xml:id="fig_8_4_2">
 <caption/>
         <image width="50%" xml:id="fig_8_4_two">
+            <shortdescription>Graph of g(t) = cos(t) from -2pi to 2pi, a wave with a peak at (0, 1) oscillating between -1 and 1.</shortdescription>
             <latex-image label="8_4_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -209,6 +211,7 @@ x post scale = 1.2,
                     </p>
 
                     <image width="50%" xml:id="fig_8_4_3">
+                        <shortdescription>Graphs of sin(t), 2sin(t), which is twice as tall, and -2sin(t), which is the reflection of 2sin(t).</shortdescription>
                         <latex-image label="8_4_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -247,6 +250,7 @@ x post scale = 1.2,
             </p>
 
             <image width="50%" xml:id="fig_8_4_4">
+                <shortdescription>Graphs of cos(t), (1/2)cos(t), which is half as tall, and (-1/2)cos(t), which is the reflection of (1/2)cos(t).</shortdescription>
                 <latex-image label="8_4_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -314,6 +318,7 @@ x post scale = 1.2,
                     </p>
 
                     <image width="50%" xml:id="fig_8_4_5">
+                        <shortdescription>Graphs of cos(t), cos(t) + 1, which is shifted up 1 unit, and cos(t) - 2, which is shifted down 2 units.</shortdescription>
                         <latex-image label="8_4_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -381,6 +386,7 @@ x post scale = 1.2,
                                 </p>
 
                                 <image width="50%" xml:id="fig_8_4_6">
+                                    <shortdescription>Graphs of sin(t) and sin(2t) from 0 to 2pi, where sin(2t) completes two cycles and sin(t) completes one.</shortdescription>
                                     <latex-image label="8_4_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -416,6 +422,7 @@ x post scale = 1.2,
                                 </p>
 
                                 <image width="50%" xml:id="fig_8_4_7">
+                                    <shortdescription>Graphs of sin(t) and sin(t/2) from 0 to 4pi, where sin(t) completes two cycles and sin(t/2) completes one.</shortdescription>
                                     <latex-image label="8_4_7_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -467,6 +474,7 @@ x post scale = 1.2,
                     </p>
 
                     <image width="50%" xml:id="fig_8_4_8">
+                        <shortdescription>Graph of sin(pi/6 t), a wave oscillating between -1 and 1 that completes one cycle from t = 0 to 12.</shortdescription>
                         <latex-image label="8_4_8_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -508,6 +516,7 @@ x post scale = 1.2,
                     </p>
 
                     <image width="50%" xml:id="fig_8_4_9">
+                        <shortdescription>Graph of 2sin(pi/6 t) + 3, a wave oscillating between 1 and 5 that completes one cycle from t = 0 to 12.</shortdescription>
                         <latex-image label="8_4_9_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

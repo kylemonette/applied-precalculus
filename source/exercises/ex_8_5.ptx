@@ -101,6 +101,7 @@ For each of the periodic functions graphed below, find a formula in the form <m>
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_1">
+    <shortdescription>Graph of a wave starting at (0, 0), with a low point of -3 at t = pi/2 and a peak of 3 at t = 3pi/2.</shortdescription>
     <latex-image label="ex_8_5_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -130,6 +131,7 @@ x post scale = 1.2,
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_2">
+    <shortdescription>Graph of a wave with peaks of 4 at t = 0, 2pi, and 4pi and low points of -4 at t = pi and 3pi.</shortdescription>
     <latex-image label="ex_8_5_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -159,6 +161,7 @@ x post scale = 1.2,
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_3">
+    <shortdescription>Graph of a wave starting at (0, 1), with a peak of 3 at t = pi/2 and a low point of -1 at t = 3pi/2.</shortdescription>
     <latex-image label="ex_8_5_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -188,6 +191,7 @@ x post scale = 1.2,
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_4">
+    <shortdescription>Graph of a wave with low points of -5 at t = 0, 4, and 8 and peaks of 5 at t = 2 and 6.</shortdescription>
     <latex-image label="ex_8_5_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -216,6 +220,7 @@ x post scale = 1.2,
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_5">
+    <shortdescription>Graph of a wave starting at (0, 0) and oscillating between -3 and 3, with zeros at t = 5, 10, 15, and 20.</shortdescription>
     <latex-image label="ex_8_5_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -244,6 +249,7 @@ x post scale = 1.2,
 <task>
     <statement>
     <image width="50%" xml:id="ex_8_5_6">
+    <shortdescription>Graph of a wave with low points of -3 at t = 0, 6, and 12 and peaks of 1 at t = 3 and 9.</shortdescription>
     <latex-image label="ex_8_5_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=major,
@@ -280,6 +286,7 @@ The average number of daylight hours <m>H</m> that Kingston, Rhode Island experi
 </p>
 
 <image width="50%" xml:id="ex_8_5_7">
+<shortdescription>Graph of a wave oscillating between 9 and 15, with peaks at t = 6 and 18 and low points at t = 0, 12, and 24.</shortdescription>
 <latex-image label="ex_8_5_7_fig">
 \begin{tikzpicture}[scale=1]
 \begin{axis}[grid=both,
@@ -349,6 +356,7 @@ The average number of daylight hours <m>H</m> that Anchorage, Alaska experiences
 </p>
 
 <image width="50%" xml:id="ex_8_5_8">
+<shortdescription>Graph of a wave oscillating between 5 and 19, with peaks at t = 0, 12, and 24 and low points at t = 6 and 18.</shortdescription>
 <latex-image label="ex_8_5_8_fig">
 \begin{tikzpicture}[scale=1]
 \begin{axis}[grid=both,

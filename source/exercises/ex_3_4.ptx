@@ -352,7 +352,7 @@ The graph of a quadratic function <m>f(x)</m> is given below. Write the function
 
 <image width="50%" xml:id="ex_3_4_1">
 <shortdescription>
-A short description.
+Graph of a downward-opening parabola through (-1, 0), (0, 4), (1, 4), and (2, 0).
 </shortdescription>
 <latex-image label="ex_3_4_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -389,7 +389,7 @@ The graph of a quadratic function <m>g(t)</m> is given below. Write the function
 
 <image width="50%" xml:id="ex_3_4_2">
 <shortdescription>
-A short description.
+Graph of an upward-opening parabola through (-2, 0), (0, -4), and (2, 0).
 </shortdescription>
 <latex-image label="ex_3_4_2_fig">
 \begin{tikzpicture}[scale=0.8]

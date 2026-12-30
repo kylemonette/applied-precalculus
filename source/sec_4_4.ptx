@@ -205,7 +205,7 @@
         </p>
 
         <image width="50%" xml:id="fig_4_4_1">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graph of y = x^(-1), with one branch in the first quadrant and one in the third quadrant.</shortdescription>
             <latex-image label="4_4_1_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -268,7 +268,7 @@ xlabel=\(x\), ylabel=\(y\),
         </p>
 
         <image width="50%" xml:id="fig_4_4_2">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of 1/x and 1/x^3, each with branches in the first and third quadrants.</shortdescription>
             <latex-image label="4_4_2_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -298,7 +298,7 @@ xlabel=\(x\), ylabel=\(y\),
 
         <sidebyside widths="48% 48%" margins="0% 0%" valigns="bottom top">
             <image width="50%" xml:id="fig_4_4_3">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graphs of 1/x and 2/x in the first and third quadrants, with 2/x farther from the axes.</shortdescription>
                 <latex-image label="4_4_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -322,7 +322,7 @@ xlabel=\(x\), ylabel=\(y\),
             </image>
 
             <image width="50%" xml:id="fig_4_4_4">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graphs of 1/x in the first and third quadrants and -1/x in the second and fourth quadrants.</shortdescription>
                 <latex-image label="4_4_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -355,7 +355,7 @@ xlabel=\(x\), ylabel=\(y\),
         </p>
 
         <image width="50%" xml:id="fig_4_4_5">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graph of 1/x^2, with two branches above the x-axis that are symmetric about the y-axis.</shortdescription>
             <latex-image label="4_4_5_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -379,7 +379,7 @@ xlabel=\(x\), ylabel=\(y\),
         </p>
 
         <image width="50%" xml:id="fig_4_4_6">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of 1/x^2 and 1/x^4, each with two branches above the x-axis, symmetric about the y-axis.</shortdescription>
             <latex-image label="4_4_6_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -408,7 +408,7 @@ xlabel=\(x\), ylabel=\(y\),
         </p>
 
         <image width="50%" xml:id="fig_4_4_7">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of 1/x^2 and 4/x^2 above the x-axis and -4/x^2 below the x-axis.</shortdescription>
             <latex-image label="4_4_7_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=both,
@@ -725,7 +725,7 @@ samples=250]
 
         <sidebyside widths="48% 48%" margins="0% 0%" valigns="bottom top">
             <image width="50%" xml:id="fig_4_4_8">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graphs of the square root of x, which flattens out, and x^(3/2), which steepens, meeting at (0, 0) and (1, 1).</shortdescription>
                 <latex-image label="4_4_8_fig">
                 \begin{tikzpicture}[scale=0.8]
                 \begin{axis}[grid=both,
@@ -746,7 +746,7 @@ samples=250]
             </image>
 
             <image width="50%" xml:id="fig_4_4_9">
-                <shortdescription>A short description.</shortdescription>
+                <shortdescription>Graph of the cube root of x, an increasing curve through the origin defined for all x.</shortdescription>
                 <latex-image label="4_4_9_fig">
                 \begin{tikzpicture}[scale=0.8]
                 \begin{axis}[grid=both,

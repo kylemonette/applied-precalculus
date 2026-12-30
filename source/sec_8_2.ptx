@@ -49,6 +49,7 @@
             <figure xml:id="fig_8_2_angle1">
             <caption>The angle <m>\theta = 45^\circ</m>, positive as rotation is counterclockwise.</caption>
             <image width="48%" xml:id="fig_8_2_1">
+                <shortdescription>Angle theta with its vertex, initial side, and terminal side labeled, opening counterclockwise.</shortdescription>
                 <latex-image label="8_2_1_fig">
                 \begin{tikzpicture}[scale=0.7]
                 \coordinate[label=left:vertex] (C) at (0,0);
@@ -65,6 +66,7 @@
             <figure xml:id="fig_8_2_angle2">
             <caption>The angle <m>\theta = -45^\circ</m>, negative as rotation is clockwise.</caption>
             <image width="48%" xml:id="fig_8_2_2">
+                <shortdescription>Angle theta with its vertex, initial side, and terminal side labeled, opening clockwise.</shortdescription>
                 <latex-image label="8_2_2_fig">
                 \begin{tikzpicture}[scale=0.7]
                 \coordinate[label=left:vertex] (C) at (0,0);
@@ -87,6 +89,7 @@
             <figure xml:id="fig_8_2_angle3">
             <caption>The angle <m>\alpha = 60^\circ</m> in standard position</caption>
             <image width="48%" xml:id="fig_8_2_3">
+                <shortdescription>A 60 degree angle in standard position, rotating counterclockwise into the first quadrant.</shortdescription>
                 <latex-image label="8_2_3_fig">
                 \begin{tikzpicture}[scale=0.9]
                 \begin{axis}[grid=none,
@@ -110,6 +113,7 @@
             <figure xml:id="fig_8_2_angle4">
             <caption>The angle <m>\beta = -210^\circ</m> in standard position</caption>
             <image width="48%" xml:id="fig_8_2_4">
+                <shortdescription>A -210 degree angle in standard position, rotating clockwise into the second quadrant.</shortdescription>
                 <latex-image label="8_2_4_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,
@@ -139,6 +143,7 @@ xlabel=\(x\), ylabel=\(y\)]
             <figure xml:id="fig_8_2_angle5">
             <caption>The angle <m>\theta = 600^\circ</m> in standard position</caption>
             <image width="48%" xml:id="fig_8_2_5">
+                <shortdescription>A 600 degree angle in standard position, rotating counterclockwise more than once around to the third quadrant.</shortdescription>
                 <latex-image label="8_2_5_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,
@@ -162,6 +167,7 @@ xlabel=\(x\), ylabel=\(y\)]
             <figure xml:id="fig_8_2_angle6">
             <caption>The angle <m>\gamma = -760^\circ</m> in standard position</caption>
             <image width="48%" xml:id="fig_8_2_6">
+                <shortdescription>A -760 degree angle in standard position, rotating clockwise more than twice around to the fourth quadrant.</shortdescription>
                 <latex-image label="8_2_6_fig">
                 \begin{tikzpicture}[scale=0.9]
                 \begin{axis}[grid=none,
@@ -195,6 +201,7 @@ xlabel=\(x\), ylabel=\(y\)]
         </p>
 
         <image width="50%" xml:id="fig_8_2_7">
+            <shortdescription>Unit circle with an angle alpha at the center and the arc it spans labeled as arc length.</shortdescription>
             <latex-image label="8_2_7_fig">
 \begin{tikzpicture}[scale=1]
 \begin{axis}[grid=none,
@@ -251,6 +258,7 @@ ticklabel style={fill=white},
         </p>
 
         <image width="50%" xml:id="fig_8_2_8">
+            <shortdescription>Unit circle with an angle of 2 radians at the center spanning an arc of length 2.</shortdescription>
             <latex-image label="8_2_8_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,
@@ -513,6 +521,7 @@ y post scale = 1.2,
         <figure xml:id="fig_8_2_9">
         <caption/>
         <image width="70%" xml:id="fig_unit_circle">
+            <shortdescription>Unit circle with common angles from 0 to 360 degrees labeled in both degrees and radians.</shortdescription>
             <latex-image label="8_2_9_fig">
 \begin{tikzpicture}[scale=0.75]
 \draw[thick] (0,0) circle (5);
@@ -578,6 +587,7 @@ y post scale = 1.2,
         </p>
 
         <image width="50%" xml:id="fig_8_2_10">
+            <shortdescription>Circles of radius 1 and r with a shared central angle of p radians spanning arcs of length p and p times r.</shortdescription>
             <latex-image label="8_2_10_fig">
 \begin{tikzpicture}[scale=1]
 \begin{axis}[grid=none,

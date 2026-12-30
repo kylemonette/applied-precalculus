@@ -88,6 +88,7 @@
         </p>
 
         <image width="50%" xml:id="fig_6_3_1">
+            <shortdescription>Graph of y = ln(x), an increasing curve that is negative for x between 0 and 1 and positive for x above 1.</shortdescription>
             <latex-image label="6_3_1_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,

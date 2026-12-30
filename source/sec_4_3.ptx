@@ -341,7 +341,7 @@
         </p>
 
         <image width="50%" xml:id="fig_4_3_1">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of x^2, x^4, and x^6, all U-shaped and meeting at (-1, 1), (0, 0), and (1, 1).</shortdescription>
             <latex-image label="4_3_1_fig">
             \begin{tikzpicture}[scale=0.8]
             \begin{axis}[grid=both,
@@ -370,7 +370,7 @@
         </p>
 
         <image width="50%" xml:id="fig_4_3_2">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of x^2, a wider (1/2)x^2, a narrower 2x^2, and -2x^2, which opens downward.</shortdescription>
             <latex-image label="4_3_2_fig">
             \begin{tikzpicture}[scale=0.9]
             \begin{axis}[grid=both,
@@ -408,7 +408,7 @@
         </p>
 
         <image width="50%" xml:id="fig_4_3_3">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of x^3 and x^5, both S-shaped, increasing, and meeting at (-1, -1), (0, 0), and (1, 1).</shortdescription>
             <latex-image label="4_3_3_fig">
             \begin{tikzpicture}[scale=0.8]
             \begin{axis}[grid=both,
@@ -435,7 +435,7 @@
         </p>
 
         <image width="50%" xml:id="fig_4_3_4">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graphs of x^3, a flatter (1/2)x^3, and -3x^3, which is decreasing instead of increasing.</shortdescription>
             <latex-image label="4_3_4_fig">
             \begin{tikzpicture}[scale=0.9]
             \begin{axis}[grid=both,
