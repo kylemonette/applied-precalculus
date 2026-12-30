@@ -86,14 +86,14 @@
 
             <p>
                 <ol>
-                    <li xml:id="int-exps-prop1"><m>\displaystyle a^0 = 1</m></li>
-                    <li xml:id="int-exps-prop2"><m>\displaystyle a^{-p} = \frac{1}{a^p}</m></li>
-                    <li xml:id="int-exps-prop3"><m>\displaystyle a^p \cdot a^r = a^{p + r}</m></li>
-                    <li xml:id="int-exps-prop4"><m>\displaystyle \frac{a^p}{a^r} = a^{p - r}</m></li>
-                    <li xml:id="int-exps-prop5"><m>\displaystyle (a^p)^r = a^{p \cdot r}</m></li>
-                    <li xml:id="int-exps-prop6"><m>\displaystyle (a \cdot b)^p = a^p \cdot b^p</m></li>
-                    <li xml:id="int-exps-prop7"><m>\displaystyle \left( \frac{a}{b} \right)^p = \frac{a^p}{b^p}</m></li>
-                    <li xml:id="int-exps-prop8"><m>\displaystyle \left( \frac{a}{b} \right)^{-p} = \left( \frac{b}{a} \right)^{p}</m></li>
+                    <li xml:id="int-exps-prop1"><p><m>\displaystyle a^0 = 1</m></p></li>
+                    <li xml:id="int-exps-prop2"><p><m>\displaystyle a^{-p} = \frac{1}{a^p}</m></p></li>
+                    <li xml:id="int-exps-prop3"><p><m>\displaystyle a^p \cdot a^r = a^{p + r}</m></p></li>
+                    <li xml:id="int-exps-prop4"><p><m>\displaystyle \frac{a^p}{a^r} = a^{p - r}</m></p></li>
+                    <li xml:id="int-exps-prop5"><p><m>\displaystyle (a^p)^r = a^{p \cdot r}</m></p></li>
+                    <li xml:id="int-exps-prop6"><p><m>\displaystyle (a \cdot b)^p = a^p \cdot b^p</m></p></li>
+                    <li xml:id="int-exps-prop7"><p><m>\displaystyle \left( \frac{a}{b} \right)^p = \frac{a^p}{b^p}</m></p></li>
+                    <li xml:id="int-exps-prop8"><p><m>\displaystyle \left( \frac{a}{b} \right)^{-p} = \left( \frac{b}{a} \right)^{p}</m></p></li>
                 </ol>
             </p>
         </statement>

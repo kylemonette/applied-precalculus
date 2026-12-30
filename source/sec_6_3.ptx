@@ -74,10 +74,10 @@
 
                 <p>
                     <ul>
-                        <li>Using <m>b = e^k</m>, then <m>Q(t) = A \cdot b^t</m>.</li>
-                        <li>Using <m>k = \ln b</m>, then <m>Q(t) = A \cdot e^{kt}</m>.</li>
-                        <li>If <m>b \gt 1</m>, <m>\ln(b) \gt 0</m>, so <m>k \gt 0</m>.</li>
-                        <li>If <m>0 \lt b \lt 1</m>, <m>\ln(b) \lt 0</m>, so <m>k \lt 0</m>.</li>
+                        <li><p>Using <m>b = e^k</m>, then <m>Q(t) = A \cdot b^t</m>.</p></li>
+                        <li><p>Using <m>k = \ln b</m>, then <m>Q(t) = A \cdot e^{kt}</m>.</p></li>
+                        <li><p>If <m>b \gt 1</m>, <m>\ln(b) \gt 0</m>, so <m>k \gt 0</m>.</p></li>
+                        <li><p>If <m>0 \lt b \lt 1</m>, <m>\ln(b) \lt 0</m>, so <m>k \lt 0</m>.</p></li>
                     </ul>
                 </p>
             </statement>

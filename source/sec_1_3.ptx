@@ -169,9 +169,9 @@
 
             <p>
                 <ol>
-                    <li>Let <m>E=p(t)</m> be the function that gives the price of ExxonMobil stock <m>t</m> hours after 10 am on December 31, 2019. Rewrite <xref ref="table-ch1-exxon-1"/> with the first row giving values of <m>t</m> and the second values of <m>E=p(t)</m>.</li>
-                    <li>Sketch an approximate graph of <m>p(t)</m>.</li>
-                    <li>Does it appear simple to find a formula or mathematical model for the function <m>p(t)</m>?</li>
+                    <li><p>Let <m>E=p(t)</m> be the function that gives the price of ExxonMobil stock <m>t</m> hours after 10 am on December 31, 2019. Rewrite <xref ref="table-ch1-exxon-1"/> with the first row giving values of <m>t</m> and the second values of <m>E=p(t)</m>.</p></li>
+                    <li><p>Sketch an approximate graph of <m>p(t)</m>.</p></li>
+                    <li><p>Does it appear simple to find a formula or mathematical model for the function <m>p(t)</m>?</p></li>
                 </ol>
             </p>
         </statement>
@@ -252,7 +252,7 @@
                         </p>
                     </li>
 
-                    <li>The function <m>p(t)</m> is neither increasing nor decreasing as the graph sometimes climbs and sometimes falls as <m>t</m> increases. Finding a formula for the function <m>p(t)</m> that models fluctuations of the price of a stock does not seem simple and we will not attempt to do so.</li>
+                    <li><p>The function <m>p(t)</m> is neither increasing nor decreasing as the graph sometimes climbs and sometimes falls as <m>t</m> increases. Finding a formula for the function <m>p(t)</m> that models fluctuations of the price of a stock does not seem simple and we will not attempt to do so.</p></li>
                 </ol>
             </p>
         </solution>

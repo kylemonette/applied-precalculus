@@ -66,7 +66,7 @@
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = af(x)</m> is the graph of <m>f(x)</m> with its outputs multiplied by <m>a</m>.</li>
+                        <li><p>the graph of <m>g(x) = af(x)</m> is the graph of <m>f(x)</m> with its outputs multiplied by <m>a</m>.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -152,7 +152,7 @@
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = f(bx)</m> is the graph of <m>f(x)</m> with its inputs multiplied by <m>\frac{1}{b}</m>.</li>
+                        <li><p>the graph of <m>g(x) = f(bx)</m> is the graph of <m>f(x)</m> with its inputs multiplied by <m>\frac{1}{b}</m>.</p></li>
                     </ul>
                 </p>
             </statement>

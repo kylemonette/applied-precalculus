@@ -210,8 +210,8 @@
 
         <p>
             <ul>
-                <li>If <m>w</m> is negative or 0, <m>\log_{b} w</m> is undefined as <m>b^p\gt0</m> for any power <m>p</m>.</li>
-                <li><m>\log_{b} 1=0</m> as <m>b^0=1</m> for any <m>b</m>.</li>
+                <li><p>If <m>w</m> is negative or 0, <m>\log_{b} w</m> is undefined as <m>b^p\gt0</m> for any power <m>p</m>.</p></li>
+                <li><p><m>\log_{b} 1=0</m> as <m>b^0=1</m> for any <m>b</m>.</p></li>
             </ul>
         </p>
 

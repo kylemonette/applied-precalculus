@@ -293,8 +293,8 @@
 
                 <p>
                     <ol>
-                        <li>Identify <m>B</m>, the coefficient of the <q><m>x</m></q> term.</li>
-                        <li>Compute <m>\textcolor{blue}{\left( \frac{B}{2} \right)^2 }</m>.</li>
+                        <li><p>Identify <m>B</m>, the coefficient of the <q><m>x</m></q> term.</p></li>
+                        <li><p>Compute <m>\textcolor{blue}{\left( \frac{B}{2} \right)^2 }</m>.</p></li>
                         <li>
                             <p>
                                 Add and subtract this quantity from the original quadratic function:

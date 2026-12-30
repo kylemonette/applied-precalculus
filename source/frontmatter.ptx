@@ -62,12 +62,13 @@
             We present all the main precalculus topics while stressing their practical meaning and their real-life applications.
             Those topics include:
             <ul>
-                <li>Functions, their graphs, and their numerical representation;</li>
-                <li>Linear functions and their applications;</li>
-                <li>Quadratic functions and quadratic equations;</li>
-                <li>Algebra of exponential expressions, power functions, and their applications;</li>
-                <li>Exponential and logarithmic functions, their algebraic properties and their rich variety of applications in the life sciences;</li>
-                <li>Trigonometric functions and their applications to modeling periodic phenomena.</li>
+                <li>
+                <p>Functions, their graphs, and their numerical representation;</p></li>
+                <li><p>Linear functions and their applications;</p></li>
+                <li><p>Quadratic functions and quadratic equations;</p></li>
+                <li><p>Algebra of exponential expressions, power functions, and their applications;</p></li>
+                <li><p>Exponential and logarithmic functions, their algebraic properties and their rich variety of applications in the life sciences;</p></li>
+                <li><p>Trigonometric functions and their applications to modeling periodic phenomena.</p></li>
             </ul>
         </p>
 

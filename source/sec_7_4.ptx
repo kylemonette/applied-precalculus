@@ -81,8 +81,8 @@
 
                 <p>
                     <ul>
-                        <li><m>g(f(x)) = x</m> for all <m>x</m> in the domain of <m>f(x)</m></li>
-                        <li><m>f(g(x)) = x</m> for all <m>x</m> in the domain of <m>g(x)</m></li>
+                        <li><p><m>g(f(x)) = x</m> for all <m>x</m> in the domain of <m>f(x)</m></p></li>
+                        <li><p><m>f(g(x)) = x</m> for all <m>x</m> in the domain of <m>g(x)</m></p></li>
                     </ul>
                 </p>
             </statement>

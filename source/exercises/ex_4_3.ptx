@@ -278,16 +278,16 @@ From left to right:
 <p>
     <ul>
         <li>
-            <m>p</m> is even and <m>k</m> is positive.
+            <p><m>p</m> is even and <m>k</m> is positive.</p>
         </li>
         <li>
-            <m>p</m> is odd and <m>k</m> is positive.
+            <p><m>p</m> is odd and <m>k</m> is positive.</p>
         </li>
         <li>
-            <m>p</m> is odd and <m>k</m> is negative.
+            <p><m>p</m> is odd and <m>k</m> is negative.</p>
         </li>
         <li>
-            <m>p</m> is even and <m>k</m> is negative.
+            <p><m>p</m> is even and <m>k</m> is negative.</p>
         </li>
     </ul>
 </p>

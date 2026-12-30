@@ -62,8 +62,8 @@
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = f(x) + k</m> is the graph of <m>f(x)</m> shifted <alert>UP</alert> <m>k</m> units.</li>
-                        <li>the graph of <m>g(x) = f(x) - k</m> is the graph of <m>f(x)</m> shifted <alert>DOWN</alert> <m>k</m> units.</li>
+                        <li><p>the graph of <m>g(x) = f(x) + k</m> is the graph of <m>f(x)</m> shifted <alert>UP</alert> <m>k</m> units.</p></li>
+                        <li><p>the graph of <m>g(x) = f(x) - k</m> is the graph of <m>f(x)</m> shifted <alert>DOWN</alert> <m>k</m> units.</p></li>
                     </ul>
                 </p>
             </statement>
@@ -233,8 +233,8 @@ trig format plots = rad,
 
                 <p>
                     <ul>
-                        <li>the graph of <m>g(x) = f(x + h)</m> is the graph of <m>f(x)</m> shifted <alert>LEFT</alert> <m>h</m> units.</li>
-                        <li>the graph of <m>g(x) = f(x - h)</m> is the graph of <m>f(x)</m> shifted <alert>RIGHT</alert> <m>h</m> units.</li>
+                        <li><p>the graph of <m>g(x) = f(x + h)</m> is the graph of <m>f(x)</m> shifted <alert>LEFT</alert> <m>h</m> units.</p></li>
+                        <li><p>the graph of <m>g(x) = f(x - h)</m> is the graph of <m>f(x)</m> shifted <alert>RIGHT</alert> <m>h</m> units.</p></li>
                     </ul>
                 </p>
             </statement>

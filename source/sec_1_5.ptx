@@ -39,7 +39,7 @@
 
     <p>
         <ul>
-            <li>Suppose that a population of a town grows by <m>200</m> people each year. Here, the rate of change of the population with respect to time is constant and equal to <m>200</m> people/year.</li>
+            <li><p>Suppose that a population of a town grows by <m>200</m> people each year. Here, the rate of change of the population with respect to time is constant and equal to <m>200</m> people/year.</p></li>
             <li>
                 <p>
                     Recall <xref ref="example-ch1-amox"/>.
@@ -302,8 +302,8 @@ x post scale = 1
             <p>
                 Use the graph to find and interpret the average rate of change of <m>N</m> between:
                 <ol>
-                    <li><m>t=0</m> and <m>t=4</m>;</li>
-                    <li><m>t=2</m> and <m>t=4</m>.</li>
+                    <li><p><m>t=0</m> and <m>t=4</m>;</p></li>
+                    <li><p><m>t=2</m> and <m>t=4</m>.</p></li>
                 </ol>
                 Include units with your answers.
             </p>

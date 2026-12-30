@@ -242,8 +242,8 @@ ticklabel style={fill=white},
             <statement>
                 <p>
                     <ul>
-                        <li>An angle of <alert>1 radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</li>
-                        <li>An angle of <alert><m>-1</m> radian</alert> is the angle in standard position, in the clockwise direction, which spans the arc of length <m>1</m> on the unit circle.</li>
+                        <li><p>An angle of <alert>1 radian</alert> is the angle in standard position, in the counterclockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
+                        <li><p>An angle of <alert><m>-1</m> radian</alert> is the angle in standard position, in the clockwise direction, which spans the arc of length <m>1</m> on the unit circle.</p></li>
                     </ul>
                 </p>
 

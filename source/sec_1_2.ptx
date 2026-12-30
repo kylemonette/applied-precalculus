@@ -279,8 +279,8 @@ xlabel=\(x\), ylabel=\(y\)
 
                 <p>
                     <ol>
-                        <li>How much nicotine is absorbed from a single cigarette?</li>
-                        <li>How much nicotine is left in the person's bloodstream <m>2</m> hours after smoking a single cigarette? What about after <m>4</m> hours?</li>
+                        <li><p>How much nicotine is absorbed from a single cigarette?</p></li>
+                        <li><p>How much nicotine is left in the person's bloodstream <m>2</m> hours after smoking a single cigarette? What about after <m>4</m> hours?</p></li>
                     </ol>
                 </p>
             </statement>
@@ -288,7 +288,7 @@ xlabel=\(x\), ylabel=\(y\)
             <solution>
                 <p>
                     <ol>
-                        <li>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m> ). Thus, at <m>0</m> hours <mdash/> so immediately after a person finishes smoking a cigarette <mdash/> the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</li>
+                        <li><p>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m> ). Thus, at <m>0</m> hours <mdash/> so immediately after a person finishes smoking a cigarette <mdash/> the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</p></li>
                         <li>
                             <p>
                                 As time goes on, the amount of nicotine decreases.
@@ -340,10 +340,10 @@ xlabel=\(x\), ylabel=\(y\)
 
                 <p>
                     <ol>
-                        <li>What is her distance from her destination <m>1</m> hour after she leaves home?</li>
-                        <li>Estimate the time at which her distance from her destination is <m>60</m> miles.</li>
-                        <li>When will she reach her destination?</li>
-                        <li>How fast is she driving?</li>
+                        <li><p>What is her distance from her destination <m>1</m> hour after she leaves home?</p></li>
+                        <li><p>Estimate the time at which her distance from her destination is <m>60</m> miles.</p></li>
+                        <li><p>When will she reach her destination?</p></li>
+                        <li><p>How fast is she driving?</p></li>
                     </ol>
                 </p>
             </statement>
@@ -351,10 +351,10 @@ xlabel=\(x\), ylabel=\(y\)
             <solution>
                 <p>
                     <ol>
-                        <li>The point on the graph above <m>t=1</m> is <m>(1,80)</m>. In function notation, this can be written as <m>g(1)=80</m>. The practical meaning of this notation is that the distance to her destination after <m>1</m> hour of driving is <m>80</m> miles.</li>
-                        <li>We look for the point on the graph for which the second coordinate is <m>d=60</m>. The <m>t</m>-coordinate of that point seems to be at <m>t=1.5</m>. We conclude that the point <m>(1.5,60)</m> lies on the graph, and that the associated function notation is <m>g(1.5)=60</m>. This means that after <m>1.5</m> hours, the woman is 60 miles from her destination.</li>
-                        <li>The woman reaches her destination when <m>d=0</m>; that is, when <m>g(t)=0</m>. From the graph, it is clear that <m>g(3)=0</m>. Hence the woman arrives at her destination after <m>3</m> hours.</li>
-                        <li>In the first hour of driving, her distance from her destination drops from <m>120</m> miles to <m>80</m> miles. After the next hour, it drops from <m>80</m> miles to <m>40</m> miles, and then from <m>40</m> miles to <m>0</m> miles during the hour after that. This pattern reveals that the woman is traveling at <m>40</m> miles per hour.</li>
+                        <li><p>The point on the graph above <m>t=1</m> is <m>(1,80)</m>. In function notation, this can be written as <m>g(1)=80</m>. The practical meaning of this notation is that the distance to her destination after <m>1</m> hour of driving is <m>80</m> miles.</p></li>
+                        <li><p>We look for the point on the graph for which the second coordinate is <m>d=60</m>. The <m>t</m>-coordinate of that point seems to be at <m>t=1.5</m>. We conclude that the point <m>(1.5,60)</m> lies on the graph, and that the associated function notation is <m>g(1.5)=60</m>. This means that after <m>1.5</m> hours, the woman is 60 miles from her destination.</p></li>
+                        <li><p>The woman reaches her destination when <m>d=0</m>; that is, when <m>g(t)=0</m>. From the graph, it is clear that <m>g(3)=0</m>. Hence the woman arrives at her destination after <m>3</m> hours.</p></li>
+                        <li><p>In the first hour of driving, her distance from her destination drops from <m>120</m> miles to <m>80</m> miles. After the next hour, it drops from <m>80</m> miles to <m>40</m> miles, and then from <m>40</m> miles to <m>0</m> miles during the hour after that. This pattern reveals that the woman is traveling at <m>40</m> miles per hour.</p></li>
                     </ol>
                 </p>
             </solution>
@@ -407,8 +407,8 @@ xlabel=\(x\), ylabel=\(y\)
             <statement>
                 <p>
                     <ul>
-                        <li><idx><h>function</h><h>increasing</h></idx> A function <m>f(x)</m> is increasing on an interval <m>I</m> if the values <m>f(x)</m> increase as <m>x</m> increases along <m>I</m>.</li>
-                        <li><idx><h>function</h><h>decreasing</h></idx> A function <m>f(x)</m> is decreasing on an interval <m>I</m> if the values <m>f(x)</m> decrease as <m>x</m> increases along <m>I</m>.</li>
+                        <li><p><idx><h>function</h><h>increasing</h></idx> A function <m>f(x)</m> is increasing on an interval <m>I</m> if the values <m>f(x)</m> increase as <m>x</m> increases along <m>I</m>.</p></li>
+                        <li><p><idx><h>function</h><h>decreasing</h></idx> A function <m>f(x)</m> is decreasing on an interval <m>I</m> if the values <m>f(x)</m> decrease as <m>x</m> increases along <m>I</m>.</p></li>
                     </ul>
                 </p>
             </statement>

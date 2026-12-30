@@ -208,10 +208,10 @@ From left to right:
 
 <p>
 <ul>
-<li><m>p</m> is odd; <m>k</m> is positive.</li>
-<li><m>p</m> is even; <m>k</m> is negative.</li>
-<li><m>p</m> is odd; <m>k</m> is negative.</li>
-<li><m>p</m> is even; <m>k</m> is positive.</li>
+<li><p><m>p</m> is odd; <m>k</m> is positive.</p></li>
+<li><p><m>p</m> is even; <m>k</m> is negative.</p></li>
+<li><p><m>p</m> is odd; <m>k</m> is negative.</p></li>
+<li><p><m>p</m> is even; <m>k</m> is positive.</p></li>
 </ul>
 </p>
 </solution>

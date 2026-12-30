@@ -119,17 +119,17 @@
 
                 <p>
                     <ul>
-                        <li>The angle <m>0</m> radians specifies the point <m>P = (1, 0)</m>. Hence, <m>\sin(0) = 0</m>, <m>\cos(0) = 1</m>.</li>
+                        <li><p>The angle <m>0</m> radians specifies the point <m>P = (1, 0)</m>. Hence, <m>\sin(0) = 0</m>, <m>\cos(0) = 1</m>.</p></li>
 
-                        <li>The angle <m>\frac{\pi}{2}</m> (equal to <m>90^{\circ}</m>) corresponds to <m>P = (0, 1)</m>, therefore <m>\sin(\frac{\pi}{2}) = 1</m> and <m>\cos(\frac{\pi}{2}) = 0</m>.</li>
+                        <li><p>The angle <m>\frac{\pi}{2}</m> (equal to <m>90^{\circ}</m>) corresponds to <m>P = (0, 1)</m>, therefore <m>\sin(\frac{\pi}{2}) = 1</m> and <m>\cos(\frac{\pi}{2}) = 0</m>.</p></li>
 
-                        <li>For <m>\theta = \pi</m>, the corresponding point is <m>P = (-1, 0)</m> and so <m>\sin(\pi) = 0</m> and <m>\cos(\pi) = -1</m>.</li>
+                        <li><p>For <m>\theta = \pi</m>, the corresponding point is <m>P = (-1, 0)</m> and so <m>\sin(\pi) = 0</m> and <m>\cos(\pi) = -1</m>.</p></li>
 
-                        <li>For <m>\frac{3\pi}{2}</m>, the point is <m>P = (0, -1)</m> and therefore <m>\sin\left(\frac{3\pi}{2}\right) = -1</m> and <m>\cos\left(\frac{3\pi}{2}\right) = 0</m>.</li>
+                        <li><p>For <m>\frac{3\pi}{2}</m>, the point is <m>P = (0, -1)</m> and therefore <m>\sin\left(\frac{3\pi}{2}\right) = -1</m> and <m>\cos\left(\frac{3\pi}{2}\right) = 0</m>.</p></li>
 
-                        <li>Observe that <m>\theta = 2\pi</m> also corresponds to <m>P = (1, 0)</m>.
+                        <li><p>Observe that <m>\theta = 2\pi</m> also corresponds to <m>P = (1, 0)</m>.
                         Indeed, the angles <m>\theta = 0</m> and <m>\theta = 2\pi</m> are coterminal.
-                        This means <m>\sin(2\pi) = 0</m> and <m>\cos(2\pi) = 1</m>.</li>
+                        This means <m>\sin(2\pi) = 0</m> and <m>\cos(2\pi) = 1</m>.</p></li>
                     </ul>
                 </p>
 
