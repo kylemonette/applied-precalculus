@@ -243,7 +243,7 @@ trig format plots = rad,
         <example>
             <statement>
                 <p>
-                    In an effort to save on heating costs, the thermostat in a professor's home has been programmed to keep his house at <m>65</m> degrees while he is home from 4pm to 8am the following day and to drop the temperature to <m>55</m> degrees while he is at work from 8am to 4pm each day. This is illustrated in the graph below, where <m>t</m> corresponds to hours past since midnight and <m>S</m> corresponds to the thermostat setting.
+                    In an effort to save on heating costs, the thermostat in a professor's home has been programmed to keep his house at <m>65</m> degrees while he is home from 4 p.m. to 8 a.m. the following day and to drop the temperature to <m>55</m> degrees while he is at work from 8 a.m. to 4 p.m. each day. This is illustrated in the graph below, where <m>t</m> corresponds to hours past since midnight and <m>S</m> corresponds to the thermostat setting.
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_3">
@@ -301,7 +301,7 @@ x post scale = 1.5,
                 </image>
 
                 <p>
-                    Note that the original graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 8</m> and <m>t = 16</m>, corresponding to a work day stretching from 8am to 4pm. The shifted graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 12</m> and <m>t = 20</m>, corresponding to a work day stretching from 12pm to 8pm (pushed back <m>4</m> hours, as it was intended).
+                    Note that the original graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 8</m> and <m>t = 16</m>, corresponding to a work day stretching from 8 a.m. to 4 p.m. The shifted graph shows a thermostat setting of <m>55</m> degrees between times <m>t = 12</m> and <m>t = 20</m>, corresponding to a work day stretching from 12 p.m. to 8 p.m. (pushed back <m>4</m> hours, as it was intended).
                 </p>
             </solution>
         </example>
