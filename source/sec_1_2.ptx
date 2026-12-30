@@ -183,7 +183,7 @@ xlabel=\(x\), ylabel=\(y\)
                 </p>
 
                 <image width="50%" xml:id="fig_1_2_2">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Rough sketch of y = 0.2x^2 made of line segments joining nine plotted points from (-4, 3.2) to (4, 3.2).</shortdescription>
                     <latex-image label="fig_1_2_2_fig">
    \begin{tikzpicture}[scale=0.8]
     \begin{axis}[grid=both,
@@ -217,7 +217,7 @@ xlabel=\(x\), ylabel=\(y\)
                 </p>
 
                 <image width="50%" xml:id="fig_1_2_3">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of the parabola y = 0.2x^2, opening upward with lowest point at the origin.</shortdescription>
                     <latex-image label="fig_1_2_3_fig">
                     \begin{tikzpicture}[scale=0.8]
                     \begin{axis}[grid=both,
@@ -258,7 +258,7 @@ xlabel=\(x\), ylabel=\(y\)
                 <figure xml:id="fig-ch1-cigarette">
                     <caption/>
                     <image width="50%" xml:id="fig_1_2_4">
-                        <shortdescription>A short description.</shortdescription>
+                        <shortdescription>Graph of a decreasing curve that levels off, through (0, 2), (2, 1), and (4, 0.5).</shortdescription>
                         <latex-image label="fig_1_2_4_fig">
                         \begin{tikzpicture}[scale=0.8]
                         \begin{axis}[grid=both,
@@ -318,7 +318,7 @@ xlabel=\(x\), ylabel=\(y\)
                 <figure xml:id="fig-ch1-driving">
                     <caption/>
                     <image width="50%" xml:id="fig_1_2_5">
-                        <shortdescription>A short description.</shortdescription>
+                        <shortdescription>Graph of a decreasing line from (0, 120) to (3, 0).</shortdescription>
                         <latex-image label="fig_1_2_5_fig">
                         \begin{tikzpicture}[scale=0.8]
                         \begin{axis}[grid=both,
@@ -421,7 +421,7 @@ xlabel=\(x\), ylabel=\(y\)
                 </p>
 
                 <image width="50%" xml:id="fig_1_2_6">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of a curve that rises to a peak at (-2, 5), falls to a low point at (2, -5), and then rises again.</shortdescription>
                     <latex-image label="fig_1_2_6_fig">
                     \begin{tikzpicture}[scale=0.8]
                     \begin{axis}[grid=both,
@@ -509,7 +509,7 @@ xlabel=\(x\), ylabel=\(y\)
                 </p>
 
                 <image width="50%" xml:id="fig_1_2_7">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Circle of radius 1 centered at the origin, with the vertical line x = 0.5 crossing it at two points.</shortdescription>
                     <latex-image label="fig_1_2_7_fig">
                     \begin{tikzpicture}[scale=0.9]
                     \begin{axis}[grid=none,
@@ -558,7 +558,7 @@ xlabel=\(x\), ylabel=\(y\)
                 </p>
 
                 <image width="50%" xml:id="fig_1_2_8">
-                    <shortdescription>A short description.</shortdescription>
+                    <shortdescription>Graph of a line segment from (0, 120) to (3, 0), with three vertical lines each crossing it exactly once.</shortdescription>
                     <latex-image label="fig_1_2_8_fig">
    \begin{tikzpicture}[scale=0.7]
     \begin{axis}[grid=both,
@@ -601,7 +601,7 @@ xlabel=\(x\), ylabel=\(y\)
         </p>
 
         <image width="50%" xml:id="fig_1_2_9">
-            <shortdescription>A short description.</shortdescription>
+            <shortdescription>Graph of the parabola y = 0.2x^2 with a horizontal line crossing it twice, at x = -3 and x = 3.</shortdescription>
             <latex-image label="fig_1_2_9_fig">
    \begin{tikzpicture}[scale=0.7]
     \begin{axis}[grid=both,

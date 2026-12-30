@@ -198,7 +198,7 @@ In <xref ref="exercise-1_2-caff"/>, the graph of a function <m>C(t)</m> (provide
 
 <image width="50%" xml:id="ex_1_5_1">
 <shortdescription>
-A short description.
+Graph of a decreasing curve that levels off, through (0, 96), (5, 48), and (10, 24).
 </shortdescription>
 <latex-image label="ex_1_5_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -273,7 +273,7 @@ The graph of a function <m>y=f(t)</m> is shown below.
 
 <image width="50%" xml:id="ex_1_5_2">
 <shortdescription>
-A short description.
+Graph of a wave starting at (0, 1), with a peak at (3, 3), a low point at (9, -1), and ending at (12, 1).
 </shortdescription>
 <latex-image label="ex_1_5_2_fig">
 \begin{tikzpicture}[scale=0.7]

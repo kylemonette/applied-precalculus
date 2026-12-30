@@ -233,6 +233,7 @@
                 </p>
 
                 <image width="50%" xml:id="fig_6_1_1">
+                    <shortdescription>Graph of y = 10^x with dashed lines showing that the height 5 occurs at x = log10(5), between 0 and 1.</shortdescription>
                     <latex-image label="6_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -462,6 +463,7 @@ x post scale = 1.2
         </p>
 
         <image width="50%" xml:id="fig_6_1_2">
+            <shortdescription>Graphs of ln(x) and log(x), both increasing and crossing the x-axis at 1, with ln(x) steeper.</shortdescription>
             <latex-image label="6_1_2_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,

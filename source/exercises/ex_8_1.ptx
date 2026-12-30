@@ -13,6 +13,7 @@ Determine whether each function graphed below is a periodic function. For those 
 <figure xml:id="fig-ex_8_1_1">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_1">
+<shortdescription>Graph that is flat at y = 0 except for sharp spikes up to 1 and down to -1 near x = 1.5, 4.5, and 7.5.</shortdescription>
 <latex-image label="ex_8_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -34,6 +35,7 @@ ylabel={$y$}
 <figure xml:id="fig-ex_8_1_2">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_2">
+<shortdescription>Graph of a wave whose peaks gradually shrink from about 4 to about 3 as t goes from 0 to 12.</shortdescription>
 <latex-image label="ex_8_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -55,6 +57,7 @@ trig format = rad,
 <figure xml:id="fig-ex_8_1_3">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_3">
+<shortdescription>Graph of an uneven wave between about -3.8 and 3.8, with peaks near x = 2.3, 8.6, and 14.9.</shortdescription>
 <latex-image label="ex_8_1_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -80,6 +83,7 @@ trig format = rad,
 <figure xml:id="fig-ex_8_1_4">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_4">
+<shortdescription>Graph of a curve that rises slowly from near 0, then oscillates between -1 and 1 more and more rapidly.</shortdescription>
 <latex-image label="ex_8_1_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -101,6 +105,7 @@ trig format = rad,
 <figure xml:id="fig-ex_8_1_5">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_5">
+<shortdescription>Zigzag graph with peaks of 1 at x = 0.25, 4, and 7 and low points of -1 at x = 2.5 and 5.5.</shortdescription>
 <latex-image label="ex_8_1_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -121,6 +126,7 @@ xlabel={$x$}, ylabel={$y$}]
 <figure xml:id="fig-ex_8_1_6">
   <caption></caption>
 <image width="50%" xml:id="ex_8_1_6">
+<shortdescription>Graph of a wave starting at (0, 1) and oscillating between -2 and 4, with four peaks from x = 0 to 6.</shortdescription>
 <latex-image label="ex_8_1_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -244,6 +250,7 @@ You decide to ride the Ferris wheel at the local carnival. You are <m>3</m> feet
     </statement>
 <solution>
 <image width="50%" xml:id="ex_8_1_7">
+<shortdescription>Graph of a wave oscillating between 3 and 28, with low points at t = 0, 16, and 32 and peaks at t = 8 and 24.</shortdescription>
 <latex-image label="ex_8_1_7_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

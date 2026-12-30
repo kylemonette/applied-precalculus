@@ -277,7 +277,7 @@ Identify the slope and vertical intercept of each line. Then write an equation o
   <caption></caption>
 <image width="50%" xml:id="ex_2_1_1">
 <shortdescription>
-A short description.
+Graph of an increasing line through (-2, 0), (0, 1), and (2, 2).
 </shortdescription>
 <latex-image label="ex_2_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -302,7 +302,7 @@ y post scale = 0.8
   <caption></caption>
 <image width="50%" xml:id="ex_2_1_2">
 <shortdescription>
-A short description.
+Graph of a decreasing line through (-2, 2), (0, -1), and (2, -4).
 </shortdescription>
 <latex-image label="ex_2_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -331,7 +331,7 @@ y post scale = 0.8
   <caption></caption>
 <image width="50%" xml:id="ex_2_1_3">
 <shortdescription>
-A short description.
+Graph of an increasing line through (-3, -2), (0, 0), and (3, 2).
 </shortdescription>
 <latex-image label="ex_2_1_3_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -356,7 +356,7 @@ y post scale = 0.8
   <caption></caption>
 <image width="50%" xml:id="ex_2_1_4">
 <shortdescription>
-A short description.
+Graph of a decreasing line through (-3, 1), (0, -1), and (3, -3).
 </shortdescription>
 <latex-image label="ex_2_1_4_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -412,7 +412,7 @@ Drag each function on the left to the corresponding line number on the right.
 
 <image width="50%" xml:id="ex_2_1_5">
 <shortdescription>
-A short description.
+Graph of five lines: 1 and 2 are parallel and rise steeply, 3 is horizontal, 4 rises gently, and 5 falls.
 </shortdescription>
 <latex-image label="ex_2_1_5_fig">
 \begin{tikzpicture}[scale=0.8]

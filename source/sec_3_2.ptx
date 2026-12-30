@@ -645,7 +645,7 @@
                             </p>
 
                             <image width="50%" xml:id="fig_3_2_1">
-                                <shortdescription>A short description.</shortdescription>
+                                <shortdescription>Graph of a downward-opening parabola starting at (0, 0), peaking just above 500 between t = 5 and t = 6.</shortdescription>
                                 <latex-image label="3_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

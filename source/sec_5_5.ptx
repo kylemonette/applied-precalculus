@@ -49,6 +49,7 @@
     </p>
 
     <image width="50%" xml:id="fig_5_5_1">
+        <shortdescription>Graph of y = e^x, an increasing exponential curve with y-intercept 1.</shortdescription>
         <latex-image label="5_5_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -71,6 +72,7 @@ x post scale = 1.2
     </p>
 
     <image width="50%" xml:id="fig_5_5_2">
+        <shortdescription>Graphs of 2^x, e^x, and 3^x, all passing through (0, 1), with e^x between the other two.</shortdescription>
         <latex-image label="5_5_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,

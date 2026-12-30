@@ -42,6 +42,7 @@
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_1">
+                    <shortdescription>Graph of a wave oscillating between 1000 and 5000, with peaks at t = 6 and 18 and low points at t = 0, 12, and 24.</shortdescription>
                     <latex-image label="8_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -151,6 +152,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_2">
+                    <shortdescription>Graph of a wave oscillating between -3 and 3, with peaks at t = -1, 3, and 7.</shortdescription>
                     <latex-image label="8_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -202,6 +204,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_8_1_3">
+                    <shortdescription>Zigzag graph that rises from 65 to 70 in 5 minutes, falls back to 65 over 15 minutes, and then repeats.</shortdescription>
                     <latex-image label="8_1_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -274,6 +277,7 @@ xlabel={$t$}, ylabel={$T$}]
                             </p>
 
                             <image width="50%" xml:id="fig_8_1_4">
+                                <shortdescription>Zigzag graph oscillating between 65 and 70, with a horizontal midline halfway between them.</shortdescription>
                                 <latex-image label="8_1_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

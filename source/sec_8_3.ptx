@@ -205,6 +205,7 @@
                 </p>
 
                 <image width="60%" xml:id="fig_8_3_1">
+                    <shortdescription>Unit circle with the angles pi/4 and 3pi/4 and their points, which are mirror images across the y-axis.</shortdescription>
                     <latex-image label="8_3_1_fig">
 \begin{tikzpicture}[scale=0.9]
 \begin{axis}[grid=none,

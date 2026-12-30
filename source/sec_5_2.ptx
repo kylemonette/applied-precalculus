@@ -76,6 +76,7 @@
             </p>
 
             <image width="50%" xml:id="fig_5_2_1">
+                <shortdescription>Graph of an increasing exponential curve through data points from (0, 2000) to about (50, 11333).</shortdescription>
                 <latex-image label="5_2_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -149,6 +150,7 @@ x post scale = 1.2
             </tabular>
 
             <image width="50%" xml:id="fig_5_2_2">
+                <shortdescription>Graph of a decreasing exponential curve through data points from (0, 10) to (5, 2.2).</shortdescription>
                 <latex-image label="5_2_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -210,6 +212,7 @@ x post scale = 1.2
             </p>
 
             <image width="50%" xml:id="fig_5_2_3">
+                <shortdescription>Graph of y = 2^x, an increasing exponential curve with y-intercept 1.</shortdescription>
                 <latex-image label="5_2_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -252,6 +255,7 @@ x post scale = 1.2
             </p>
 
             <image width="50%" xml:id="fig_5_2_4">
+                <shortdescription>Graph of y = 0.5^x, a decreasing exponential curve with y-intercept 1.</shortdescription>
                 <latex-image label="5_2_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -293,6 +297,7 @@ x post scale = 1.2
             </p>
 
             <image width="50%" xml:id="fig_5_2_5">
+                <shortdescription>Graph of an increasing exponential curve with y-intercept 5 and the point (1, 15) marked.</shortdescription>
                 <latex-image label="5_2_5_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -313,6 +318,7 @@ x post scale = 1.2
             </image>
 
             <image width="50%" xml:id="fig_5_2_6">
+                <shortdescription>Graph of a decreasing exponential curve with y-intercept 20 and the point (3, 14.58) marked.</shortdescription>
                 <latex-image label="5_2_6_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,

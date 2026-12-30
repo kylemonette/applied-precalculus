@@ -76,6 +76,7 @@
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_1">
+                    <shortdescription>Graph of f(t), a curve rising from (0, 5) to a peak at (2, 7) and then falling to (3, 6).</shortdescription>
                     <latex-image label="7_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -101,6 +102,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_2">
+                    <shortdescription>Graphs of f(t), H(t), and G(t), with the same shape; H(t) is 1.5 units above f(t) and G(t) is 4 units below.</shortdescription>
                     <latex-image label="7_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -245,6 +247,7 @@ trig format plots = rad,
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_3">
+                    <shortdescription>Step graph with S = 65 from t = 0 to 8, S = 55 from t = 8 to 16, and S = 65 from t = 16 to 24.</shortdescription>
                     <latex-image label="7_1_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,
@@ -276,6 +279,7 @@ x post scale = 1.5,
                 </p>
 
                 <image width="50%" xml:id="fig_7_1_4">
+                    <shortdescription>Step graph with S = 65 from t = 4 to 12, S = 55 from t = 12 to 20, and S = 65 from t = 20 to 28.</shortdescription>
                     <latex-image label="7_1_4_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=none,

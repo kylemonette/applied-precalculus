@@ -442,7 +442,7 @@ Here, we can see that each time <m>x</m> increases by <m>\Delta x=3</m>, the cor
     </p>
 
     <image width="60%" xml:id="fig_2_3_1">
-        <shortdescription>A short description.</shortdescription>
+        <shortdescription>Graph of a decreasing line from (0, 20300) to (5, 5000), with arrows showing a drop of 3060 each year.</shortdescription>
         <latex-image label="2_3_1_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

@@ -108,7 +108,7 @@
     </p>
 
     <image width="50%" xml:id="fig_1_3_1">
-        <shortdescription>A short description.</shortdescription>
+        <shortdescription>Graph of P staying near 0 until about t = 28, then rising sharply to about 6100 at t = 42.</shortdescription>
         <latex-image label="1_3_1_fig">
     \begin{tikzpicture}[scale=0.8]
     \begin{axis}[grid=both,
@@ -220,7 +220,7 @@
                         </p>
 
                         <image width="60%" xml:id="fig_1_3_2">
-                            <shortdescription>A short description.</shortdescription>
+                            <shortdescription>Graph of a curve through points that dips to 69.17 at t = 1, varies slightly, and climbs to 69.78 at t = 6.</shortdescription>
                             <latex-image label="1_3_2_fig">
             \begin{tikzpicture}[scale=0.8]
             \begin{axis}[grid=both,
@@ -376,7 +376,7 @@
                         </p>
 
                         <image width="60%" xml:id="fig_1_3_3">
-                            <shortdescription>A short description.</shortdescription>
+                            <shortdescription>Graph of points on an increasing line from (0, 80) to (10, 100).</shortdescription>
                             <latex-image label="1_3_3_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

@@ -531,7 +531,7 @@ Sketch an approximate graph of the population function <m>P(t)</m> whose table y
 
 <image width="50%" xml:id="ex_1_3_1">
 <shortdescription>
-A short description.
+Graph of points rising almost in a straight line from about 6.96 at t = 0 to about 7.63 at t = 8.
 </shortdescription>
 <latex-image label="ex_1_3_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -643,7 +643,7 @@ Sketch the graph of the function given numerically in <xref ref="exercise-1_3-dr
 <solution>
     <image width="50%" xml:id="ex_1_3_2">
     <shortdescription>
-    A short description.
+    Graph of an increasing curve through (60, 23), (70, 25), (80, 30), (90, 36), and (100, 45).
     </shortdescription>
     <latex-image label="ex_1_3_2_fig">
     \begin{tikzpicture}[scale=0.8]

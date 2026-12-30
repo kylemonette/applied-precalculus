@@ -305,6 +305,7 @@ The graph of an exponential function below shows the population of bacteria, <m>
 </p>
 
 <image width="50%" xml:id="ex_5_4_15">
+<shortdescription>Graph of an increasing exponential curve with marked points including (0, 2000), (20, 4000), and (40, 8000).</shortdescription>
 <latex-image label="ex_5_4_15_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,
@@ -374,6 +375,7 @@ The amount of caffeine remaining in the body, <m>C=C(t)</m>, in milligrams, <m>t
 </p>
 
 <image width="50%" xml:id="ex_5_4_16">
+<shortdescription>Graph of a decreasing exponential curve with marked points including (0, 96), (5, 48), and (10, 24).</shortdescription>
 <latex-image label="ex_5_4_16_fig">
 \begin{tikzpicture}[scale=0.8]
 \begin{axis}[grid=both,

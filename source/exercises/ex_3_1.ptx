@@ -95,7 +95,7 @@ Write each quadratic function in standard form. Then determine whether its graph
 
 <image width="50%" xml:id="ex_3_1_1">
 <shortdescription>
-A short description.
+Graph of an upward-opening parabola through (-1, 0), (0, -3), (1, -4), and (3, 0).
 </shortdescription>
 <latex-image label="ex_3_1_1_fig">
 \begin{tikzpicture}[scale=0.8]
@@ -128,7 +128,7 @@ horizontal intercepts: <m>-1</m>, <m>3</m>; vertical intercept: <m>-3</m>; verte
 <statement>
 <image width="50%" xml:id="ex_3_1_2">
 <shortdescription>
-A short description.
+Graph of a downward-opening parabola below the x-axis, through (0, -2), (1, -1), and (2, -2).
 </shortdescription>
 <latex-image label="ex_3_1_2_fig">
 \begin{tikzpicture}[scale=0.8]
