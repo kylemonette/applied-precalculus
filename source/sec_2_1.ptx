@@ -178,7 +178,7 @@
         </p>
 
         <p>
-            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of 5 dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60.</m> In general, for linear functions <mdash/> and only for linear functions <mdash/> the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
+            Maya's savings grow at a constant rate with respect to the hours that she works, and that constant rate of 5 dollars/hour is the same as the slope of the linear function <m>f(n)=5n+60.</m> In general, for linear functions<mdash/>and only for linear functions<mdash/>the rate of change of the dependent variable with respect to the independent variable is constant and equal to the slope.
         </p>
 
         <theorem xml:id="res-ch2-slope-roc">
@@ -697,7 +697,7 @@ xlabel=\(t\), ylabel=\(y\)
             The slope of this function is 0 and the <m>y</m>-intercept is 3.
             We can see that for every <m>x</m>, the value of the function is the same; that is, <m>f(x)=3</m> for all <m>x</m>.
             We say that the function <m>f(x)=3</m> is <alert>constant</alert> because it is constantly equal to 3.
-            Using the rate of change interpretation of the slope of a linear function, it is unsurprising that the function is constant — the rate of change or slope of the function being <m>m=0</m> implies that the function doesn't change.
+            Using the rate of change interpretation of the slope of a linear function, it is unsurprising that the function is constant<mdash/>the rate of change or slope of the function being <m>m=0</m> implies that the function doesn't change.
         </p>
 
         <p>
@@ -742,7 +742,7 @@ xlabel=\(x\), ylabel=\(y\)
         </p>
 
         <p>
-            Vertical lines <mdash/> lines parallel to the <m>y</m>-axis <mdash/> are <em>not</em> graphs of functions.
+            Vertical lines<mdash/>lines parallel to the <m>y</m>-axis<mdash/>are <em>not</em> graphs of functions.
             A vertical line consists of all points for which the <m>x</m>-coordinate is constant.
             Take for example the line <m>x=-1</m> which is graphed below.
         </p>
@@ -772,7 +772,7 @@ xlabel=\(x\), ylabel=\(y\)
         </aside>
 
         <p>
-            This line is not the graph of any function <m>y=f(x)</m> as for the single input <m>x=-1</m> there is more than one output <mdash/> infinitely many outputs, in fact.
+            This line is not the graph of any function <m>y=f(x)</m> as for the single input <m>x=-1</m> there is more than one output<mdash/>infinitely many outputs, in fact.
             You can reach the same conclusion by using the Vertical Line Test.
             There exists a vertical line (the line <m>x=-1</m> itself) that crosses the graph of <m>x=-1</m> more than once (everywhere, actually).
             Therefore the graph of <m>x=-1</m> is not a function.

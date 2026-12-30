@@ -622,7 +622,7 @@
                                     -16 t ( t - 11.25 )=0.
                                 </md>
                                 The horizontal intercepts are thus <m>t=0</m> and <m>t=11.25</m>.
-                                So the height of the rocket is 0 feet above the ground at both time <m>t = 0</m> — that is, at the moment of launch — and also at time <m>t = 11.25</m>, which is when the rocket comes back and hits the ground.
+                                So the height of the rocket is 0 feet above the ground at both time <m>t = 0</m><mdash/>that is, at the moment of launch<mdash/>and also at time <m>t = 11.25</m>, which is when the rocket comes back and hits the ground.
                                 Hence, the rocket hits the ground 11.25 seconds after launch.
                             </p>
                         </li>

@@ -32,12 +32,12 @@
     </objectives>
 
     <p>
-        In the previous section, we saw that if a function is given algebraically <mdash/> by a formula <mdash/> we can easily create a table of values for that function.
+        In the previous section, we saw that if a function is given algebraically<mdash/>by a formula<mdash/>we can easily create a table of values for that function.
         That table of values can then be used to sketch the graph of the function, which in turn provides a visual representation of the function that can allow us to see behavior that may not be readily apparent from the formula alone.
     </p>
 
     <p>
-        When we study a real-life process, which inevitably involves a function of some kind, we rarely begin with a formula for a function that represents <mdash/> or <em>models</em> <mdash/> the process.
+        When we study a real-life process, which inevitably involves a function of some kind, we rarely begin with a formula for a function that represents<mdash/>or <em>models</em><mdash/>the process.
         Typically, we take measurements and collect and tabulate numerical data for the process we are studying.
         We then try to find a formula for a function that <q>fits</q> the numerical information we collected.
         That is, we <em>start</em> with a table of values and <em>then</em> try to find a formula for a function, not the other way around.
@@ -59,7 +59,7 @@
         Suppose that a population of fruit flies in a laboratory experiment is initially 100 flies and it begins to grow.
         The size of the population, <m>P</m>, measured in <alert>thousands</alert> of flies, is a function of the time <m>t</m> since the experiment began; that is, <m>P=f(t)</m>.
         Given how quickly fruit flies multiply, it is reasonable to measure <m>t</m> in days.
-        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m> ) depends on many factors controlled by the lab <mdash/> the temperature, food provided, etc.
+        The scientists conducting the experiment do not have a formula for <m>f(t)</m> that describes the growth of this fruit fly population and, in general, that growth (and therefore the function <m>f(t)</m> ) depends on many factors controlled by the lab<mdash/>the temperature, food provided, etc.
         Taking into consideration the length of the fruit fly reproductive cycle, the scientists observe the population and take measurements every 14 days.
         The data they collect is provided in the table below.
     </p>
@@ -334,7 +334,7 @@
                         <p>
                             Looking at the data in <xref ref="table-ch1-women-gym"/>, we can see that the woman's pulse <m>H</m> increases as time <m>t</m> increases, which we might expect based on our own experience with exercise.
                             How does <m>H</m> increase?
-                            The initial value of <m>H</m> <mdash/> <m>H(0)</m> in function notation <mdash/> is <m>80</m>.
+                            The initial value of <m>H</m><mdash/><m>H(0)</m> in function notation<mdash/>is <m>80</m>.
                             During the first two minutes from <m>t=0</m> to <m>t=2</m>, her pulse increases by <m>4</m> bpm from <m>80</m> to <m>84</m>.
                             During the next two minutes from <m>t=2</m> to <m>t=4</m>, her pulse increases again by <m>4</m> bpm from <m>84</m> to <m>88</m>.
                             Looking at each of the remaining two-minute intervals, we see that her pulse increases by <m>4</m> bpm every two minutes: <m>88</m> to <m>92</m>, <m>92</m> to <m>96</m>, and <m>96</m> to <m>100</m>.

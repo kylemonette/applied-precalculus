@@ -370,7 +370,7 @@
                     <ol>
                         <li>
                             <p>
-                                <xref ref="com-log-prop-4">Property</xref> <mdash/>the logarithm of a quotient is the difference of logarithms<mdash/>to obtain
+                                <xref ref="com-log-prop-4">Property</xref><mdash/>the logarithm of a quotient is the difference of logarithms<mdash/>to obtain
                                 <md>
                                     <mrow>\log\left(\dfrac{5y}{x}\right) \amp= \log(5y) - \log(x)</mrow>
                                     <mrow>\amp= \log(5) + \log(y) - \log(x)</mrow>

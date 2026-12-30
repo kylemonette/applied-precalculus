@@ -154,7 +154,7 @@ x post scale = 1
     </p>
 
     <p>
-        Does it make sense to ask how quickly <mdash/> or at what rate in pages per hour <mdash/> each student learned during the 5-hour session?
+        Does it make sense to ask how quickly<mdash/>or at what rate in pages per hour<mdash/>each student learned during the 5-hour session?
         Not really.
         The question is ambiguous.
         When exactly in the study session should we focus on?
@@ -172,7 +172,7 @@ x post scale = 1
     </p>
 
     <p>
-        Readers who proceed to Calculus will study instantaneous rate of change <mdash/> how quickly a quantity changes at a specific input.
+        Readers who proceed to Calculus will study instantaneous rate of change<mdash/>how quickly a quantity changes at a specific input.
         For now, the <alert>average</alert> rate of change is the best we can do.
     </p>
 
@@ -500,7 +500,7 @@ x post scale = 1
                         <p>
                             Mathematically, we get two solutions: <m>t=\sqrt{9.375}</m> and <m>t=-\sqrt{9.375}</m>.
                             However, only one makes sense in the applied context for our problem.
-                            As <m>t</m> is the number of seconds after the ball is dropped, a negative answer does not make sense <mdash/> the ball can't hit the ground before it was dropped!
+                            As <m>t</m> is the number of seconds after the ball is dropped, a negative answer does not make sense<mdash/>the ball can't hit the ground before it was dropped!
                             Hence, the ball hits the ground <m>t=\sqrt{9.375}\approx 3.062</m> seconds after it is dropped.
                         </p>
                     </li>

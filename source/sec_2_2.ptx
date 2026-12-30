@@ -472,7 +472,7 @@ xlabel=\(t\text{ (hours)}\), ylabel=\(D\text{ (miles)}\),
             <statement>
                 <p>
                     Twin towns are municipalities in different countries that are paired to encourage human contact and cultural links.
-                    The populations of two twin towns <mdash/> one in the Netherlands and one in France <mdash/> are <m>N(t)</m> and <m>F(t)</m>, respectively, where <m>t</m> is the number of years since a twin partnership was established.
+                    The populations of two twin towns<mdash/>one in the Netherlands and one in France<mdash/>are <m>N(t)</m> and <m>F(t)</m>, respectively, where <m>t</m> is the number of years since a twin partnership was established.
                 </p>
 
                 <p>

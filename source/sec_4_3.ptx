@@ -147,7 +147,7 @@
                         <li>
                             <p>
                                 The function <m>r(x)</m> is not a power function.
-                                It cannot be rewritten as <m>r(x) = kx^p</m>, since <m>r(x)</m> is a sum of two power functions with differing exponents <mdash/> namely <m>2x^3</m> and <m>7x^2</m>.
+                                It cannot be rewritten as <m>r(x) = kx^p</m>, since <m>r(x)</m> is a sum of two power functions with differing exponents<mdash/>namely <m>2x^3</m> and <m>7x^2</m>.
                                 A function that is a sum of power functions with non-negative integer exponents is called a <em>polynomial function</em>.
                             </p>
                         </li>

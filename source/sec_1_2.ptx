@@ -81,7 +81,7 @@ xlabel=\(x\), ylabel=\(y\)
             This is because functions can have many (sometimes even <em>infinitely</em> many) possible inputs.
             When drawing the graph of a function by hand, we customarily take relatively few points <m>x</m>, plot the corresponding ordered pairs <m>(x,f(x))</m> in the <m>xy</m>-plane, and then join neighboring ordered pairs with straight line segments.
             The result is an approximation of the graph of the function.
-            Graphing calculators and other graphing tools do exactly this <mdash/> they just use a greater number of inputs <m>x</m> than we typically would when graphing by hand.
+            Graphing calculators and other graphing tools do exactly this<mdash/>they just use a greater number of inputs <m>x</m> than we typically would when graphing by hand.
         </p>
 
         <p>
@@ -288,7 +288,7 @@ xlabel=\(x\), ylabel=\(y\)
             <solution>
                 <p>
                     <ol>
-                        <li><p>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m> ). Thus, at <m>0</m> hours <mdash/> so immediately after a person finishes smoking a cigarette <mdash/> the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</p></li>
+                        <li><p>Note that <m>f(0)=2</m> (as the point <m>(0,2)</m> belongs to the graph of <m>f(t)</m> ). Thus, at <m>0</m> hours<mdash/>so immediately after a person finishes smoking a cigarette<mdash/>the amount of nicotine in their bloodstream is <m>2</m> milligrams. This is the amount absorbed from the cigarette.</p></li>
                         <li>
                             <p>
                                 As time goes on, the amount of nicotine decreases.
@@ -385,7 +385,7 @@ xlabel=\(x\), ylabel=\(y\)
         </p>
 
         <p>
-            The function <m>N=f(t)</m> in <xref ref="example-ch1-nicotine-graph"/> is decreasing <mdash/> its graph is falling as <m>t</m> increases.
+            The function <m>N=f(t)</m> in <xref ref="example-ch1-nicotine-graph"/> is decreasing<mdash/>its graph is falling as <m>t</m> increases.
             The amount of nicotine decreases as the amount of time after smoking a cigarette increases.
             In <xref ref="example-ch1-driving"/> the distance to the destination <m>d=g(t)</m> decreases as the time <m>t</m> spent driving increases.
             The function in <xref ref="example-ch1-plot-points"/> is neither increasing nor decreasing in its domain.
@@ -456,7 +456,7 @@ xlabel=\(x\), ylabel=\(y\)
                 <aside>
                     <p>
                         Note that we do not use a bracket <m>[</m> or <m>]</m> around any of the endpoints <m>x=-4</m>, <m>x=2</m>, or <m>x=4</m> that appear in the interval notation here.
-                        This is because a function is neither increasing nor decreasing at these endpoints <mdash/> it either <q>stops</q> at them, or <q>turns around.</q>
+                        This is because a function is neither increasing nor decreasing at these endpoints<mdash/>it either <q>stops</q> at them, or <q>turns around.</q>
                     </p>
                 </aside>
             </solution>

@@ -32,7 +32,7 @@
     </objectives>
 
     <p>
-        How do we recognize when it is appropriate for a function given numerically <mdash/> through a table of values <mdash/> to be modeled by a linear function?
+        How do we recognize when it is appropriate for a function given numerically<mdash/>through a table of values<mdash/>to be modeled by a linear function?
         The key is to remember that a function is linear if it changes at a constant rate.
         We will explore how to determine whether or not a numerically given function changes at a constant rate in the following examples.
     </p>

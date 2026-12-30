@@ -134,7 +134,7 @@
         <example>
             <statement>
                 <p>
-                    Body mass index (BMI) is an easy screening method for weight category <mdash/> underweight, healthy weight, overweight, and obesity.
+                    Body mass index (BMI) is an easy screening method for weight category<mdash/>underweight, healthy weight, overweight, and obesity.
                     BMI is calculated as follows:
                     <md>
                         \text{BMI} = \frac{\text{(weight in lb)} \cdot 703}{(\text{height in inches})^2}
@@ -142,7 +142,7 @@
                 </p>
 
                 <p>
-                    A person who weighs 170 lb may fall in any of the above weight categories <mdash/> it depends on their height.
+                    A person who weighs 170 lb may fall in any of the above weight categories<mdash/>it depends on their height.
                     Let <m>I(h)</m> denote body mass index of a person who weighs 170 lb and whose height is <m>h</m>.
                     Then, according to the formula,
                     <md>
@@ -659,7 +659,7 @@ samples=250]
                         <li>
                             <p>
                                 Let weight be fixed at 70 kg.
-                                Then BSA depends on height <m>h</m> only— with weight fixed at 70, BSA is a function of <m>h</m> only.
+                                Then BSA depends on height <m>h</m> only<mdash/>with weight fixed at 70, BSA is a function of <m>h</m> only.
                                 Denote this function by <m>S(h)</m>.
                                 Find a formula for <m>S(h)</m>.
                                 Is it a power function?

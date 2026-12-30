@@ -245,7 +245,7 @@
                             To represent the function <m>y = (3x - 10)^9</m> as a composition <m>y = f(g(x))</m>, think of the function as a sequence of operations.
                             To obtain output <m>y</m> from an input <m>x</m> we perform the following operations: multiply by <m>3</m>, subtract <m>10</m>, and then raise to the power <m>9</m>.
                             To decompose the function, split this sequence of operations into two simpler chunks.
-                            <q>Multiply by <m>3</m> and subtract <m>10</m></q> <mdash/> that is the first group of operations which gives us our inner function <m>g(x) = 3x - 10</m>.
+                            <q>Multiply by <m>3</m> and subtract <m>10</m></q><mdash/>that is the first group of operations which gives us our inner function <m>g(x) = 3x - 10</m>.
                             The next operation is <q>raise to the power <m>9</m></q> which gives us the outer function <m>f(x) = x^9</m>.
                         </p>
 

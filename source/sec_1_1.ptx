@@ -53,13 +53,13 @@
                     <md>
                         C=p+0.07p+4.95.
                     </md>
-                    Here, <m>0.07p</m> represents <m>7\%</m> of the list price <mdash/> that is, the sales tax on the item.
+                    Here, <m>0.07p</m> represents <m>7\%</m> of the list price<mdash/>that is, the sales tax on the item.
                 </p>
             </solution>
         </example>
 
         <p>
-            <idx><h>variable</h><h>numerical</h></idx> <idx><h>function</h><h>notation</h></idx> In the above formula, <m>C</m> and <m>p</m> are variables <mdash/> their values <em>vary</em> based on the item you select.
+            <idx><h>variable</h><h>numerical</h></idx> <idx><h>function</h><h>notation</h></idx> In the above formula, <m>C</m> and <m>p</m> are variables<mdash/>their values <em>vary</em> based on the item you select.
             They are both <em>numerical</em> variables as their possible values are numbers.
             The cost <m>C</m> depends on <m>p</m> and, moreover, the cost is uniquely determined by the item's list price <m>p</m>.
             We say in this case that <m>C</m> <q>is a function of <m>p</m>.</q> Using <em>function notation</em>, we write
@@ -75,7 +75,7 @@
 
         <p>
             For every <m>p</m>, the value of the function <m>f(p)</m> gives the cost <m>C</m> for a list price <m>p</m>.
-            For example, <m>f(50)</m> <mdash/> the value of the function at <m>p=50</m> <mdash/> gives the cost corresponding to the list price <m>50</m> dollars.
+            For example, <m>f(50)</m><mdash/>the value of the function at <m>p=50</m><mdash/>gives the cost corresponding to the list price <m>50</m> dollars.
             Similarly, <m>f(60)</m> gives the cost corresponding to the list price <m>60</m> dollars.
         </p>
 
@@ -93,7 +93,7 @@
             <solution>
                 <p>
                     We are looking for the cost <m>C</m> when <m>p = 80</m>.
-                    In other words, we are looking for <m>f(80)</m> <mdash/> read aloud as <q><m>f</m> of <m>80</m>.</q> Using the formula for <m>f(p)</m> with <m>p=80</m>, we obtain
+                    In other words, we are looking for <m>f(80)</m><mdash/>read aloud as <q><m>f</m> of <m>80</m>.</q> Using the formula for <m>f(p)</m> with <m>p=80</m>, we obtain
                     <md>
                         f(80)=80+0.07\cdot 80+4.95=90.55.
                     </md>
@@ -106,8 +106,8 @@
         <p>
             <idx><h>variable</h><h>dependent</h></idx> <idx><h>variable</h><h>independent</h></idx> Above, the cost variable, <m>C</m>, is called the <em>dependent variable</em> or the <em>output variable</em>.
             The list price, <m>p</m>, is the <em>independent variable</em> or the <em>input variable</em>.
-            For each list price or input value <mdash/> input for short <mdash/> we have exactly one cost value.
-            So we have exactly one output value <mdash/> output for short <mdash/> for each input.
+            For each list price or input value<mdash/>input for short<mdash/>we have exactly one cost value.
+            So we have exactly one output value<mdash/>output for short<mdash/>for each input.
             The formula for the function <m>f</m> gives the rule of how to obtain the output corresponding to each possible input <m>p</m>.
         </p>
 
@@ -503,7 +503,7 @@
 
             <solution>
                 <p>
-                    The function <m>g(x)</m> takes any input <m>\Box</m> <mdash/> whatever it might be <mdash/> multiplies the input by 4, and subtracts the result from 3:
+                    The function <m>g(x)</m> takes any input <m>\Box</m><mdash/>whatever it might be<mdash/>multiplies the input by 4, and subtracts the result from 3:
                     <md>
                         g(\Box)=3-4\cdot\Box.
                     </md>
